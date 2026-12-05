@@ -89,8 +89,9 @@ input, textarea, select {
   background: url('/images/jeux/background.png') center/cover no-repeat;
 }
 
+
 .fond-carte-neutre {
-  background: url('/images/jeux/general.png') center/cover no-repeat;
+  background: linear-gradient(180deg,#f3ddb5 0%, #dfbd83 100%);
 }
 
 .fond-carte-journal {

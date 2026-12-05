@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ChevronRight, Puzzle, Ban, Spade, Swords, History, Grid3x3 } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Puzzle, Ban, Spade, Swords, History, Grid3x3, Bomb, Drama, Crosshair } from 'lucide-react';
 
 /* ════════════════════════════════════════════════════════════════════
    ÉCRAN « JEUX »  — route /jeux/mini-jeux
@@ -30,12 +30,24 @@ const JEUX = [
     desc: 'Duel de vocabulaire — le premier à sécher a perdu.',
   },
   {
+    id: 'bomba', titre: 'Bomba', to: '/jeux/mini-jeux/bomba', Icone: Bomb,
+    desc: 'Un mot qui contient la syllabe, chacun son tour.',
+  },
+  {
+    id: 'escenarios', titre: 'Escenarios', to: '/jeux/mini-jeux/escenarios', Icone: Drama,
+    desc: 'Des scènes à jouer en espagnol, du garage au délire.',
+  },
+  {
     id: 'timeline', titre: 'Timeline', to: '/jeux/mini-jeux/timeline', Icone: History,
     desc: 'Replace les événements au bon endroit de la frise.',
   },
   {
     id: 'wordle', titre: 'Wordle', to: '/jeux/mini-jeux/wordle', Icone: Grid3x3,
     desc: 'Un mot espagnol par jour, à trouver en 6 essais.',
+  },
+  {
+    id: 'killer', titre: 'Killer', to: '/jeux/mini-jeux/killer', Icone: Crosshair,
+    desc: 'Deux missions secrètes chacun, chaque semaine.',
   },
 ];
 

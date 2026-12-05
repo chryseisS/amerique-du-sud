@@ -43,6 +43,9 @@ import Tabou from './modules/Tabou.jsx';
 import DuelVocabulaire from './modules/DuelVocabulaire.jsx';
 import Timeline from './modules/Timeline.jsx';
 import Wordle from './modules/Wordle.jsx';
+import Bomba from './modules/Bomba.jsx';
+import Escenarios from './modules/Escenarios.jsx';
+import Killer from './modules/Killer.jsx';
 import WordleRattrapage from './modules/WordleRattrapage.jsx';
 import JeuxCartes from './modules/JeuxCartes.jsx';
 import DetailJeuCarte from './modules/DetailJeuCarte.jsx';
@@ -133,6 +136,9 @@ function App() {
             <Route path="/jeux/mini-jeux/wordle" element={<Wordle />} />
             <Route path="/jeux/mini-jeux/wordle/rattrapage" element={<WordleRattrapage />} />
             <Route path="/jeux/mini-jeux/wordle/jour/:index" element={<Wordle />} />
+            <Route path="/jeux/mini-jeux/bomba" element={<Bomba />} />
+            <Route path="/jeux/mini-jeux/escenarios" element={<Escenarios />} />
+            <Route path="/jeux/mini-jeux/killer" element={<Killer />} />
             <Route path="/jeux/mini-jeux/cartes" element={<JeuxCartes />} />
             <Route path="/jeux/mini-jeux/cartes/:jeuId" element={<DetailJeuCarte />} />
             <Route path="/jeux/surprises" element={<Surprises />} />

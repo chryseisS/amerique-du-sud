@@ -5,19 +5,23 @@
     "raison": "Débloqué grâce au déblocage du Flamant rose",
     "defiTitre": "FLAMANT ROSE DÉBLOQUÉ",
     "texte": "Une jambe. Puis l'autre. Le flamant vous observe. Il ne pardonnera aucune chute.",
-    "declencheur": { "type": "animal", "valeur": "flamant-des-andes" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "flamant-des-andes"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
   {
     "id": "shackleton-series",
     "titre": "Expédition Shackleton",
-    "raison": "Débloqué à une date particulière",
+    "raison": "Débloqué avec le mot de passe de l'expédition",
     "defiTitre": "L'EXPÉDITION SHACKLETON",
     "texte": "28 hommes. L'Antarctique. Deux ans loin de tout.\n\nTous sont rentrés.\n\nAujourd'hui, vous rejoignez l'équipage.\n\nSortez la boîte. Jouez.",
-    "declencheur": { "type": "date", "valeur": "2027-05-10" },
-    "titreVerrou": "A un moment particulier",
-    "conditionVerrou": "Se débloque le 10 mai 2027"
+    "declencheur": { "type": "mot-de-passe", "valeur": "ENDURANCE" },
+    "indice": "La banquise craque tout autour de la coque.\n\nUn marin couvert de givre vous barre le passage : « Mot de passe ? »",
+    "titreVerrou": "Le grand froid",
+    "conditionVerrou": "Là où la glace ne lâche jamais prise"
   },
   {
     "id": "retrospective-6-mois",
@@ -35,7 +39,10 @@
       "Quel est ton endroit préféré ?",
       "Quelle est ta plus grosse attente pour les mois à venir ?"
     ],
-    "declencheur": { "type": "date", "valeur": "2027-10-20" },
+    "declencheur": {
+      "type": "date",
+      "valeur": "2027-10-20"
+    },
     "titreVerrou": "A un moment particulier",
     "conditionVerrou": "Se débloque le 20 octobre 2027"
   },
@@ -43,7 +50,10 @@
     "id": "ausangate",
     "titre": "Trek Ausangate",
     "raison": "Débloqué au départ du trek",
-    "declencheur": { "type": "mot-de-passe", "valeur": "APU" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "APU"
+    },
     "titreVerrou": "Le territoire des géants",
     "conditionVerrou": "Là où les montagnes touchent les nuages",
     "indice": "Le vent siffle entre les géants de pierre. \n\nUn berger te fixe sans bouger : « Mot de passe ? »",
@@ -87,7 +97,10 @@
     "raison": "Débloqué en voyant un lama",
     "defiTitre": "LAMALITO A DISPARU",
     "texte": "Plusieurs lamas se sont échappés… Mais Lamalito a peur et s'est caché. Aide-le à retrouver son chemin.",
-    "declencheur": { "type": "animal", "valeur": "lama" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "lama"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -97,7 +110,10 @@
     "raison": "Débloqué en voyant un toucan",
     "defiTitre": "7 DIFFÉRENCES",
     "texte": "Deux images. Un animal. Sept différences se cachent entre les deux. \n\nSaurez-vous toutes les retrouver ?",
-    "declencheur": { "type": "animal", "valeur": "toucan-montagnard" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "toucan-montagnard"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -107,7 +123,10 @@
     "raison": "Débloqué en voyant un condor",
     "defiTitre": "LE CONDOR VOUS DÉFIE",
     "texte": "Déployez vos ailes. Gardez-les bien écartées. \n\nLe dernier à les baisser gagne. \n\nLe perdant reçoit un gage.",
-    "declencheur": { "type": "animal", "valeur": "condor-des-andes" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "condor-des-andes"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -117,7 +136,10 @@
     "raison": "Débloqué en voyant un fou à pieds bleus",
     "defiTitre": "DANSE NUPTIALE DÉBLOQUÉE",
     "texte": "Le fou à pieds bleus a décidé de vous montrer ses talents. \n\nÀ vous de faire mieux. \n\nImitez sa danse. \n\nLe plus convaincant gagne.",
-    "declencheur": { "type": "animal", "valeur": "fou-a-pieds-bleus" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "fou-a-pieds-bleus"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -127,7 +149,10 @@
     "raison": "Débloqué en voyant un singe",
     "defiTitre": "COPIE-MOI SI TU PEUX",
     "texte": "Un joueur commence. L'autre doit reproduire ses mouvements. \n\nMais attention… ça devient de plus en plus compliqué. \n\nPuis on inverse les rôles.",
-    "declencheur": { "type": "animal", "valeur": "singe-hurleur" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "singe-hurleur"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -137,7 +162,10 @@
     "raison": "Débloqué en voyant une otarie",
     "defiTitre": "NEZ DE TRAVAIL",
     "texte": "Choisissez chacun un objet. Placez-le sur votre nez. \n\nQui le gardera le plus longtemps ? \n\nL'otarie vous regarde. \n\nFaites honneur à la profession.",
-    "declencheur": { "type": "animal", "valeur": "otaries-des-galapagos" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "otaries-des-galapagos"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -147,7 +175,10 @@
     "raison": "Débloqué en voyant un alpaga",
     "defiTitre": "CRACHEUR DES ANDES",
     "texte": "L'alpaga vous observe. Il est temps de lui faire honneur.\n\nL'épreuve est simple : qui est capable de cracher le plus loin ?\n\nMais pour éviter de finir à l'hôpital vétérinaire, aujourd'hui on remplace la salive par… de l'eau.\n\nChacun prend une gorgée et tente de propulser son jet le plus loin possible.\n\n3… 2… 1… CRACHEZ !",
-    "declencheur": { "type": "animal", "valeur": "alpaga" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "alpaga"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -157,7 +188,10 @@
     "raison": "Débloqué en voyant un nandou de Darwin",
     "defiTitre": "MODE NANDOU ACTIVÉ",
     "texte": "Le nandou de Darwin court vite. Très vite. Sans ses bras.\n\nMalheureusement, vous n'avez ni ses jambes, ni son talent.\n\nVous allez donc devoir courir bras complètement collés au corps.\n\nUne course. Une ligne d'arrivée.\n\nLe premier arrivé gagne.",
-    "declencheur": { "type": "animal", "valeur": "nandou-de-darwin" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "nandou-de-darwin"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -167,7 +201,10 @@
     "raison": "Débloqué en voyant un manchot",
     "defiTitre": "PINGOUIN EN VUE",
     "texte": "Pour célébrer votre rencontre avec ce magnifique oiseau, vous allez devoir reproduire sa technique de déplacement.\n\nPieds joints. Bras collés au corps.\n\nInterdiction de séparer les pieds.\n\nInterdiction d'utiliser les bras.\n\nInterdiction de se demander pourquoi vous faites ça.",
-    "declencheur": { "type": "animal", "valeur": "manchot-de-magellan" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "manchot-de-magellan"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -177,7 +214,10 @@
     "raison": "Débloqué en voyant un castor",
     "defiTitre": "ARCHITECTE",
     "texte": "Le castor est un bâtisseur.\n\nIl construit des barrages avec ce qu'il trouve.\n\nVous allez donc devoir prouver que vous êtes capables d'en faire autant.\n\nMission : construire la tour la plus haute possible.\n\nUne seule règle :\n\nVous ne pouvez utiliser que des éléments trouvés au sol.\n\nPas de matériel apporté.\n\nPas de triche.\n\nPas de colle.\n\nPas de castor pour vous aider.",
-    "declencheur": { "type": "animal", "valeur": "castor" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "castor"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -187,7 +227,10 @@
     "raison": "Débloqué en voyant un crabe de lave",
     "defiTitre": "MODE CRABE ACTIVÉ",
     "texte": "Le crabe de lave ne marche pas comme vous.\n\nIl avance… de côté.\n\nÀ votre tour.\n\nPlacez-vous sur la ligne de départ et préparez-vous pour la course la moins naturelle de votre vie.\n\nVous devez rejoindre l'arrivée uniquement en déplacement latéral.",
-    "declencheur": { "type": "animal", "valeur": "crabe-de-lave" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "crabe-de-lave"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -197,7 +240,10 @@
     "raison": "Débloqué en voyant un tapir",
     "defiTitre": "NEZ DU TAPIR",
     "texte": "Le tapir vous prête son incroyable flair.\n\nFermez les yeux.\n\nCinq objets sont placés devant vous. Votre mission : les reconnaître uniquement avec votre nez.",
-    "declencheur": { "type": "animal", "valeur": "tapir" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "tapir"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -207,7 +253,10 @@
     "raison": "Débloqué en voyant un cormoran aptère",
     "defiTitre": "LES BRAS SONT SURCOTÉS",
     "texte": "Pendant les 24 prochaines heures, chacun gagne un pouvoir spécial :\n\nÀ n'importe quel moment, tu peux déclarer à l'autre :\n« Là, tu dois faire ça sans les bras ! »\n\nManger, boire, mettre ses chaussures, prendre une photo… n'importe quelle action peut devenir un défi.\n\nL'autre devra alors s'exécuter.",
-    "declencheur": { "type": "animal", "valeur": "cormoran-aptere" },
+    "declencheur": {
+      "type": "animal",
+      "valeur": "cormoran-aptere"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -270,7 +319,10 @@
     "raison": "Débloqué après 50 burpees à plus de 5000 m",
     "defiTitre": "LE POUMON DES ANDES",
     "texte": "Vous avez survécu aux 50 burpees à plus de 5000 mètres.\n\nFélicitations.\n\nMais malheureusement…\n\nCe n'est pas terminé.\n\nMaintenant, place à l'épreuve ultime : JUMPING JACKS JUSQU'À L'ÉLIMINATION.\n\nLes deux commencent en même temps.\n\nLe premier qui s'arrête a perdu.",
-    "declencheur": { "type": "defi", "valeur": "burpees-5000" },
+    "declencheur": {
+      "type": "defi",
+      "valeur": "burpees-5000"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -280,7 +332,10 @@
     "raison": "Débloqué après avoir monté à pied de La Paz à El Alto",
     "defiTitre": "LE QUIZ DE LA MONTÉE",
     "texte": "Vous venez de traverser La Paz jusqu'à El Alto à pied.\n\nVous avez vu des rues, des bâtiments, des montagnes, des gens, des chiens… et probablement beaucoup de choses que vous avez déjà oubliées.\n\nÀ tour de rôle, essayez de citer le plus de choses possibles que vous avez vues pendant la montée.\n\nLe premier qui sèche perd.",
-    "declencheur": { "type": "defi", "valeur": "la-paz-el-alto" },
+    "declencheur": {
+      "type": "defi",
+      "valeur": "la-paz-el-alto"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -290,7 +345,10 @@
     "raison": "Débloqué après un apéro à plus de 4000 m",
     "defiTitre": "LE QUIZ DE L'ALTITUDE",
     "texte": "À plus de 4000 mètres, l'alcool n'est pas la seule chose qui peut vous faire tourner la tête.\n\nChacun prépare 10 questions sur vos souvenirs de voyage pour l'autre.\n\nUne question peut porter sur un lieu, un animal, une anecdote, une rencontre, un repas ou un moment complètement absurde.\n\n10 questions chacun.\n\nLe perdant devra reconnaître qu'il connaît moins bien votre voyage que l'autre.",
-    "declencheur": { "type": "defi", "valeur": "apero-4000" },
+    "declencheur": {
+      "type": "defi",
+      "valeur": "apero-4000"
+    },
     "titreVerrou": "Surprise mystère",
     "conditionVerrou": "Pas encore débloqué"
   },
@@ -300,7 +358,10 @@
     "raison": "Débloqué à l'arrivée sur l'île de Pâques",
     "defiTitre": "PREMIER MOAÏ DÉBLOQUÉ",
     "texte": "Votre première rencontre avec les Moaïs mérite une trace. Regardez bien. Puis dessinez-en un, chacun. Le meilleur dessin gagne.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "HANGAROA" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "HANGAROA"
+    },
     "indice": "L'île se dessine à l'horizon.\n\nUn habitant vous arrête : « Mot de passe ? »",
     "titreVerrou": "Terre en vue !",
     "conditionVerrou": "Au bout du monde, face aux pierres."
@@ -311,7 +372,10 @@
     "raison": "Débloqué au départ du trek du Salkantay",
     "defiTitre": "LE TRÉSOR DU SALKANTAY",
     "texte": "Après analyse de tes compétences d'aventurier, l'organisation a conclu que tu n'étais absolument pas prêt.\n\nNous avons donc pris une décision importante : tu as besoin d'un équipement officiel.\n\nUn colis t'attend. À toi de découvrir ton nouveau matériel !",
-    "declencheur": { "type": "mot-de-passe", "valeur": "CHASQUI" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "CHASQUI"
+    },
     "indice": "Le sentier grimpe vers la montagne sauvage.\n\nLe guide te barre la route : « Mot de passe ? »",
     "titreVerrou": "Le colis mystère",
     "conditionVerrou": "Au pied d'une montagne qui veille"
@@ -322,7 +386,10 @@
     "raison": "Débloqué pour comprendre les légendes de l'ile",
     "defiTitre": "LÉGENDE DE RAPA NUI DÉBLOQUÉE",
     "texte": "Une jeune fille. Une grand-mère disparue. Une île qui cache encore les secrets de ses ancêtres.\n\nPour retrouver sa grand-mère et protéger les terres de sa famille, elle devra suivre les indices laissés derrière elle et résoudre les mystères de Rapa Nui.\n\nSon histoire est maintenant entre vos mains.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "MANUTARA" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "MANUTARA"
+    },
     "indice": "Les Moaïs tournent le dos à l'océan. Ils veillent sur les vivants.\n\nUne vieille femme vous interpelle : « Mot de passe ? »",
     "titreVerrou": "Le secret des ancêtres",
     "conditionVerrou": "Sur une ile qui garde ses secrets..."
@@ -331,7 +398,10 @@
     "id": "huayhuash",
     "titre": "Trek Huayhuash",
     "raison": "Débloqué au départ du trek",
-    "declencheur": { "type": "mot-de-passe", "valeur": "YERUPAJA" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "YERUPAJA"
+    },
     "titreVerrou": "Au pied des glaces éternelles",
     "conditionVerrou": "Quand le sentier s'enfonce dans la cordillère...",
     "indice": "Le sentier s'enfonce dans la cordillère.\n\nUn muletier vous barre la route : « Mot de passe ? »",
@@ -387,15 +457,250 @@
     ]
   },
   {
+    "id": "escape-game-santiago",
+    "titre": "Évadez-vous",
+    "raison": "Débloqué pour un escape game à Santiago",
+    "defiTitre": "ESCAPE GAME DÉBLOQUÉ",
+    "texte": "Houdini sortait de n'importe quelle prison, de n'importe quelles menottes, de n'importe quelle malle.\n\nAujourd'hui, c'est votre tour.\n\nUne porte qui se referme. Des cadenas. Des énigmes. Et le chrono qui tourne.\n\nFouillez tout. Ne paniquez pas. Sortez.",
+    "declencheur": { "type": "mot-de-passe", "valeur": "HOUDINI" },
+    "indice": "Une lourde porte se referme derrière vous. Clic.\n\nUn gardien fait tourner son trousseau de clés : « Mot de passe ? »",
+    "titreVerrou": "Portes closes",
+    "conditionVerrou": "Là où vos nerfs seront mis à rude épreuve"
+  },
+  {
+    "id": "escape-tupac-amaru",
+    "titre": "Au secours de Túpac Amaru",
+    "raison": "Débloqué pour un escape game en extérieur à Cusco",
+    "defiTitre": "MISSION DÉBLOQUÉE",
+    "texte": "Aujourd'hui, Cusco devient votre plateau de jeu.\n\nDes places, des ruelles, des énigmes, et une mission : venir en aide à Túpac Amaru.\n\nDe la Plaza de Armas à San Blas, ouvrez l'œil. Courez. Réfléchissez vite.\n\nL'histoire du Pérou est entre vos mains.",
+    "declencheur": { "type": "mot-de-passe", "valeur": "AMARU" },
+    "indice": "Les pavés résonnent sous vos pas.\n\nUn messager essoufflé vous attrape par le bras : « Mot de passe ? »",
+    "titreVerrou": "Un messager vous attend",
+    "conditionVerrou": "Dans les rues de l'ancienne capitale"
+  },
+  {
     "id": "escape-galapagos-origen",
     "titre": "ORIGEN",
     "raison": "Débloqué aux îles Galápagos",
     "defiTitre": "ORIGEN : DOSSIER OUVERT",
     "texte": "Le docteur Ramos Arévalo a disparu.\n\nSon carnet est incomplet. Ses dernières notes parlent d'une fondation, d'expériences interdites et d'animaux qui ne sont pas tout à fait ce qu'ils semblent être.\n\nL'enquête commence maintenant. Ouvrez le dossier.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "DARWIN" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "DARWIN"
+    },
     "indice": "Une tortue géante vous barre la route. Elle semble attendre un mot de passe.",
     "titreVerrou": "Dossier classifié",
     "conditionVerrou": "A l'endroit exact où la science a dérapé"
+  },
+  {
+    "id": "hotel-copacabana",
+    "titre": "Nuit chez les lutins",
+    "raison": "Débloque la nuit à l'hôtel Las Olas à Copacabana",
+    "defiTitre": "La maison champignon",
+    "texte": "Ce soir, pas de chambre d'hôtel classique.\n\nVous dormez dans un champignon.\n\nUne vraie maison de conte de fées, au bord du lac, avec peut-être quelques lutins qui vous observent depuis les sous-bois.\n\nBienvenue chez eux.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "HONGO"
+    },
+    "indice": "Le chemin s'enfonce entre les arbres, au bord du lac.\n\nUn lutin à chapeau pointu vous barre la route : « Mot de passe ? »",
+    "titreVerrou": "Le refuge des sous-bois",
+    "conditionVerrou": "Quand la nuit prend une forme inattendue"
+  },
+  {
+    "id": "nuit-mindo",
+    "titre": "Une nuit dans les arbres",
+    "raison": "Débloqué pour une nuit à Mindo",
+    "defiTitre": "Au plus près des nuages",
+    "texte": "Cette nuit, vous ne dormez pas au pied des arbres.\n\nVous dormez dedans.\n\nPerchés dans la forêt de nuages, avec les oiseaux pour voisins et la brume pour couverture.\n\nOn ne regarde pas en bas.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "COLIBRI"
+    },
+    "indice": "La brume avale la forêt.\n\nUn colibri s'arrête devant vous, immobile : « Mot de passe ? »",
+    "titreVerrou": "Perchés dans la brume",
+    "conditionVerrou": "Là-haut, quelque part"
+  },
+  {
+    "id": "parapente-la-paz",
+    "titre": "Dans les airs",
+    "raison": "Débloqué pour l'activité suivante : parapente",
+    "defiTitre": "Envol au-dessus des Andes",
+    "texte": "Aujourd'hui, le sol n'est plus une option.\n\nVous allez voler au-dessus des Andes, accrochés à une voile et à la confiance que vous avez en votre pilote.\n\nRespirez. Courez quand on vous le dit.\n\nEt surtout, ne vous arrêtez pas de courir.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "ICARE"
+    },
+    "indice": "Le vent se lève au bord du vide.\n\nUn aigle vous toise, sans bouger : « Mot de passe ? »",
+    "titreVerrou": "L'appel du vide",
+    "conditionVerrou": "Là où le sol décide de vous lâcher"
+  },
+  {
+    "id": "dome-vallee-sacree",
+    "titre": "Une nuit dans une bulle",
+    "raison": "Débloqué pour la nuit en dôme à Cuzco",
+    "defiTitre": "Une nuit sous la voûte",
+    "texte": "Ce soir, le plafond a disparu.\n\nIl ne reste qu'une bulle, les montagnes de la Vallée sacrée, et la Voie lactée juste au-dessus de vos têtes.\n\nÉteignez les écrans.\n\nLevez les yeux.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "POLAIRE"
+    },
+    "indice": "Le soir tombe sur la Vallée sacrée.\n\nUn gardien des étoiles lève sa lanterne : « Mot de passe ? »",
+    "titreVerrou": "Le cocon",
+    "conditionVerrou": "Quand les murs disparaissent pour laisser entrer la nuit"
+  },
+  {
+    "id": "food-tour-sucre",
+    "titre": "Festin dans la ville blanche",
+    "raison": "Débloqué pour l'activité suivante : food tour à Sucre",
+    "defiTitre": "À table dans la ville blanche",
+    "texte": "Aujourd'hui, c'est la ville qui vous nourrit.\n\nDe saveur en saveur, de façade blanche en façade blanche, avec un seul règlement : tout goûter.\n\nPas de régime. Pas de timidité.\n\nÀ table !",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "CACAO"
+    },
+    "indice": "Les façades blanches brillent sous le soleil.\n\nUne vendeuse de rue vous barre la route, un plateau dans les mains : « Mot de passe ? »",
+    "titreVerrou": "La piste des saveurs",
+    "conditionVerrou": "Entre les façades blanches de la capitale"
+  },
+  {
+    "id": "restaurant-kjolle",
+    "titre": "Table d'exception",
+    "raison": "Débloqué pour un repas au restaurant Kjolle",
+    "defiTitre": "Expérience gastronomique",
+    "texte": "Ce soir, on ne dîne pas : on goûte les Andes.\n\nDes fleurs, des couleurs, des produits venus de toutes les altitudes, assiette après assiette.\n\nUne table réservée à votre nom, un menu dégustation, et un dîner dont vous parlerez longtemps.\n\nLes couverts de camping restent à la maison.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "KJOLLE"
+    },
+    "indice": "Une lueur dorée filtre derrière une porte.\n\nUn maître d'hôtel vous barre l'entrée, un menu à la main : « Mot de passe ? »",
+    "titreVerrou": "L'alchimie des couleurs",
+    "conditionVerrou": "Là où la terre et l'océan se rencontrent dans le silence"
+  },
+  {
+    "id": "restaurant-merito",
+    "titre": "Soirée chez Merito",
+    "raison": "Débloqué pour un repas au restaurant Merito",
+    "defiTitre": "Diner d'exception débloqué",
+    "texte": "Ce soir, cap sur le Venezuela, sans quitter Lima.\n\nUn chef venu de Caracas, une cuisine faite de voyages et de souvenirs, et une table prête pour vous deux.\n\nEntre deux villes, entre deux cultures : bon appétit.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "MERITO"
+    },
+    "indice": "Une musique caribéenne s'échappe d'une porte entrouverte.\n\nUn cuisinier s'essuie les mains sur son tablier : « Mot de passe ? »",
+    "titreVerrou": "Entre Lima et Caracas",
+    "conditionVerrou": "Quelque part entre ces deux villes"
+  },
+  {
+    "id": "planetarium-cusco",
+    "titre": "Le ciel des Incas",
+    "raison": "Débloqué pour la visite du planétarium de Cusco",
+    "defiTitre": "LE CIEL DES INCAS DÉBLOQUÉ",
+    "texte": "Les Incas ne regardaient pas seulement les étoiles.\n\nIls lisaient aussi les zones sombres entre elles, où ils voyaient une lama, un serpent, un crapaud.\n\nCe soir, c'est vous qui levez les yeux.\n\nInstallez-vous. Le ciel va vous raconter une histoire.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "GALAXIA"
+    },
+    "indice": "La nuit tombe.\n\nUn vieil astronome pointe son bâton vers le ciel : « Mot de passe ? »",
+    "titreVerrou": "Le ciel à l'envers",
+    "conditionVerrou": "Là où les anciens lisaient dans le noir"
+  },
+  {
+    "id": "food-tour-arequipa",
+    "titre": "Arequipa après la nuit",
+    "raison": "Débloqué pour le food tour nocturne à Arequipa",
+    "defiTitre": "VISITE GASTRONOMIQUE NOCTURNE",
+    "texte": "La nuit tombe sur Arequipa, et avec elle l'appétit.\n\nCe soir, vous suivez un guide de table en table, de spécialité en spécialité, aux pieds des volcans.\n\nPrévoyez de la place.\n\nBeaucoup de place.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "SILLAR"
+    },
+    "indice": "Le volcan veille, la ville s'illumine.\n\nUne cuisinière brandit sa cuillère en bois : « Mot de passe ? »",
+    "titreVerrou": "Ronde de nuit",
+    "conditionVerrou": "Quand les volcans dorment"
+  },
+  {
+    "id": "restaurant-somos",
+    "titre": "Une table à Quito",
+    "raison": "Débloqué pour un repas au restaurant Somos",
+    "defiTitre": "DÎNER D'EXCEPTION DÉBLOQUÉ",
+    "texte": "Ce soir, vous êtes attendus à Somos.\n\nUn menu dégustation, l'Équateur dans l'assiette, et une table pour deux.\n\nVous avez traversé le pays. Maintenant, laissez-le vous raconter son histoire par ses saveurs.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "SOMOS"
+    },
+    "indice": "La ville s'allume sous les montagnes.\n\nUn cuisinier vous accueille sur le seuil : « Mot de passe ? »",
+    "titreVerrou": "Le cercle du feu",
+    "conditionVerrou": "Quelque part dans la capitale, au-dessus des nuages"
+  },
+  {
+    "id": "restaurant-nuema",
+    "titre": "Trois prénoms, une table",
+    "raison": "Débloqué pour un repas au restaurant Nuema",
+    "defiTitre": "DÎNER D'EXCEPTION DÉBLOQUÉ",
+    "texte": "Ce soir, vous dînez chez Nuema.\n\nUn nom inventé à partir des prénoms de trois enfants. Une cuisine née d'une famille, et l'une des tables les plus remarquées d'Équateur.\n\nEt parmi ces prénoms, il y en a un que tu connais bien.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "NUEMA"
+    },
+    "indice": "Une porte discrète, une lumière chaude.\n\nUne petite voix vous arrête : « Mot de passe ? »",
+    "titreVerrou": "Un nom né d'une famille",
+    "conditionVerrou": "Là où 3 prénoms se cachent en un seul mot"
+  },
+  {
+    "id": "plongee-ushuaia",
+    "titre": "Au fond du canal",
+    "raison": "Débloqué pour la plongée en eau froide à Ushuaïa",
+    "defiTitre": "PLONGÉE AU BOUT DU MONDE",
+    "texte": "Vous êtes déjà au bout du monde.\n\nIl est temps d'aller encore plus loin : sous la surface.\n\nEau glacée, combinaison épaisse, silence total.\n\nLe canal Beagle vous attend.\n\nRespirez. Ne pensez pas à la température.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "BEAGLE"
+    },
+    "indice": "Le vent glacé balaie le port.\n\nUn manchot en combinaison vous barre la route : « Mot de passe ? »",
+    "titreVerrou": "Le grand frisson",
+    "conditionVerrou": "Au bout du bout du monde"
+  },
+  {
+    "id": "observatoire-leoncito",
+    "titre": "La nuit aux mille yeux",
+    "raison": "Débloqué pour la nuit à l'observatoire d'El Leoncito",
+    "defiTitre": "UNE NUIT SOUS LES ÉTOILES",
+    "texte": "Ce soir, la nuit commence vraiment.\n\nLoin de toute lumière, sous un ciel d'une pureté rare, vous allez découvrir ce que font les étoiles quand personne ne les dérange.\n\nUn observatoire, un télescope, et toute la nuit pour lever les yeux.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "ESTRELLAS"
+    },
+    "indice": "La piste de poussière s'arrête au pied des montagnes.\n\nUn gardien aux yeux brillants lève son télescope : « Mot de passe ? »",
+    "titreVerrou": "La nuit aux mille yeux",
+    "conditionVerrou": "Loin des lumières, là où le ciel redevient noir"
+  },
+  {
+    "id": "plongee-moai",
+    "titre": "Les gardiens du fond",
+    "raison": "Débloqué pour la plongée avec le moaï à l'île de Pâques",
+    "defiTitre": "RENCONTRE SOUS-MARINE",
+    "texte": "Les moaïs regardent l'île.\n\nAujourd'hui, vous allez les regarder depuis l'océan.\n\nSous la surface, dans les eaux claires de Rapa Nui, un géant de pierre vous attend.\n\nPrenez votre souffle.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "BUCEO"
+    },
+    "indice": "L'océan se retire doucement sur la côte de basalte.\n\nUn pêcheur rapanui vous tend un masque : « Mot de passe ? »",
+    "titreVerrou": "Les gardiens du fond",
+    "conditionVerrou": "Sous la surface, face à la pierre"
+  },
+  {
+    "id": "restaurant-incantum",
+    "titre": "Réservé aux sorciers",
+    "raison": "Débloqué pour un repas au restaurant Incantum",
+    "defiTitre": "BIENVENUE À LA TABLE DES SORCIERS",
+    "texte": "Ce soir, la magie s'invite à table.\n\nBaguettes, potions et festin : bienvenue dans un restaurant sorti tout droit d'une école de sorcellerie.\n\nLaissez votre scepticisme au vestiaire.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "LUMOS"
+    },
+    "indice": "Un hibou vous observe depuis un perchoir.\n\nUn sorcier vous barre la route : « Mot de passe ? »",
+    "titreVerrou": "Une porte pas comme les autres",
+    "conditionVerrou": "Elle ne s'ouvre pas pour tout le monde"
   },
   {
     "id": "fin-voyage",
@@ -403,7 +708,10 @@
     "defiTitre": "SOUVENIRS DÉFORMÉS",
     "raison": "Débloqué à la fin du voyage",
     "texte": "Vous pensiez connaître les endroits que vous avez visités ?\n\nPas si sûr…\n\nCertains de vos souvenirs ont été complètement transformés.\n\nSaurez-vous reconnaître votre voyage… sous sa forme la plus étrange ?",
-    "declencheur": { "type": "date", "valeur": "2028-09-28" },
+    "declencheur": {
+      "type": "date",
+      "valeur": "2028-09-28"
+    },
     "titreVerrou": "A un moment particulier",
     "conditionVerrou": "Se débloque le 25 février 2028"
   },
@@ -413,7 +721,10 @@
     "raison": "Débloqué au passage de la frontière équatorienne",
     "defiTitre": "NOUVEAU PAYS, NOUVEAUX NUAGES",
     "texte": "Chacun doit trouver 3 animaux dans les nuages.\n\nSi l'autre ne voit pas votre animal… convainquez-le.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "CERO" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "CERO"
+    },
     "indice": "Poste-frontière.\n\nLe douanier lève les yeux : « Mot de passe ? »",
     "titreVerrou": "Frontière équatorienne",
     "conditionVerrou": "À un endroit particulier"
@@ -424,7 +735,10 @@
     "raison": "Débloqué au passage de la frontière péruvienne",
     "defiTitre": "SAFARI PHOTO DÉBLOQUÉ",
     "texte": "Votre mission : trouver et photographier le plus bel animal du pays.\n\nÀ la fin du séjour : une photo gagnera la couronne.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "COLCA" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "COLCA"
+    },
     "indice": "Poste-frontière.\n\nLe douanier lève les yeux : « Mot de passe ? »",
     "titreVerrou": "Frontière péruvienne",
     "conditionVerrou": "À un endroit particulier"
@@ -435,7 +749,10 @@
     "raison": "Débloqué au passage de la frontière bolivienne",
     "defiTitre": "MARCHÉ DÉBLOQUÉ",
     "texte": "Vous avez chacun 5 €.\n\nVotre mission : acheter à l'autre la nourriture la plus originale possible.\n\nEt oui… il faudra la manger.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "MERCADO" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "MERCADO"
+    },
     "indice": "Poste-frontière.\n\nLe douanier lève les yeux : « Mot de passe ? »",
     "titreVerrou": "Frontière bolivienne",
     "conditionVerrou": "À un endroit particulier"
@@ -446,7 +763,10 @@
     "raison": "Débloqué au passage de la frontière argentine",
     "defiTitre": "LE JUSTE PRIX",
     "texte": "Au prochain magasin, chacun choisit un produit.\n\nDevinez son prix.\n\nLe plus proche remporte la manche.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "ASADO" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "ASADO"
+    },
     "indice": "Poste-frontière.\n\nLe douanier lève les yeux : « Mot de passe ? »",
     "titreVerrou": "Frontière argentine",
     "conditionVerrou": "À un endroit particulier"
@@ -457,7 +777,10 @@
     "raison": "Débloqué au passage de la frontière chilienne",
     "defiTitre": "BATAILLE DE RIMES",
     "texte": "Le nom du pays est votre seule arme.\n\nTrouvez des mots qui riment avec lui. À tour de rôle.\n\nLe premier qui sèche… a perdu.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "NERUDA" },
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "NERUDA"
+    },
     "indice": "Poste-frontière.\n\nLe douanier lève les yeux : « Mot de passe ? »",
     "titreVerrou": "Frontière chilienne",
     "conditionVerrou": "À un endroit particulier"

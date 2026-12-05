@@ -225,7 +225,7 @@ export default function Surprises() {
                 <button key={s.id} type="button"
                         disabled={!estMotDePasse}
                         onClick={() => estMotDePasse && (ouvert === s.id ? annuler() : ouvrirChamp(s.id))}
-                        className={`flex items-center gap-3.5 bg-parchemin-carte/50 border border-parchemin-bordure border-l-[3px] ${c.accent} rounded-2xl p-4 opacity-60 text-left w-full ${estMotDePasse ? 'cursor-pointer' : ''}`}>
+                        className={`flex items-center gap-3.5 bg-parchemin-carte/50 border border-parchemin-bordure border-l-[3px] ${c.accent} rounded-2xl p-4 opacity-80 text-left w-full ${estMotDePasse ? 'cursor-pointer' : ''}`}>
                   <div className={`shrink-0 w-11 h-11 rounded-full flex items-center justify-center ${c.fond} border ${c.bordure}`}>
                     <Lock className={`w-5 h-5 ${c.icone}`} strokeWidth={1.8} />
                   </div>

@@ -1,0 +1,5535 @@
+[
+  {
+    "id": 1,
+    "syllabe": "CA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "casa",
+        "fr": "maison"
+      },
+      {
+        "es": "cama",
+        "fr": "lit"
+      },
+      {
+        "es": "vaca",
+        "fr": "vache"
+      },
+      {
+        "es": "cabeza",
+        "fr": "tête"
+      },
+      {
+        "es": "boca",
+        "fr": "bouche"
+      },
+      {
+        "es": "cansado",
+        "fr": "fatigué"
+      },
+      {
+        "es": "pescado",
+        "fr": "poisson (à manger)"
+      },
+      {
+        "es": "barca",
+        "fr": "barque"
+      },
+      {
+        "es": "caballo",
+        "fr": "cheval"
+      },
+      {
+        "es": "café",
+        "fr": "café"
+      },
+      {
+        "es": "calle",
+        "fr": "rue"
+      },
+      {
+        "es": "caro",
+        "fr": "cher"
+      },
+      {
+        "es": "cara",
+        "fr": "visage"
+      },
+      {
+        "es": "buscar",
+        "fr": "chercher"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "syllabe": "CO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "coche",
+        "fr": "voiture (Esp.)"
+      },
+      {
+        "es": "comida",
+        "fr": "nourriture, repas"
+      },
+      {
+        "es": "cocina",
+        "fr": "cuisine"
+      },
+      {
+        "es": "loco",
+        "fr": "fou"
+      },
+      {
+        "es": "poco",
+        "fr": "peu"
+      },
+      {
+        "es": "barco",
+        "fr": "bateau"
+      },
+      {
+        "es": "corazón",
+        "fr": "cœur"
+      },
+      {
+        "es": "color",
+        "fr": "couleur"
+      },
+      {
+        "es": "comer",
+        "fr": "manger"
+      },
+      {
+        "es": "cosa",
+        "fr": "chose"
+      },
+      {
+        "es": "comprar",
+        "fr": "acheter"
+      },
+      {
+        "es": "conocer",
+        "fr": "connaître"
+      },
+      {
+        "es": "rico",
+        "fr": "riche ; délicieux"
+      },
+      {
+        "es": "con",
+        "fr": "avec"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "syllabe": "PA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "pan",
+        "fr": "pain"
+      },
+      {
+        "es": "papa",
+        "fr": "pomme de terre (Am. lat.)"
+      },
+      {
+        "es": "padre",
+        "fr": "père"
+      },
+      {
+        "es": "pájaro",
+        "fr": "oiseau"
+      },
+      {
+        "es": "país",
+        "fr": "pays"
+      },
+      {
+        "es": "zapato",
+        "fr": "chaussure"
+      },
+      {
+        "es": "paraguas",
+        "fr": "parapluie"
+      },
+      {
+        "es": "espalda",
+        "fr": "dos"
+      },
+      {
+        "es": "para",
+        "fr": "pour"
+      },
+      {
+        "es": "pasar",
+        "fr": "passer"
+      },
+      {
+        "es": "papel",
+        "fr": "papier"
+      },
+      {
+        "es": "pagar",
+        "fr": "payer"
+      },
+      {
+        "es": "pared",
+        "fr": "mur (intérieur)"
+      },
+      {
+        "es": "palabra",
+        "fr": "mot"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "syllabe": "PE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "perro",
+        "fr": "chien"
+      },
+      {
+        "es": "pelo",
+        "fr": "cheveux"
+      },
+      {
+        "es": "pequeño",
+        "fr": "petit"
+      },
+      {
+        "es": "pez",
+        "fr": "poisson (vivant)"
+      },
+      {
+        "es": "peligro",
+        "fr": "danger"
+      },
+      {
+        "es": "espejo",
+        "fr": "miroir"
+      },
+      {
+        "es": "pera",
+        "fr": "poire"
+      },
+      {
+        "es": "pelota",
+        "fr": "ballon"
+      },
+      {
+        "es": "pero",
+        "fr": "mais"
+      },
+      {
+        "es": "película",
+        "fr": "film"
+      },
+      {
+        "es": "persona",
+        "fr": "personne"
+      },
+      {
+        "es": "pensar",
+        "fr": "penser"
+      },
+      {
+        "es": "pedir",
+        "fr": "demander, commander"
+      },
+      {
+        "es": "pena",
+        "fr": "peine"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "syllabe": "PO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "pollo",
+        "fr": "poulet"
+      },
+      {
+        "es": "pozo",
+        "fr": "puits"
+      },
+      {
+        "es": "postre",
+        "fr": "dessert"
+      },
+      {
+        "es": "polvo",
+        "fr": "poussière"
+      },
+      {
+        "es": "tiempo",
+        "fr": "temps ; météo"
+      },
+      {
+        "es": "campo",
+        "fr": "campagne, champ"
+      },
+      {
+        "es": "esposo",
+        "fr": "époux"
+      },
+      {
+        "es": "policía",
+        "fr": "police"
+      },
+      {
+        "es": "poder",
+        "fr": "pouvoir"
+      },
+      {
+        "es": "pobre",
+        "fr": "pauvre"
+      },
+      {
+        "es": "poner",
+        "fr": "mettre"
+      },
+      {
+        "es": "poco",
+        "fr": "peu"
+      },
+      {
+        "es": "porque",
+        "fr": "parce que"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "syllabe": "MA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "mano",
+        "fr": "main"
+      },
+      {
+        "es": "madre",
+        "fr": "mère"
+      },
+      {
+        "es": "mañana",
+        "fr": "demain ; matin"
+      },
+      {
+        "es": "mar",
+        "fr": "mer"
+      },
+      {
+        "es": "mapa",
+        "fr": "carte (géographique)"
+      },
+      {
+        "es": "llama",
+        "fr": "lama ; flamme"
+      },
+      {
+        "es": "cama",
+        "fr": "lit"
+      },
+      {
+        "es": "manzana",
+        "fr": "pomme"
+      },
+      {
+        "es": "mamá",
+        "fr": "maman"
+      },
+      {
+        "es": "más",
+        "fr": "plus"
+      },
+      {
+        "es": "malo",
+        "fr": "mauvais"
+      },
+      {
+        "es": "maleta",
+        "fr": "valise"
+      },
+      {
+        "es": "tomar",
+        "fr": "prendre ; boire"
+      },
+      {
+        "es": "mal",
+        "fr": "mal"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "syllabe": "ME",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "mesa",
+        "fr": "table"
+      },
+      {
+        "es": "mercado",
+        "fr": "marché"
+      },
+      {
+        "es": "medio",
+        "fr": "moitié, milieu"
+      },
+      {
+        "es": "mejor",
+        "fr": "meilleur, mieux"
+      },
+      {
+        "es": "comer",
+        "fr": "manger"
+      },
+      {
+        "es": "mentira",
+        "fr": "mensonge"
+      },
+      {
+        "es": "médico",
+        "fr": "médecin"
+      },
+      {
+        "es": "camello",
+        "fr": "chameau"
+      },
+      {
+        "es": "mes",
+        "fr": "mois"
+      },
+      {
+        "es": "menos",
+        "fr": "moins"
+      },
+      {
+        "es": "mermelada",
+        "fr": "confiture"
+      },
+      {
+        "es": "metro",
+        "fr": "métro ; mètre"
+      },
+      {
+        "es": "merienda",
+        "fr": "goûter"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "syllabe": "MI",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "amigo",
+        "fr": "ami"
+      },
+      {
+        "es": "camino",
+        "fr": "chemin"
+      },
+      {
+        "es": "miedo",
+        "fr": "peur"
+      },
+      {
+        "es": "familia",
+        "fr": "famille"
+      },
+      {
+        "es": "camisa",
+        "fr": "chemise"
+      },
+      {
+        "es": "minuto",
+        "fr": "minute"
+      },
+      {
+        "es": "miel",
+        "fr": "miel"
+      },
+      {
+        "es": "mitad",
+        "fr": "moitié"
+      },
+      {
+        "es": "mirar",
+        "fr": "regarder"
+      },
+      {
+        "es": "mismo",
+        "fr": "même"
+      },
+      {
+        "es": "mil",
+        "fr": "mille"
+      },
+      {
+        "es": "comida",
+        "fr": "nourriture, repas"
+      },
+      {
+        "es": "mío",
+        "fr": "à moi, mien"
+      },
+      {
+        "es": "mientras",
+        "fr": "pendant que"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "syllabe": "MO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "mono",
+        "fr": "singe"
+      },
+      {
+        "es": "momento",
+        "fr": "moment"
+      },
+      {
+        "es": "montaña",
+        "fr": "montagne"
+      },
+      {
+        "es": "moneda",
+        "fr": "pièce de monnaie"
+      },
+      {
+        "es": "mosca",
+        "fr": "mouche"
+      },
+      {
+        "es": "humo",
+        "fr": "fumée"
+      },
+      {
+        "es": "como",
+        "fr": "comme ; je mange"
+      },
+      {
+        "es": "mochila",
+        "fr": "sac à dos"
+      },
+      {
+        "es": "moto",
+        "fr": "moto"
+      },
+      {
+        "es": "amor",
+        "fr": "amour"
+      },
+      {
+        "es": "mozo",
+        "fr": "serveur (Arg., Pérou)"
+      },
+      {
+        "es": "mosquito",
+        "fr": "moustique"
+      },
+      {
+        "es": "molestar",
+        "fr": "déranger"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "syllabe": "TA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "taza",
+        "fr": "tasse"
+      },
+      {
+        "es": "tarde",
+        "fr": "après-midi ; tard"
+      },
+      {
+        "es": "puerta",
+        "fr": "porte"
+      },
+      {
+        "es": "fruta",
+        "fr": "fruit"
+      },
+      {
+        "es": "ventana",
+        "fr": "fenêtre"
+      },
+      {
+        "es": "carta",
+        "fr": "lettre ; menu"
+      },
+      {
+        "es": "maleta",
+        "fr": "valise"
+      },
+      {
+        "es": "tarjeta",
+        "fr": "carte (bancaire, de visite)"
+      },
+      {
+        "es": "también",
+        "fr": "aussi"
+      },
+      {
+        "es": "tarea",
+        "fr": "tâche ; devoirs"
+      },
+      {
+        "es": "cantar",
+        "fr": "chanter"
+      },
+      {
+        "es": "estación",
+        "fr": "gare ; saison"
+      },
+      {
+        "es": "plata",
+        "fr": "argent (métal) ; fric (Am. lat.)"
+      },
+      {
+        "es": "montaña",
+        "fr": "montagne"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "syllabe": "TO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "todo",
+        "fr": "tout"
+      },
+      {
+        "es": "tomate",
+        "fr": "tomate"
+      },
+      {
+        "es": "toro",
+        "fr": "taureau"
+      },
+      {
+        "es": "foto",
+        "fr": "photo"
+      },
+      {
+        "es": "gato",
+        "fr": "chat"
+      },
+      {
+        "es": "pato",
+        "fr": "canard"
+      },
+      {
+        "es": "auto",
+        "fr": "voiture"
+      },
+      {
+        "es": "tortuga",
+        "fr": "tortue"
+      },
+      {
+        "es": "tocar",
+        "fr": "toucher ; jouer (instrument)"
+      },
+      {
+        "es": "tomar",
+        "fr": "prendre ; boire"
+      },
+      {
+        "es": "todavía",
+        "fr": "encore (toujours)"
+      },
+      {
+        "es": "toalla",
+        "fr": "serviette (de bain)"
+      },
+      {
+        "es": "punto",
+        "fr": "point"
+      },
+      {
+        "es": "alto",
+        "fr": "haut"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "syllabe": "LA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "lago",
+        "fr": "lac"
+      },
+      {
+        "es": "lado",
+        "fr": "côté"
+      },
+      {
+        "es": "ola",
+        "fr": "vague"
+      },
+      {
+        "es": "sala",
+        "fr": "salle, salon"
+      },
+      {
+        "es": "plato",
+        "fr": "assiette ; plat"
+      },
+      {
+        "es": "playa",
+        "fr": "plage"
+      },
+      {
+        "es": "lana",
+        "fr": "laine"
+      },
+      {
+        "es": "lata",
+        "fr": "canette, boîte de conserve"
+      },
+      {
+        "es": "lavar",
+        "fr": "laver"
+      },
+      {
+        "es": "largo",
+        "fr": "long"
+      },
+      {
+        "es": "ensalada",
+        "fr": "salade"
+      },
+      {
+        "es": "lámpara",
+        "fr": "lampe"
+      },
+      {
+        "es": "chocolate",
+        "fr": "chocolat"
+      },
+      {
+        "es": "hola",
+        "fr": "bonjour"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "syllabe": "LE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "leche",
+        "fr": "lait"
+      },
+      {
+        "es": "lejos",
+        "fr": "loin"
+      },
+      {
+        "es": "letra",
+        "fr": "lettre (de l'alphabet) ; paroles"
+      },
+      {
+        "es": "león",
+        "fr": "lion"
+      },
+      {
+        "es": "calle",
+        "fr": "rue"
+      },
+      {
+        "es": "leña",
+        "fr": "bois de chauffage"
+      },
+      {
+        "es": "lengua",
+        "fr": "langue"
+      },
+      {
+        "es": "levantarse",
+        "fr": "se lever"
+      },
+      {
+        "es": "leer",
+        "fr": "lire"
+      },
+      {
+        "es": "lento",
+        "fr": "lent"
+      },
+      {
+        "es": "alegre",
+        "fr": "joyeux"
+      },
+      {
+        "es": "billete",
+        "fr": "billet (de banque)"
+      },
+      {
+        "es": "valle",
+        "fr": "vallée"
+      },
+      {
+        "es": "lechuga",
+        "fr": "laitue"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "syllabe": "LI",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "libro",
+        "fr": "livre"
+      },
+      {
+        "es": "limón",
+        "fr": "citron"
+      },
+      {
+        "es": "limpio",
+        "fr": "propre"
+      },
+      {
+        "es": "lindo",
+        "fr": "joli (Am. lat.)"
+      },
+      {
+        "es": "línea",
+        "fr": "ligne"
+      },
+      {
+        "es": "salida",
+        "fr": "sortie ; départ"
+      },
+      {
+        "es": "lista",
+        "fr": "liste"
+      },
+      {
+        "es": "liebre",
+        "fr": "lièvre"
+      },
+      {
+        "es": "limpiar",
+        "fr": "nettoyer"
+      },
+      {
+        "es": "libre",
+        "fr": "libre"
+      },
+      {
+        "es": "listo",
+        "fr": "prêt ; malin"
+      },
+      {
+        "es": "película",
+        "fr": "film"
+      },
+      {
+        "es": "alimento",
+        "fr": "aliment"
+      },
+      {
+        "es": "liso",
+        "fr": "lisse"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "syllabe": "LO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "loro",
+        "fr": "perroquet"
+      },
+      {
+        "es": "lobo",
+        "fr": "loup"
+      },
+      {
+        "es": "globo",
+        "fr": "ballon de baudruche"
+      },
+      {
+        "es": "pelo",
+        "fr": "cheveux"
+      },
+      {
+        "es": "cielo",
+        "fr": "ciel"
+      },
+      {
+        "es": "suelo",
+        "fr": "sol"
+      },
+      {
+        "es": "color",
+        "fr": "couleur"
+      },
+      {
+        "es": "kilo",
+        "fr": "kilo"
+      },
+      {
+        "es": "loco",
+        "fr": "fou"
+      },
+      {
+        "es": "lomo",
+        "fr": "filet (viande) ; dos (d'animal)"
+      },
+      {
+        "es": "solo",
+        "fr": "seul"
+      },
+      {
+        "es": "kilómetro",
+        "fr": "kilomètre"
+      },
+      {
+        "es": "palo",
+        "fr": "bâton"
+      },
+      {
+        "es": "malo",
+        "fr": "mauvais"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "syllabe": "LU",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "luna",
+        "fr": "lune"
+      },
+      {
+        "es": "luz",
+        "fr": "lumière"
+      },
+      {
+        "es": "lunes",
+        "fr": "lundi"
+      },
+      {
+        "es": "lugar",
+        "fr": "lieu, endroit"
+      },
+      {
+        "es": "salud",
+        "fr": "santé ; santé ! (trinquer)"
+      },
+      {
+        "es": "lucha",
+        "fr": "lutte"
+      },
+      {
+        "es": "blusa",
+        "fr": "chemisier"
+      },
+      {
+        "es": "alumno",
+        "fr": "élève"
+      },
+      {
+        "es": "luego",
+        "fr": "ensuite, après"
+      },
+      {
+        "es": "lujo",
+        "fr": "luxe"
+      },
+      {
+        "es": "volumen",
+        "fr": "volume"
+      },
+      {
+        "es": "solución",
+        "fr": "solution"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "syllabe": "RA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "rana",
+        "fr": "grenouille"
+      },
+      {
+        "es": "rápido",
+        "fr": "rapide"
+      },
+      {
+        "es": "rato",
+        "fr": "moment (un ratito : un petit moment)"
+      },
+      {
+        "es": "cara",
+        "fr": "visage ; chère"
+      },
+      {
+        "es": "hora",
+        "fr": "heure"
+      },
+      {
+        "es": "carretera",
+        "fr": "route"
+      },
+      {
+        "es": "ratón",
+        "fr": "souris"
+      },
+      {
+        "es": "guitarra",
+        "fr": "guitare"
+      },
+      {
+        "es": "para",
+        "fr": "pour"
+      },
+      {
+        "es": "raro",
+        "fr": "bizarre"
+      },
+      {
+        "es": "rama",
+        "fr": "branche"
+      },
+      {
+        "es": "otra",
+        "fr": "autre"
+      },
+      {
+        "es": "palabra",
+        "fr": "mot"
+      },
+      {
+        "es": "rayo",
+        "fr": "éclair ; rayon"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "syllabe": "RE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "regalo",
+        "fr": "cadeau"
+      },
+      {
+        "es": "reloj",
+        "fr": "montre, horloge"
+      },
+      {
+        "es": "red",
+        "fr": "filet ; réseau"
+      },
+      {
+        "es": "tren",
+        "fr": "train"
+      },
+      {
+        "es": "fresa",
+        "fr": "fraise"
+      },
+      {
+        "es": "nombre",
+        "fr": "nom, prénom"
+      },
+      {
+        "es": "precio",
+        "fr": "prix"
+      },
+      {
+        "es": "respirar",
+        "fr": "respirer"
+      },
+      {
+        "es": "regresar",
+        "fr": "revenir"
+      },
+      {
+        "es": "receta",
+        "fr": "recette ; ordonnance"
+      },
+      {
+        "es": "repetir",
+        "fr": "répéter"
+      },
+      {
+        "es": "padre",
+        "fr": "père"
+      },
+      {
+        "es": "libre",
+        "fr": "libre"
+      },
+      {
+        "es": "cereza",
+        "fr": "cerise"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "syllabe": "RO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "rojo",
+        "fr": "rouge"
+      },
+      {
+        "es": "ropa",
+        "fr": "vêtements"
+      },
+      {
+        "es": "rosa",
+        "fr": "rose"
+      },
+      {
+        "es": "perro",
+        "fr": "chien"
+      },
+      {
+        "es": "dinero",
+        "fr": "argent"
+      },
+      {
+        "es": "primero",
+        "fr": "premier"
+      },
+      {
+        "es": "robar",
+        "fr": "voler (dérober)"
+      },
+      {
+        "es": "carro",
+        "fr": "voiture (Am. lat.)"
+      },
+      {
+        "es": "rodilla",
+        "fr": "genou"
+      },
+      {
+        "es": "romper",
+        "fr": "casser"
+      },
+      {
+        "es": "pájaro",
+        "fr": "oiseau"
+      },
+      {
+        "es": "otro",
+        "fr": "autre"
+      },
+      {
+        "es": "roca",
+        "fr": "rocher"
+      },
+      {
+        "es": "cuatro",
+        "fr": "quatre"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "syllabe": "RU",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "ruido",
+        "fr": "bruit"
+      },
+      {
+        "es": "rueda",
+        "fr": "roue"
+      },
+      {
+        "es": "ruta",
+        "fr": "route, itinéraire"
+      },
+      {
+        "es": "fruta",
+        "fr": "fruit"
+      },
+      {
+        "es": "cruz",
+        "fr": "croix"
+      },
+      {
+        "es": "grupo",
+        "fr": "groupe"
+      },
+      {
+        "es": "rubio",
+        "fr": "blond"
+      },
+      {
+        "es": "truco",
+        "fr": "astuce ; truco (jeu de cartes)"
+      },
+      {
+        "es": "brújula",
+        "fr": "boussole"
+      },
+      {
+        "es": "ruina",
+        "fr": "ruine"
+      },
+      {
+        "es": "frutilla",
+        "fr": "fraise (Cône Sud)"
+      },
+      {
+        "es": "crudo",
+        "fr": "cru"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "syllabe": "SA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "sal",
+        "fr": "sel"
+      },
+      {
+        "es": "salir",
+        "fr": "sortir, partir"
+      },
+      {
+        "es": "casa",
+        "fr": "maison"
+      },
+      {
+        "es": "mesa",
+        "fr": "table"
+      },
+      {
+        "es": "sábado",
+        "fr": "samedi"
+      },
+      {
+        "es": "salsa",
+        "fr": "sauce ; salsa (danse)"
+      },
+      {
+        "es": "sangre",
+        "fr": "sang"
+      },
+      {
+        "es": "pasaporte",
+        "fr": "passeport"
+      },
+      {
+        "es": "saber",
+        "fr": "savoir"
+      },
+      {
+        "es": "sala",
+        "fr": "salle, salon"
+      },
+      {
+        "es": "salud",
+        "fr": "santé ; santé ! (trinquer)"
+      },
+      {
+        "es": "camisa",
+        "fr": "chemise"
+      },
+      {
+        "es": "pesado",
+        "fr": "lourd ; pénible"
+      },
+      {
+        "es": "sapo",
+        "fr": "crapaud"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "syllabe": "SE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "semana",
+        "fr": "semaine"
+      },
+      {
+        "es": "seco",
+        "fr": "sec"
+      },
+      {
+        "es": "señor",
+        "fr": "monsieur"
+      },
+      {
+        "es": "sed",
+        "fr": "soif"
+      },
+      {
+        "es": "clase",
+        "fr": "classe, cours"
+      },
+      {
+        "es": "mesero",
+        "fr": "serveur (Am. lat.)"
+      },
+      {
+        "es": "seguro",
+        "fr": "sûr ; assurance"
+      },
+      {
+        "es": "sello",
+        "fr": "tampon, timbre"
+      },
+      {
+        "es": "seis",
+        "fr": "six"
+      },
+      {
+        "es": "señora",
+        "fr": "madame"
+      },
+      {
+        "es": "segundo",
+        "fr": "seconde ; deuxième"
+      },
+      {
+        "es": "seguir",
+        "fr": "suivre, continuer"
+      },
+      {
+        "es": "sentarse",
+        "fr": "s'asseoir"
+      },
+      {
+        "es": "cosecha",
+        "fr": "récolte"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "syllabe": "SI",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "silla",
+        "fr": "chaise"
+      },
+      {
+        "es": "siempre",
+        "fr": "toujours"
+      },
+      {
+        "es": "siesta",
+        "fr": "sieste"
+      },
+      {
+        "es": "sitio",
+        "fr": "endroit"
+      },
+      {
+        "es": "casi",
+        "fr": "presque"
+      },
+      {
+        "es": "música",
+        "fr": "musique"
+      },
+      {
+        "es": "visita",
+        "fr": "visite"
+      },
+      {
+        "es": "pasillo",
+        "fr": "couloir"
+      },
+      {
+        "es": "sin",
+        "fr": "sans"
+      },
+      {
+        "es": "sí",
+        "fr": "oui"
+      },
+      {
+        "es": "sílaba",
+        "fr": "syllabe"
+      },
+      {
+        "es": "posible",
+        "fr": "possible"
+      },
+      {
+        "es": "silencio",
+        "fr": "silence"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "syllabe": "SO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "sol",
+        "fr": "soleil"
+      },
+      {
+        "es": "sopa",
+        "fr": "soupe"
+      },
+      {
+        "es": "sombrero",
+        "fr": "chapeau"
+      },
+      {
+        "es": "solo",
+        "fr": "seul"
+      },
+      {
+        "es": "oso",
+        "fr": "ours"
+      },
+      {
+        "es": "queso",
+        "fr": "fromage"
+      },
+      {
+        "es": "beso",
+        "fr": "bisou"
+      },
+      {
+        "es": "peso",
+        "fr": "poids ; peso (monnaie)"
+      },
+      {
+        "es": "sombra",
+        "fr": "ombre"
+      },
+      {
+        "es": "sobre",
+        "fr": "sur ; enveloppe"
+      },
+      {
+        "es": "soñar",
+        "fr": "rêver"
+      },
+      {
+        "es": "persona",
+        "fr": "personne"
+      },
+      {
+        "es": "hermoso",
+        "fr": "beau, magnifique"
+      },
+      {
+        "es": "sordo",
+        "fr": "sourd"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "syllabe": "NA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "nada",
+        "fr": "rien"
+      },
+      {
+        "es": "naranja",
+        "fr": "orange"
+      },
+      {
+        "es": "nariz",
+        "fr": "nez"
+      },
+      {
+        "es": "nadar",
+        "fr": "nager"
+      },
+      {
+        "es": "luna",
+        "fr": "lune"
+      },
+      {
+        "es": "semana",
+        "fr": "semaine"
+      },
+      {
+        "es": "cocina",
+        "fr": "cuisine"
+      },
+      {
+        "es": "ventana",
+        "fr": "fenêtre"
+      },
+      {
+        "es": "nadie",
+        "fr": "personne (aucune personne)"
+      },
+      {
+        "es": "ganar",
+        "fr": "gagner"
+      },
+      {
+        "es": "banana",
+        "fr": "banane"
+      },
+      {
+        "es": "nación",
+        "fr": "nation"
+      },
+      {
+        "es": "ninguna",
+        "fr": "aucune"
+      },
+      {
+        "es": "cena",
+        "fr": "dîner"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "syllabe": "NE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "negro",
+        "fr": "noir"
+      },
+      {
+        "es": "nevera",
+        "fr": "réfrigérateur"
+      },
+      {
+        "es": "dinero",
+        "fr": "argent"
+      },
+      {
+        "es": "necesitar",
+        "fr": "avoir besoin"
+      },
+      {
+        "es": "nervioso",
+        "fr": "nerveux"
+      },
+      {
+        "es": "lunes",
+        "fr": "lundi"
+      },
+      {
+        "es": "tener",
+        "fr": "avoir"
+      },
+      {
+        "es": "carne",
+        "fr": "viande"
+      },
+      {
+        "es": "nevar",
+        "fr": "neiger"
+      },
+      {
+        "es": "negocio",
+        "fr": "commerce, affaire"
+      },
+      {
+        "es": "cine",
+        "fr": "cinéma"
+      },
+      {
+        "es": "nene",
+        "fr": "bébé, petit enfant"
+      },
+      {
+        "es": "neumático",
+        "fr": "pneu"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "syllabe": "NO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "noche",
+        "fr": "nuit"
+      },
+      {
+        "es": "nombre",
+        "fr": "nom, prénom"
+      },
+      {
+        "es": "norte",
+        "fr": "nord"
+      },
+      {
+        "es": "novio",
+        "fr": "petit ami ; fiancé"
+      },
+      {
+        "es": "mano",
+        "fr": "main"
+      },
+      {
+        "es": "hermano",
+        "fr": "frère"
+      },
+      {
+        "es": "bueno",
+        "fr": "bon"
+      },
+      {
+        "es": "invierno",
+        "fr": "hiver"
+      },
+      {
+        "es": "no",
+        "fr": "non, ne… pas"
+      },
+      {
+        "es": "nosotros",
+        "fr": "nous"
+      },
+      {
+        "es": "nota",
+        "fr": "note"
+      },
+      {
+        "es": "uno",
+        "fr": "un"
+      },
+      {
+        "es": "camino",
+        "fr": "chemin"
+      },
+      {
+        "es": "noviembre",
+        "fr": "novembre"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "syllabe": "DA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "dado",
+        "fr": "dé"
+      },
+      {
+        "es": "nada",
+        "fr": "rien"
+      },
+      {
+        "es": "todavía",
+        "fr": "encore (toujours)"
+      },
+      {
+        "es": "cada",
+        "fr": "chaque"
+      },
+      {
+        "es": "salida",
+        "fr": "sortie ; départ"
+      },
+      {
+        "es": "comida",
+        "fr": "nourriture, repas"
+      },
+      {
+        "es": "cuidado",
+        "fr": "attention ! ; soin"
+      },
+      {
+        "es": "ciudad",
+        "fr": "ville"
+      },
+      {
+        "es": "dar",
+        "fr": "donner"
+      },
+      {
+        "es": "daño",
+        "fr": "dommage, mal"
+      },
+      {
+        "es": "danza",
+        "fr": "danse"
+      },
+      {
+        "es": "soldado",
+        "fr": "soldat"
+      },
+      {
+        "es": "almohada",
+        "fr": "oreiller"
+      },
+      {
+        "es": "entrada",
+        "fr": "entrée ; billet d'entrée"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "syllabe": "DE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "dedo",
+        "fr": "doigt"
+      },
+      {
+        "es": "derecha",
+        "fr": "droite"
+      },
+      {
+        "es": "desayuno",
+        "fr": "petit-déjeuner"
+      },
+      {
+        "es": "verde",
+        "fr": "vert"
+      },
+      {
+        "es": "tarde",
+        "fr": "après-midi ; tard"
+      },
+      {
+        "es": "desierto",
+        "fr": "désert"
+      },
+      {
+        "es": "deporte",
+        "fr": "sport"
+      },
+      {
+        "es": "cadena",
+        "fr": "chaîne"
+      },
+      {
+        "es": "decir",
+        "fr": "dire"
+      },
+      {
+        "es": "deber",
+        "fr": "devoir"
+      },
+      {
+        "es": "dentro",
+        "fr": "dedans"
+      },
+      {
+        "es": "desde",
+        "fr": "depuis"
+      },
+      {
+        "es": "puede",
+        "fr": "il/elle peut"
+      },
+      {
+        "es": "idea",
+        "fr": "idée"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "syllabe": "DI",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "día",
+        "fr": "jour"
+      },
+      {
+        "es": "dinero",
+        "fr": "argent"
+      },
+      {
+        "es": "dibujo",
+        "fr": "dessin"
+      },
+      {
+        "es": "difícil",
+        "fr": "difficile"
+      },
+      {
+        "es": "diente",
+        "fr": "dent"
+      },
+      {
+        "es": "medio",
+        "fr": "moitié, milieu"
+      },
+      {
+        "es": "radio",
+        "fr": "radio"
+      },
+      {
+        "es": "dirección",
+        "fr": "adresse ; direction"
+      },
+      {
+        "es": "dios",
+        "fr": "dieu"
+      },
+      {
+        "es": "idioma",
+        "fr": "langue"
+      },
+      {
+        "es": "médico",
+        "fr": "médecin"
+      },
+      {
+        "es": "mediodía",
+        "fr": "midi"
+      },
+      {
+        "es": "disculpa",
+        "fr": "pardon, excuse"
+      },
+      {
+        "es": "distancia",
+        "fr": "distance"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "syllabe": "DO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "dolor",
+        "fr": "douleur"
+      },
+      {
+        "es": "dormir",
+        "fr": "dormir"
+      },
+      {
+        "es": "dos",
+        "fr": "deux"
+      },
+      {
+        "es": "lado",
+        "fr": "côté"
+      },
+      {
+        "es": "todo",
+        "fr": "tout"
+      },
+      {
+        "es": "mundo",
+        "fr": "monde"
+      },
+      {
+        "es": "donde",
+        "fr": "où"
+      },
+      {
+        "es": "cansado",
+        "fr": "fatigué"
+      },
+      {
+        "es": "doctor",
+        "fr": "docteur"
+      },
+      {
+        "es": "dólar",
+        "fr": "dollar"
+      },
+      {
+        "es": "cuando",
+        "fr": "quand"
+      },
+      {
+        "es": "helado",
+        "fr": "glace (dessert)"
+      },
+      {
+        "es": "doce",
+        "fr": "douze"
+      },
+      {
+        "es": "dorado",
+        "fr": "doré"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "syllabe": "GA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "gato",
+        "fr": "chat"
+      },
+      {
+        "es": "gallina",
+        "fr": "poule"
+      },
+      {
+        "es": "ganar",
+        "fr": "gagner"
+      },
+      {
+        "es": "garganta",
+        "fr": "gorge"
+      },
+      {
+        "es": "amiga",
+        "fr": "amie"
+      },
+      {
+        "es": "llegar",
+        "fr": "arriver"
+      },
+      {
+        "es": "pagar",
+        "fr": "payer"
+      },
+      {
+        "es": "gasolina",
+        "fr": "essence"
+      },
+      {
+        "es": "garaje",
+        "fr": "garage"
+      },
+      {
+        "es": "ganas",
+        "fr": "envie (tener ganas : avoir envie)"
+      },
+      {
+        "es": "regalo",
+        "fr": "cadeau"
+      },
+      {
+        "es": "abogado",
+        "fr": "avocat"
+      },
+      {
+        "es": "galleta",
+        "fr": "biscuit"
+      },
+      {
+        "es": "gallo",
+        "fr": "coq"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "syllabe": "GO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "gota",
+        "fr": "goutte"
+      },
+      {
+        "es": "gordo",
+        "fr": "gros"
+      },
+      {
+        "es": "gorra",
+        "fr": "casquette"
+      },
+      {
+        "es": "amigo",
+        "fr": "ami"
+      },
+      {
+        "es": "lago",
+        "fr": "lac"
+      },
+      {
+        "es": "luego",
+        "fr": "ensuite, après"
+      },
+      {
+        "es": "fuego",
+        "fr": "feu"
+      },
+      {
+        "es": "domingo",
+        "fr": "dimanche"
+      },
+      {
+        "es": "golpe",
+        "fr": "coup"
+      },
+      {
+        "es": "gol",
+        "fr": "but"
+      },
+      {
+        "es": "gobierno",
+        "fr": "gouvernement"
+      },
+      {
+        "es": "algo",
+        "fr": "quelque chose"
+      },
+      {
+        "es": "juego",
+        "fr": "jeu"
+      },
+      {
+        "es": "trigo",
+        "fr": "blé"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "syllabe": "BA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "baño",
+        "fr": "salle de bain ; toilettes"
+      },
+      {
+        "es": "barco",
+        "fr": "bateau"
+      },
+      {
+        "es": "bajo",
+        "fr": "bas ; petit (taille)"
+      },
+      {
+        "es": "basura",
+        "fr": "ordures, poubelle"
+      },
+      {
+        "es": "cabaña",
+        "fr": "cabane"
+      },
+      {
+        "es": "sábado",
+        "fr": "samedi"
+      },
+      {
+        "es": "abajo",
+        "fr": "en bas"
+      },
+      {
+        "es": "caballo",
+        "fr": "cheval"
+      },
+      {
+        "es": "bailar",
+        "fr": "danser"
+      },
+      {
+        "es": "banco",
+        "fr": "banque ; banc"
+      },
+      {
+        "es": "bajar",
+        "fr": "descendre ; baisser"
+      },
+      {
+        "es": "barato",
+        "fr": "pas cher"
+      },
+      {
+        "es": "bandera",
+        "fr": "drapeau"
+      },
+      {
+        "es": "trabajo",
+        "fr": "travail"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "syllabe": "BO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "boca",
+        "fr": "bouche"
+      },
+      {
+        "es": "bolsa",
+        "fr": "sac"
+      },
+      {
+        "es": "bosque",
+        "fr": "forêt"
+      },
+      {
+        "es": "botella",
+        "fr": "bouteille"
+      },
+      {
+        "es": "bonito",
+        "fr": "joli"
+      },
+      {
+        "es": "botón",
+        "fr": "bouton"
+      },
+      {
+        "es": "bombero",
+        "fr": "pompier"
+      },
+      {
+        "es": "lobo",
+        "fr": "loup"
+      },
+      {
+        "es": "bota",
+        "fr": "botte"
+      },
+      {
+        "es": "bolso",
+        "fr": "sac à main"
+      },
+      {
+        "es": "abogado",
+        "fr": "avocat"
+      },
+      {
+        "es": "bomba",
+        "fr": "bombe ; pompe"
+      },
+      {
+        "es": "borrar",
+        "fr": "effacer"
+      },
+      {
+        "es": "árbol",
+        "fr": "arbre"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "syllabe": "VA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "vaca",
+        "fr": "vache"
+      },
+      {
+        "es": "vaso",
+        "fr": "verre (récipient)"
+      },
+      {
+        "es": "vacaciones",
+        "fr": "vacances"
+      },
+      {
+        "es": "avanzar",
+        "fr": "avancer"
+      },
+      {
+        "es": "lavar",
+        "fr": "laver"
+      },
+      {
+        "es": "nueva",
+        "fr": "nouvelle"
+      },
+      {
+        "es": "valle",
+        "fr": "vallée"
+      },
+      {
+        "es": "uva",
+        "fr": "raisin"
+      },
+      {
+        "es": "valiente",
+        "fr": "courageux"
+      },
+      {
+        "es": "vacío",
+        "fr": "vide"
+      },
+      {
+        "es": "llevar",
+        "fr": "porter, emmener"
+      },
+      {
+        "es": "nevada",
+        "fr": "chute de neige"
+      },
+      {
+        "es": "varios",
+        "fr": "plusieurs"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "syllabe": "VI",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "vino",
+        "fr": "vin"
+      },
+      {
+        "es": "vida",
+        "fr": "vie"
+      },
+      {
+        "es": "viento",
+        "fr": "vent"
+      },
+      {
+        "es": "avión",
+        "fr": "avion"
+      },
+      {
+        "es": "viejo",
+        "fr": "vieux"
+      },
+      {
+        "es": "vivir",
+        "fr": "vivre"
+      },
+      {
+        "es": "lluvia",
+        "fr": "pluie"
+      },
+      {
+        "es": "viernes",
+        "fr": "vendredi"
+      },
+      {
+        "es": "viaje",
+        "fr": "voyage"
+      },
+      {
+        "es": "vista",
+        "fr": "vue"
+      },
+      {
+        "es": "visita",
+        "fr": "visite"
+      },
+      {
+        "es": "vidrio",
+        "fr": "verre (matière), vitre"
+      },
+      {
+        "es": "noviembre",
+        "fr": "novembre"
+      },
+      {
+        "es": "vivo",
+        "fr": "vivant"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "syllabe": "VE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "vez",
+        "fr": "fois"
+      },
+      {
+        "es": "venta",
+        "fr": "vente"
+      },
+      {
+        "es": "nieve",
+        "fr": "neige"
+      },
+      {
+        "es": "verano",
+        "fr": "été"
+      },
+      {
+        "es": "jueves",
+        "fr": "jeudi"
+      },
+      {
+        "es": "venado",
+        "fr": "cerf"
+      },
+      {
+        "es": "vecino",
+        "fr": "voisin"
+      },
+      {
+        "es": "vela",
+        "fr": "bougie ; voile"
+      },
+      {
+        "es": "ver",
+        "fr": "voir"
+      },
+      {
+        "es": "verde",
+        "fr": "vert"
+      },
+      {
+        "es": "verdad",
+        "fr": "vérité ; c'est vrai"
+      },
+      {
+        "es": "venir",
+        "fr": "venir"
+      },
+      {
+        "es": "ventana",
+        "fr": "fenêtre"
+      },
+      {
+        "es": "vestido",
+        "fr": "robe"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "syllabe": "FA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "familia",
+        "fr": "famille"
+      },
+      {
+        "es": "falda",
+        "fr": "jupe"
+      },
+      {
+        "es": "fácil",
+        "fr": "facile"
+      },
+      {
+        "es": "farmacia",
+        "fr": "pharmacie"
+      },
+      {
+        "es": "favor",
+        "fr": "faveur (por favor)"
+      },
+      {
+        "es": "sofá",
+        "fr": "canapé"
+      },
+      {
+        "es": "jirafa",
+        "fr": "girafe"
+      },
+      {
+        "es": "fama",
+        "fr": "célébrité"
+      },
+      {
+        "es": "falta",
+        "fr": "manque ; faute"
+      },
+      {
+        "es": "fantasma",
+        "fr": "fantôme"
+      },
+      {
+        "es": "fábrica",
+        "fr": "usine"
+      },
+      {
+        "es": "faro",
+        "fr": "phare"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "syllabe": "FI",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "fin",
+        "fr": "fin"
+      },
+      {
+        "es": "fiesta",
+        "fr": "fête"
+      },
+      {
+        "es": "fila",
+        "fr": "file d'attente ; rang"
+      },
+      {
+        "es": "oficina",
+        "fr": "bureau"
+      },
+      {
+        "es": "filete",
+        "fr": "filet (viande, poisson)"
+      },
+      {
+        "es": "fiebre",
+        "fr": "fièvre"
+      },
+      {
+        "es": "difícil",
+        "fr": "difficile"
+      },
+      {
+        "es": "firma",
+        "fr": "signature"
+      },
+      {
+        "es": "final",
+        "fr": "fin, final"
+      },
+      {
+        "es": "fino",
+        "fr": "fin, mince"
+      },
+      {
+        "es": "fideo",
+        "fr": "nouille"
+      },
+      {
+        "es": "edificio",
+        "fr": "bâtiment"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "syllabe": "FO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "foto",
+        "fr": "photo"
+      },
+      {
+        "es": "fondo",
+        "fr": "fond"
+      },
+      {
+        "es": "fósforo",
+        "fr": "allumette"
+      },
+      {
+        "es": "teléfono",
+        "fr": "téléphone"
+      },
+      {
+        "es": "foco",
+        "fr": "ampoule (Am. lat.)"
+      },
+      {
+        "es": "forma",
+        "fr": "forme"
+      },
+      {
+        "es": "foca",
+        "fr": "phoque"
+      },
+      {
+        "es": "fogata",
+        "fr": "feu de camp"
+      },
+      {
+        "es": "formulario",
+        "fr": "formulaire"
+      },
+      {
+        "es": "folleto",
+        "fr": "brochure, dépliant"
+      },
+      {
+        "es": "fogón",
+        "fr": "feu, fourneau"
+      },
+      {
+        "es": "forastero",
+        "fr": "étranger (au village)"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "syllabe": "CE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "cena",
+        "fr": "dîner"
+      },
+      {
+        "es": "cerca",
+        "fr": "près ; clôture"
+      },
+      {
+        "es": "cerveza",
+        "fr": "bière"
+      },
+      {
+        "es": "cebolla",
+        "fr": "oignon"
+      },
+      {
+        "es": "dulce",
+        "fr": "sucré ; bonbon"
+      },
+      {
+        "es": "doce",
+        "fr": "douze"
+      },
+      {
+        "es": "cepillo",
+        "fr": "brosse"
+      },
+      {
+        "es": "hacer",
+        "fr": "faire"
+      },
+      {
+        "es": "cerdo",
+        "fr": "cochon"
+      },
+      {
+        "es": "cero",
+        "fr": "zéro"
+      },
+      {
+        "es": "cereza",
+        "fr": "cerise"
+      },
+      {
+        "es": "nacer",
+        "fr": "naître"
+      },
+      {
+        "es": "centro",
+        "fr": "centre"
+      },
+      {
+        "es": "cebra",
+        "fr": "zèbre"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "syllabe": "ZA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "zapato",
+        "fr": "chaussure"
+      },
+      {
+        "es": "taza",
+        "fr": "tasse"
+      },
+      {
+        "es": "plaza",
+        "fr": "place"
+      },
+      {
+        "es": "cabeza",
+        "fr": "tête"
+      },
+      {
+        "es": "manzana",
+        "fr": "pomme ; pâté de maisons"
+      },
+      {
+        "es": "cerveza",
+        "fr": "bière"
+      },
+      {
+        "es": "zanahoria",
+        "fr": "carotte"
+      },
+      {
+        "es": "calabaza",
+        "fr": "citrouille, courge"
+      },
+      {
+        "es": "mostaza",
+        "fr": "moutarde"
+      },
+      {
+        "es": "zapatilla",
+        "fr": "basket ; chausson"
+      },
+      {
+        "es": "danza",
+        "fr": "danse"
+      },
+      {
+        "es": "lanzar",
+        "fr": "lancer"
+      },
+      {
+        "es": "pizarra",
+        "fr": "tableau noir"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "syllabe": "ZO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "zorro",
+        "fr": "renard"
+      },
+      {
+        "es": "zona",
+        "fr": "zone"
+      },
+      {
+        "es": "pozo",
+        "fr": "puits"
+      },
+      {
+        "es": "brazo",
+        "fr": "bras"
+      },
+      {
+        "es": "trozo",
+        "fr": "morceau"
+      },
+      {
+        "es": "almuerzo",
+        "fr": "déjeuner"
+      },
+      {
+        "es": "zoológico",
+        "fr": "zoo"
+      },
+      {
+        "es": "marzo",
+        "fr": "mars"
+      },
+      {
+        "es": "mozo",
+        "fr": "serveur (Arg., Pérou)"
+      },
+      {
+        "es": "razón",
+        "fr": "raison"
+      },
+      {
+        "es": "corazón",
+        "fr": "cœur"
+      },
+      {
+        "es": "buzón",
+        "fr": "boîte aux lettres"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "syllabe": "JA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "jamón",
+        "fr": "jambon"
+      },
+      {
+        "es": "jabón",
+        "fr": "savon"
+      },
+      {
+        "es": "caja",
+        "fr": "boîte ; caisse"
+      },
+      {
+        "es": "hoja",
+        "fr": "feuille"
+      },
+      {
+        "es": "naranja",
+        "fr": "orange"
+      },
+      {
+        "es": "viajar",
+        "fr": "voyager"
+      },
+      {
+        "es": "jardín",
+        "fr": "jardin"
+      },
+      {
+        "es": "abeja",
+        "fr": "abeille"
+      },
+      {
+        "es": "bajar",
+        "fr": "descendre ; baisser"
+      },
+      {
+        "es": "jarra",
+        "fr": "carafe"
+      },
+      {
+        "es": "dejar",
+        "fr": "laisser ; arrêter de"
+      },
+      {
+        "es": "ojalá",
+        "fr": "pourvu que"
+      },
+      {
+        "es": "jaguar",
+        "fr": "jaguar"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "syllabe": "JE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "viaje",
+        "fr": "voyage"
+      },
+      {
+        "es": "mujer",
+        "fr": "femme"
+      },
+      {
+        "es": "jefe",
+        "fr": "chef, patron"
+      },
+      {
+        "es": "pasaje",
+        "fr": "billet (de bus, d'avion – Am. lat.)"
+      },
+      {
+        "es": "garaje",
+        "fr": "garage"
+      },
+      {
+        "es": "jengibre",
+        "fr": "gingembre"
+      },
+      {
+        "es": "ajedrez",
+        "fr": "échecs (jeu)"
+      },
+      {
+        "es": "traje",
+        "fr": "costume"
+      },
+      {
+        "es": "ejemplo",
+        "fr": "exemple"
+      },
+      {
+        "es": "tejer",
+        "fr": "tisser, tricoter"
+      },
+      {
+        "es": "mensaje",
+        "fr": "message"
+      },
+      {
+        "es": "paisaje",
+        "fr": "paysage"
+      },
+      {
+        "es": "equipaje",
+        "fr": "bagages"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "syllabe": "JO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "joven",
+        "fr": "jeune"
+      },
+      {
+        "es": "ojo",
+        "fr": "œil"
+      },
+      {
+        "es": "rojo",
+        "fr": "rouge"
+      },
+      {
+        "es": "hijo",
+        "fr": "fils"
+      },
+      {
+        "es": "trabajo",
+        "fr": "travail"
+      },
+      {
+        "es": "joya",
+        "fr": "bijou"
+      },
+      {
+        "es": "consejo",
+        "fr": "conseil"
+      },
+      {
+        "es": "espejo",
+        "fr": "miroir"
+      },
+      {
+        "es": "lejos",
+        "fr": "loin"
+      },
+      {
+        "es": "mejor",
+        "fr": "meilleur, mieux"
+      },
+      {
+        "es": "conejo",
+        "fr": "lapin"
+      },
+      {
+        "es": "viejo",
+        "fr": "vieux"
+      },
+      {
+        "es": "abajo",
+        "fr": "en bas"
+      },
+      {
+        "es": "jornada",
+        "fr": "journée"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "syllabe": "GE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "gente",
+        "fr": "gens"
+      },
+      {
+        "es": "general",
+        "fr": "général"
+      },
+      {
+        "es": "ángel",
+        "fr": "ange"
+      },
+      {
+        "es": "imagen",
+        "fr": "image"
+      },
+      {
+        "es": "agencia",
+        "fr": "agence"
+      },
+      {
+        "es": "urgente",
+        "fr": "urgent"
+      },
+      {
+        "es": "gemelo",
+        "fr": "jumeau"
+      },
+      {
+        "es": "geografía",
+        "fr": "géographie"
+      },
+      {
+        "es": "gerente",
+        "fr": "gérant, directeur"
+      },
+      {
+        "es": "gesto",
+        "fr": "geste"
+      },
+      {
+        "es": "inteligente",
+        "fr": "intelligent"
+      },
+      {
+        "es": "generoso",
+        "fr": "généreux"
+      },
+      {
+        "es": "origen",
+        "fr": "origine"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "syllabe": "GI",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "girar",
+        "fr": "tourner"
+      },
+      {
+        "es": "gimnasio",
+        "fr": "salle de sport"
+      },
+      {
+        "es": "página",
+        "fr": "page"
+      },
+      {
+        "es": "mágico",
+        "fr": "magique"
+      },
+      {
+        "es": "colegio",
+        "fr": "école"
+      },
+      {
+        "es": "región",
+        "fr": "région"
+      },
+      {
+        "es": "gigante",
+        "fr": "géant"
+      },
+      {
+        "es": "vigilar",
+        "fr": "surveiller"
+      },
+      {
+        "es": "frágil",
+        "fr": "fragile"
+      },
+      {
+        "es": "magia",
+        "fr": "magie"
+      },
+      {
+        "es": "religión",
+        "fr": "religion"
+      },
+      {
+        "es": "lógico",
+        "fr": "logique"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "syllabe": "HA",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "hambre",
+        "fr": "faim"
+      },
+      {
+        "es": "hablar",
+        "fr": "parler"
+      },
+      {
+        "es": "hacer",
+        "fr": "faire"
+      },
+      {
+        "es": "hamaca",
+        "fr": "hamac"
+      },
+      {
+        "es": "habitación",
+        "fr": "chambre"
+      },
+      {
+        "es": "hacia",
+        "fr": "vers"
+      },
+      {
+        "es": "almohada",
+        "fr": "oreiller"
+      },
+      {
+        "es": "hacha",
+        "fr": "hache"
+      },
+      {
+        "es": "hay",
+        "fr": "il y a"
+      },
+      {
+        "es": "había",
+        "fr": "il y avait"
+      },
+      {
+        "es": "harina",
+        "fr": "farine"
+      },
+      {
+        "es": "hasta",
+        "fr": "jusqu'à ; à bientôt (hasta luego)"
+      },
+      {
+        "es": "hada",
+        "fr": "fée"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "syllabe": "HE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "helado",
+        "fr": "glace (dessert)"
+      },
+      {
+        "es": "hermano",
+        "fr": "frère"
+      },
+      {
+        "es": "hermoso",
+        "fr": "beau, magnifique"
+      },
+      {
+        "es": "hecho",
+        "fr": "fait"
+      },
+      {
+        "es": "herida",
+        "fr": "blessure"
+      },
+      {
+        "es": "hervir",
+        "fr": "bouillir"
+      },
+      {
+        "es": "cohete",
+        "fr": "fusée"
+      },
+      {
+        "es": "hembra",
+        "fr": "femelle"
+      },
+      {
+        "es": "hermana",
+        "fr": "sœur"
+      },
+      {
+        "es": "herramienta",
+        "fr": "outil"
+      },
+      {
+        "es": "helicóptero",
+        "fr": "hélicoptère"
+      },
+      {
+        "es": "héroe",
+        "fr": "héros"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "syllabe": "HO",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "hora",
+        "fr": "heure"
+      },
+      {
+        "es": "hoy",
+        "fr": "aujourd'hui"
+      },
+      {
+        "es": "hotel",
+        "fr": "hôtel"
+      },
+      {
+        "es": "hombre",
+        "fr": "homme"
+      },
+      {
+        "es": "hoja",
+        "fr": "feuille"
+      },
+      {
+        "es": "horno",
+        "fr": "four"
+      },
+      {
+        "es": "zanahoria",
+        "fr": "carotte"
+      },
+      {
+        "es": "búho",
+        "fr": "hibou"
+      },
+      {
+        "es": "hongo",
+        "fr": "champignon"
+      },
+      {
+        "es": "hormiga",
+        "fr": "fourmi"
+      },
+      {
+        "es": "hospital",
+        "fr": "hôpital"
+      },
+      {
+        "es": "hostal",
+        "fr": "auberge"
+      },
+      {
+        "es": "ahora",
+        "fr": "maintenant"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "syllabe": "QUE",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "queso",
+        "fr": "fromage"
+      },
+      {
+        "es": "pequeño",
+        "fr": "petit"
+      },
+      {
+        "es": "parque",
+        "fr": "parc"
+      },
+      {
+        "es": "bosque",
+        "fr": "forêt"
+      },
+      {
+        "es": "porque",
+        "fr": "parce que"
+      },
+      {
+        "es": "chaqueta",
+        "fr": "veste"
+      },
+      {
+        "es": "querer",
+        "fr": "vouloir ; aimer"
+      },
+      {
+        "es": "quemar",
+        "fr": "brûler"
+      },
+      {
+        "es": "quedarse",
+        "fr": "rester"
+      },
+      {
+        "es": "paquete",
+        "fr": "paquet, colis"
+      },
+      {
+        "es": "queja",
+        "fr": "plainte"
+      },
+      {
+        "es": "raqueta",
+        "fr": "raquette"
+      },
+      {
+        "es": "aunque",
+        "fr": "bien que, même si"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "syllabe": "QUI",
+    "categorie": "Syllabes simples",
+    "mots": [
+      {
+        "es": "aquí",
+        "fr": "ici"
+      },
+      {
+        "es": "quince",
+        "fr": "quinze"
+      },
+      {
+        "es": "mantequilla",
+        "fr": "beurre"
+      },
+      {
+        "es": "mosquito",
+        "fr": "moustique"
+      },
+      {
+        "es": "esquina",
+        "fr": "coin de rue"
+      },
+      {
+        "es": "quitar",
+        "fr": "enlever"
+      },
+      {
+        "es": "máquina",
+        "fr": "machine"
+      },
+      {
+        "es": "equipaje",
+        "fr": "bagages"
+      },
+      {
+        "es": "quién",
+        "fr": "qui"
+      },
+      {
+        "es": "quizás",
+        "fr": "peut-être"
+      },
+      {
+        "es": "tranquilo",
+        "fr": "calme, tranquille"
+      },
+      {
+        "es": "química",
+        "fr": "chimie"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "syllabe": "CHA",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "chaqueta",
+        "fr": "veste"
+      },
+      {
+        "es": "cuchara",
+        "fr": "cuillère"
+      },
+      {
+        "es": "muchacho",
+        "fr": "garçon"
+      },
+      {
+        "es": "charla",
+        "fr": "discussion"
+      },
+      {
+        "es": "chancho",
+        "fr": "cochon (Am. lat.)"
+      },
+      {
+        "es": "ducha",
+        "fr": "douche"
+      },
+      {
+        "es": "chaleco",
+        "fr": "gilet"
+      },
+      {
+        "es": "fecha",
+        "fr": "date"
+      },
+      {
+        "es": "charco",
+        "fr": "flaque"
+      },
+      {
+        "es": "chancla",
+        "fr": "tong"
+      },
+      {
+        "es": "escuchar",
+        "fr": "écouter"
+      },
+      {
+        "es": "hacha",
+        "fr": "hache"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "syllabe": "CHE",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "coche",
+        "fr": "voiture (Esp.)"
+      },
+      {
+        "es": "noche",
+        "fr": "nuit"
+      },
+      {
+        "es": "leche",
+        "fr": "lait"
+      },
+      {
+        "es": "cheque",
+        "fr": "chèque"
+      },
+      {
+        "es": "chévere",
+        "fr": "génial (Am. lat.)"
+      },
+      {
+        "es": "machete",
+        "fr": "machette"
+      },
+      {
+        "es": "anoche",
+        "fr": "hier soir"
+      },
+      {
+        "es": "cachete",
+        "fr": "joue"
+      },
+      {
+        "es": "mechero",
+        "fr": "briquet"
+      },
+      {
+        "es": "estuche",
+        "fr": "trousse, étui"
+      },
+      {
+        "es": "parche",
+        "fr": "patch, pansement"
+      },
+      {
+        "es": "bache",
+        "fr": "nid-de-poule"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "syllabe": "CHI",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "chico",
+        "fr": "garçon ; petit"
+      },
+      {
+        "es": "chiste",
+        "fr": "blague"
+      },
+      {
+        "es": "chicle",
+        "fr": "chewing-gum"
+      },
+      {
+        "es": "mochila",
+        "fr": "sac à dos"
+      },
+      {
+        "es": "chimenea",
+        "fr": "cheminée"
+      },
+      {
+        "es": "chino",
+        "fr": "chinois"
+      },
+      {
+        "es": "chirimoya",
+        "fr": "chérimole (fruit)"
+      },
+      {
+        "es": "cuchillo",
+        "fr": "couteau"
+      },
+      {
+        "es": "chicha",
+        "fr": "boisson de maïs (souvent fermentée)"
+      },
+      {
+        "es": "chicharrón",
+        "fr": "friton (porc frit)"
+      },
+      {
+        "es": "chile",
+        "fr": "piment ; Chili"
+      },
+      {
+        "es": "salchicha",
+        "fr": "saucisse"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "syllabe": "CHO",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "mucho",
+        "fr": "beaucoup"
+      },
+      {
+        "es": "ocho",
+        "fr": "huit"
+      },
+      {
+        "es": "techo",
+        "fr": "toit, plafond"
+      },
+      {
+        "es": "pecho",
+        "fr": "poitrine"
+      },
+      {
+        "es": "choclo",
+        "fr": "épi de maïs (Andes, Cône Sud)"
+      },
+      {
+        "es": "chocolate",
+        "fr": "chocolat"
+      },
+      {
+        "es": "derecho",
+        "fr": "droit ; tout droit"
+      },
+      {
+        "es": "chofer",
+        "fr": "chauffeur (Am. lat.)"
+      },
+      {
+        "es": "chorizo",
+        "fr": "chorizo"
+      },
+      {
+        "es": "dicho",
+        "fr": "dit ; dicton"
+      },
+      {
+        "es": "choque",
+        "fr": "accident, choc"
+      },
+      {
+        "es": "ancho",
+        "fr": "large"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "syllabe": "LLA",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "llave",
+        "fr": "clé"
+      },
+      {
+        "es": "llama",
+        "fr": "lama ; flamme"
+      },
+      {
+        "es": "silla",
+        "fr": "chaise"
+      },
+      {
+        "es": "estrella",
+        "fr": "étoile"
+      },
+      {
+        "es": "llamar",
+        "fr": "appeler"
+      },
+      {
+        "es": "toalla",
+        "fr": "serviette (de bain)"
+      },
+      {
+        "es": "botella",
+        "fr": "bouteille"
+      },
+      {
+        "es": "olla",
+        "fr": "marmite"
+      },
+      {
+        "es": "allá",
+        "fr": "là-bas"
+      },
+      {
+        "es": "callar",
+        "fr": "se taire"
+      },
+      {
+        "es": "medalla",
+        "fr": "médaille"
+      },
+      {
+        "es": "pantalla",
+        "fr": "écran"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "syllabe": "LLE",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "calle",
+        "fr": "rue"
+      },
+      {
+        "es": "llegar",
+        "fr": "arriver"
+      },
+      {
+        "es": "lleno",
+        "fr": "plein"
+      },
+      {
+        "es": "llevar",
+        "fr": "porter, emmener"
+      },
+      {
+        "es": "valle",
+        "fr": "vallée"
+      },
+      {
+        "es": "galleta",
+        "fr": "biscuit"
+      },
+      {
+        "es": "detalle",
+        "fr": "détail"
+      },
+      {
+        "es": "billete",
+        "fr": "billet (de banque)"
+      },
+      {
+        "es": "llenar",
+        "fr": "remplir"
+      },
+      {
+        "es": "muelle",
+        "fr": "quai ; ressort"
+      },
+      {
+        "es": "taller",
+        "fr": "atelier, garage (réparation)"
+      },
+      {
+        "es": "relleno",
+        "fr": "garniture, farce"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "syllabe": "LLO",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "pollo",
+        "fr": "poulet"
+      },
+      {
+        "es": "caballo",
+        "fr": "cheval"
+      },
+      {
+        "es": "cuello",
+        "fr": "cou"
+      },
+      {
+        "es": "camello",
+        "fr": "chameau"
+      },
+      {
+        "es": "sello",
+        "fr": "tampon, timbre"
+      },
+      {
+        "es": "amarillo",
+        "fr": "jaune"
+      },
+      {
+        "es": "castillo",
+        "fr": "château"
+      },
+      {
+        "es": "bello",
+        "fr": "beau"
+      },
+      {
+        "es": "llorar",
+        "fr": "pleurer"
+      },
+      {
+        "es": "tobillo",
+        "fr": "cheville"
+      },
+      {
+        "es": "cepillo",
+        "fr": "brosse"
+      },
+      {
+        "es": "cuchillo",
+        "fr": "couteau"
+      },
+      {
+        "es": "anillo",
+        "fr": "bague"
+      },
+      {
+        "es": "pasillo",
+        "fr": "couloir"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "syllabe": "ÑA",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "mañana",
+        "fr": "demain ; matin"
+      },
+      {
+        "es": "montaña",
+        "fr": "montagne"
+      },
+      {
+        "es": "araña",
+        "fr": "araignée"
+      },
+      {
+        "es": "piña",
+        "fr": "ananas"
+      },
+      {
+        "es": "caña",
+        "fr": "canne, roseau"
+      },
+      {
+        "es": "uña",
+        "fr": "ongle"
+      },
+      {
+        "es": "señal",
+        "fr": "signal ; réseau (téléphone)"
+      },
+      {
+        "es": "cabaña",
+        "fr": "cabane"
+      },
+      {
+        "es": "España",
+        "fr": "Espagne"
+      },
+      {
+        "es": "extraña",
+        "fr": "étrange"
+      },
+      {
+        "es": "leña",
+        "fr": "bois de chauffage"
+      },
+      {
+        "es": "pestaña",
+        "fr": "cil"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "syllabe": "ÑO",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "año",
+        "fr": "année"
+      },
+      {
+        "es": "niño",
+        "fr": "enfant"
+      },
+      {
+        "es": "baño",
+        "fr": "salle de bain ; toilettes"
+      },
+      {
+        "es": "sueño",
+        "fr": "sommeil ; rêve"
+      },
+      {
+        "es": "pequeño",
+        "fr": "petit"
+      },
+      {
+        "es": "otoño",
+        "fr": "automne"
+      },
+      {
+        "es": "señor",
+        "fr": "monsieur"
+      },
+      {
+        "es": "dueño",
+        "fr": "propriétaire"
+      },
+      {
+        "es": "cariño",
+        "fr": "affection ; mon chéri"
+      },
+      {
+        "es": "puño",
+        "fr": "poing"
+      },
+      {
+        "es": "señora",
+        "fr": "madame"
+      },
+      {
+        "es": "diseño",
+        "fr": "design, conception"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "syllabe": "GUE",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "guerra",
+        "fr": "guerre"
+      },
+      {
+        "es": "hamburguesa",
+        "fr": "hamburger"
+      },
+      {
+        "es": "juguete",
+        "fr": "jouet"
+      },
+      {
+        "es": "merengue",
+        "fr": "meringue ; merengue (danse)"
+      },
+      {
+        "es": "manguera",
+        "fr": "tuyau d'arrosage"
+      },
+      {
+        "es": "guepardo",
+        "fr": "guépard"
+      },
+      {
+        "es": "sigue",
+        "fr": "continue (impératif)"
+      },
+      {
+        "es": "guerrero",
+        "fr": "guerrier"
+      },
+      {
+        "es": "portugués",
+        "fr": "portugais"
+      },
+      {
+        "es": "hoguera",
+        "fr": "feu de joie, bûcher"
+      },
+      {
+        "es": "albergue",
+        "fr": "auberge"
+      },
+      {
+        "es": "despegue",
+        "fr": "décollage"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "syllabe": "GUI",
+    "categorie": "Sons typiques de l'espagnol",
+    "mots": [
+      {
+        "es": "guitarra",
+        "fr": "guitare"
+      },
+      {
+        "es": "guía",
+        "fr": "guide"
+      },
+      {
+        "es": "seguir",
+        "fr": "suivre, continuer"
+      },
+      {
+        "es": "conseguir",
+        "fr": "obtenir"
+      },
+      {
+        "es": "guiso",
+        "fr": "ragoût"
+      },
+      {
+        "es": "águila",
+        "fr": "aigle"
+      },
+      {
+        "es": "alguien",
+        "fr": "quelqu'un"
+      },
+      {
+        "es": "guiñar",
+        "fr": "faire un clin d'œil"
+      },
+      {
+        "es": "guiar",
+        "fr": "guider"
+      },
+      {
+        "es": "seguido",
+        "fr": "d'affilée, à la suite"
+      },
+      {
+        "es": "anguila",
+        "fr": "anguille"
+      },
+      {
+        "es": "guion",
+        "fr": "scénario ; tiret"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "syllabe": "TRA",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "trabajo",
+        "fr": "travail"
+      },
+      {
+        "es": "trago",
+        "fr": "verre (boisson) ; gorgée"
+      },
+      {
+        "es": "entrada",
+        "fr": "entrée ; billet d'entrée"
+      },
+      {
+        "es": "tranquilo",
+        "fr": "calme, tranquille"
+      },
+      {
+        "es": "letra",
+        "fr": "lettre ; paroles"
+      },
+      {
+        "es": "contraseña",
+        "fr": "mot de passe"
+      },
+      {
+        "es": "extranjero",
+        "fr": "étranger"
+      },
+      {
+        "es": "trampa",
+        "fr": "piège"
+      },
+      {
+        "es": "atrás",
+        "fr": "derrière, en arrière"
+      },
+      {
+        "es": "otra",
+        "fr": "autre"
+      },
+      {
+        "es": "traer",
+        "fr": "apporter"
+      },
+      {
+        "es": "tráfico",
+        "fr": "circulation"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "syllabe": "TRE",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "tren",
+        "fr": "train"
+      },
+      {
+        "es": "tres",
+        "fr": "trois"
+      },
+      {
+        "es": "estrella",
+        "fr": "étoile"
+      },
+      {
+        "es": "entre",
+        "fr": "entre"
+      },
+      {
+        "es": "postre",
+        "fr": "dessert"
+      },
+      {
+        "es": "trece",
+        "fr": "treize"
+      },
+      {
+        "es": "tremendo",
+        "fr": "énorme, incroyable"
+      },
+      {
+        "es": "trébol",
+        "fr": "trèfle"
+      },
+      {
+        "es": "estrecho",
+        "fr": "étroit ; détroit"
+      },
+      {
+        "es": "treinta",
+        "fr": "trente"
+      },
+      {
+        "es": "trepar",
+        "fr": "grimper"
+      },
+      {
+        "es": "letrero",
+        "fr": "panneau, écriteau"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "syllabe": "TRO",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "otro",
+        "fr": "autre"
+      },
+      {
+        "es": "trozo",
+        "fr": "morceau"
+      },
+      {
+        "es": "metro",
+        "fr": "mètre ; métro"
+      },
+      {
+        "es": "litro",
+        "fr": "litre"
+      },
+      {
+        "es": "dentro",
+        "fr": "dedans"
+      },
+      {
+        "es": "centro",
+        "fr": "centre"
+      },
+      {
+        "es": "teatro",
+        "fr": "théâtre"
+      },
+      {
+        "es": "trofeo",
+        "fr": "trophée"
+      },
+      {
+        "es": "nosotros",
+        "fr": "nous"
+      },
+      {
+        "es": "tronco",
+        "fr": "tronc"
+      },
+      {
+        "es": "rostro",
+        "fr": "visage"
+      },
+      {
+        "es": "kilómetro",
+        "fr": "kilomètre"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "syllabe": "PRE",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "precio",
+        "fr": "prix"
+      },
+      {
+        "es": "pregunta",
+        "fr": "question"
+      },
+      {
+        "es": "siempre",
+        "fr": "toujours"
+      },
+      {
+        "es": "preparar",
+        "fr": "préparer"
+      },
+      {
+        "es": "prestar",
+        "fr": "prêter"
+      },
+      {
+        "es": "empresa",
+        "fr": "entreprise"
+      },
+      {
+        "es": "presión",
+        "fr": "pression"
+      },
+      {
+        "es": "sorpresa",
+        "fr": "surprise"
+      },
+      {
+        "es": "presentar",
+        "fr": "présenter"
+      },
+      {
+        "es": "preferir",
+        "fr": "préférer"
+      },
+      {
+        "es": "aprender",
+        "fr": "apprendre"
+      },
+      {
+        "es": "comprender",
+        "fr": "comprendre"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "syllabe": "PRI",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "primo",
+        "fr": "cousin"
+      },
+      {
+        "es": "primero",
+        "fr": "premier"
+      },
+      {
+        "es": "prisa",
+        "fr": "hâte (tener prisa : être pressé)"
+      },
+      {
+        "es": "principio",
+        "fr": "début ; principe"
+      },
+      {
+        "es": "primavera",
+        "fr": "printemps"
+      },
+      {
+        "es": "príncipe",
+        "fr": "prince"
+      },
+      {
+        "es": "prisión",
+        "fr": "prison"
+      },
+      {
+        "es": "comprimido",
+        "fr": "comprimé"
+      },
+      {
+        "es": "privado",
+        "fr": "privé"
+      },
+      {
+        "es": "prima",
+        "fr": "cousine"
+      },
+      {
+        "es": "imprimir",
+        "fr": "imprimer"
+      },
+      {
+        "es": "prioridad",
+        "fr": "priorité"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "syllabe": "PRO",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "problema",
+        "fr": "problème"
+      },
+      {
+        "es": "pronto",
+        "fr": "bientôt"
+      },
+      {
+        "es": "probar",
+        "fr": "goûter ; essayer"
+      },
+      {
+        "es": "propina",
+        "fr": "pourboire"
+      },
+      {
+        "es": "profesor",
+        "fr": "professeur"
+      },
+      {
+        "es": "provincia",
+        "fr": "province"
+      },
+      {
+        "es": "programa",
+        "fr": "programme"
+      },
+      {
+        "es": "producto",
+        "fr": "produit"
+      },
+      {
+        "es": "promesa",
+        "fr": "promesse"
+      },
+      {
+        "es": "proyecto",
+        "fr": "projet"
+      },
+      {
+        "es": "propio",
+        "fr": "propre (à soi)"
+      },
+      {
+        "es": "prohibido",
+        "fr": "interdit"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "syllabe": "BRA",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "brazo",
+        "fr": "bras"
+      },
+      {
+        "es": "cabra",
+        "fr": "chèvre"
+      },
+      {
+        "es": "palabra",
+        "fr": "mot"
+      },
+      {
+        "es": "abrazo",
+        "fr": "câlin, accolade"
+      },
+      {
+        "es": "cobrar",
+        "fr": "faire payer, encaisser"
+      },
+      {
+        "es": "sombra",
+        "fr": "ombre"
+      },
+      {
+        "es": "sobras",
+        "fr": "restes (de repas)"
+      },
+      {
+        "es": "brasa",
+        "fr": "braise (pollo a la brasa)"
+      },
+      {
+        "es": "bravo",
+        "fr": "sauvage, féroce ; bravo !"
+      },
+      {
+        "es": "obra",
+        "fr": "œuvre ; travaux"
+      },
+      {
+        "es": "abrazar",
+        "fr": "serrer dans ses bras"
+      },
+      {
+        "es": "libra",
+        "fr": "livre (poids, monnaie)"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "syllabe": "BRE",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "hombre",
+        "fr": "homme"
+      },
+      {
+        "es": "hambre",
+        "fr": "faim"
+      },
+      {
+        "es": "libre",
+        "fr": "libre"
+      },
+      {
+        "es": "pobre",
+        "fr": "pauvre"
+      },
+      {
+        "es": "breve",
+        "fr": "bref"
+      },
+      {
+        "es": "cobre",
+        "fr": "cuivre"
+      },
+      {
+        "es": "sobre",
+        "fr": "sur ; enveloppe"
+      },
+      {
+        "es": "noviembre",
+        "fr": "novembre"
+      },
+      {
+        "es": "nombre",
+        "fr": "nom, prénom"
+      },
+      {
+        "es": "costumbre",
+        "fr": "habitude, coutume"
+      },
+      {
+        "es": "sobremesa",
+        "fr": "moment passé à table après le repas"
+      },
+      {
+        "es": "liebre",
+        "fr": "lièvre"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "syllabe": "BRO",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "libro",
+        "fr": "livre"
+      },
+      {
+        "es": "broma",
+        "fr": "blague"
+      },
+      {
+        "es": "hombro",
+        "fr": "épaule"
+      },
+      {
+        "es": "bronce",
+        "fr": "bronze"
+      },
+      {
+        "es": "cerebro",
+        "fr": "cerveau"
+      },
+      {
+        "es": "brote",
+        "fr": "pousse, bourgeon"
+      },
+      {
+        "es": "brocheta",
+        "fr": "brochette"
+      },
+      {
+        "es": "brócoli",
+        "fr": "brocoli"
+      },
+      {
+        "es": "bronceado",
+        "fr": "bronzé"
+      },
+      {
+        "es": "broche",
+        "fr": "broche ; agrafe"
+      },
+      {
+        "es": "abrochar",
+        "fr": "attacher (ceinture), boutonner"
+      },
+      {
+        "es": "brocha",
+        "fr": "pinceau (large)"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "syllabe": "CRE",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "crema",
+        "fr": "crème"
+      },
+      {
+        "es": "creer",
+        "fr": "croire"
+      },
+      {
+        "es": "secreto",
+        "fr": "secret"
+      },
+      {
+        "es": "crecer",
+        "fr": "grandir"
+      },
+      {
+        "es": "increíble",
+        "fr": "incroyable"
+      },
+      {
+        "es": "crédito",
+        "fr": "crédit"
+      },
+      {
+        "es": "cresta",
+        "fr": "crête"
+      },
+      {
+        "es": "recreo",
+        "fr": "récréation"
+      },
+      {
+        "es": "crear",
+        "fr": "créer"
+      },
+      {
+        "es": "secretaria",
+        "fr": "secrétaire"
+      },
+      {
+        "es": "discreto",
+        "fr": "discret"
+      },
+      {
+        "es": "concreto",
+        "fr": "concret ; béton"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "syllabe": "CRI",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "escribir",
+        "fr": "écrire"
+      },
+      {
+        "es": "crimen",
+        "fr": "crime"
+      },
+      {
+        "es": "cristal",
+        "fr": "verre, vitre ; cristal"
+      },
+      {
+        "es": "criollo",
+        "fr": "créole, local"
+      },
+      {
+        "es": "crisis",
+        "fr": "crise"
+      },
+      {
+        "es": "cría",
+        "fr": "petit (d'un animal)"
+      },
+      {
+        "es": "descripción",
+        "fr": "description"
+      },
+      {
+        "es": "escritor",
+        "fr": "écrivain"
+      },
+      {
+        "es": "crítica",
+        "fr": "critique"
+      },
+      {
+        "es": "criatura",
+        "fr": "créature"
+      },
+      {
+        "es": "inscribir",
+        "fr": "inscrire"
+      },
+      {
+        "es": "criar",
+        "fr": "élever (enfants, animaux)"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "syllabe": "FRE",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "fresa",
+        "fr": "fraise"
+      },
+      {
+        "es": "fresco",
+        "fr": "frais"
+      },
+      {
+        "es": "frente",
+        "fr": "front ; en face"
+      },
+      {
+        "es": "freno",
+        "fr": "frein"
+      },
+      {
+        "es": "freír",
+        "fr": "frire"
+      },
+      {
+        "es": "frecuente",
+        "fr": "fréquent"
+      },
+      {
+        "es": "refresco",
+        "fr": "soda, boisson fraîche"
+      },
+      {
+        "es": "ofrecer",
+        "fr": "offrir, proposer"
+      },
+      {
+        "es": "frenar",
+        "fr": "freiner"
+      },
+      {
+        "es": "enfrente",
+        "fr": "en face"
+      },
+      {
+        "es": "fregar",
+        "fr": "frotter, faire la vaisselle"
+      },
+      {
+        "es": "cofre",
+        "fr": "coffre"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "syllabe": "FRI",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "frío",
+        "fr": "froid"
+      },
+      {
+        "es": "frijol",
+        "fr": "haricot (Am. lat.)"
+      },
+      {
+        "es": "frito",
+        "fr": "frit"
+      },
+      {
+        "es": "refrigerador",
+        "fr": "réfrigérateur"
+      },
+      {
+        "es": "África",
+        "fr": "Afrique"
+      },
+      {
+        "es": "sofrito",
+        "fr": "base de sauce (oignon, ail, tomate revenus)"
+      },
+      {
+        "es": "escalofrío",
+        "fr": "frisson"
+      },
+      {
+        "es": "sufrir",
+        "fr": "souffrir"
+      },
+      {
+        "es": "frigorífico",
+        "fr": "réfrigérateur (Esp.)"
+      },
+      {
+        "es": "friolento",
+        "fr": "frileux"
+      },
+      {
+        "es": "fritura",
+        "fr": "friture"
+      },
+      {
+        "es": "africano",
+        "fr": "africain"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "syllabe": "GRA",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "gracias",
+        "fr": "merci"
+      },
+      {
+        "es": "grande",
+        "fr": "grand"
+      },
+      {
+        "es": "gramo",
+        "fr": "gramme"
+      },
+      {
+        "es": "grano",
+        "fr": "grain ; bouton"
+      },
+      {
+        "es": "granja",
+        "fr": "ferme"
+      },
+      {
+        "es": "gratis",
+        "fr": "gratuit"
+      },
+      {
+        "es": "grabar",
+        "fr": "enregistrer, filmer"
+      },
+      {
+        "es": "fotografía",
+        "fr": "photographie"
+      },
+      {
+        "es": "gramática",
+        "fr": "grammaire"
+      },
+      {
+        "es": "agradable",
+        "fr": "agréable"
+      },
+      {
+        "es": "grado",
+        "fr": "degré"
+      },
+      {
+        "es": "negra",
+        "fr": "noire"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "syllabe": "GRO",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "negro",
+        "fr": "noir"
+      },
+      {
+        "es": "peligro",
+        "fr": "danger"
+      },
+      {
+        "es": "milagro",
+        "fr": "miracle"
+      },
+      {
+        "es": "grosero",
+        "fr": "grossier"
+      },
+      {
+        "es": "ogro",
+        "fr": "ogre"
+      },
+      {
+        "es": "logro",
+        "fr": "réussite"
+      },
+      {
+        "es": "grotesco",
+        "fr": "grotesque"
+      },
+      {
+        "es": "peligroso",
+        "fr": "dangereux"
+      },
+      {
+        "es": "grosella",
+        "fr": "groseille"
+      },
+      {
+        "es": "milagroso",
+        "fr": "miraculeux"
+      },
+      {
+        "es": "agrónomo",
+        "fr": "agronome"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "syllabe": "BLA",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "hablar",
+        "fr": "parler"
+      },
+      {
+        "es": "blanco",
+        "fr": "blanc"
+      },
+      {
+        "es": "tabla",
+        "fr": "planche ; tableau"
+      },
+      {
+        "es": "blando",
+        "fr": "mou, tendre"
+      },
+      {
+        "es": "doblar",
+        "fr": "plier ; tourner (au coin)"
+      },
+      {
+        "es": "poblado",
+        "fr": "village"
+      },
+      {
+        "es": "habla",
+        "fr": "parole, langue parlée"
+      },
+      {
+        "es": "doblaje",
+        "fr": "doublage"
+      },
+      {
+        "es": "población",
+        "fr": "population"
+      },
+      {
+        "es": "hablador",
+        "fr": "bavard"
+      },
+      {
+        "es": "niebla",
+        "fr": "brouillard"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "syllabe": "BLE",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "mueble",
+        "fr": "meuble"
+      },
+      {
+        "es": "doble",
+        "fr": "double"
+      },
+      {
+        "es": "posible",
+        "fr": "possible"
+      },
+      {
+        "es": "amable",
+        "fr": "aimable, gentil"
+      },
+      {
+        "es": "cable",
+        "fr": "câble"
+      },
+      {
+        "es": "roble",
+        "fr": "chêne"
+      },
+      {
+        "es": "terrible",
+        "fr": "terrible"
+      },
+      {
+        "es": "increíble",
+        "fr": "incroyable"
+      },
+      {
+        "es": "tablero",
+        "fr": "tableau de bord ; plateau"
+      },
+      {
+        "es": "sensible",
+        "fr": "sensible"
+      },
+      {
+        "es": "problema",
+        "fr": "problème"
+      },
+      {
+        "es": "establecer",
+        "fr": "établir"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "syllabe": "PLA",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "playa",
+        "fr": "plage"
+      },
+      {
+        "es": "plato",
+        "fr": "assiette ; plat"
+      },
+      {
+        "es": "plátano",
+        "fr": "banane"
+      },
+      {
+        "es": "plan",
+        "fr": "plan, projet"
+      },
+      {
+        "es": "plaza",
+        "fr": "place"
+      },
+      {
+        "es": "planta",
+        "fr": "plante ; étage"
+      },
+      {
+        "es": "plata",
+        "fr": "argent (métal) ; fric (Am. lat.)"
+      },
+      {
+        "es": "aplaudir",
+        "fr": "applaudir"
+      },
+      {
+        "es": "plancha",
+        "fr": "plaque de cuisson ; fer à repasser"
+      },
+      {
+        "es": "aplastar",
+        "fr": "écraser"
+      },
+      {
+        "es": "plazo",
+        "fr": "délai"
+      },
+      {
+        "es": "placer",
+        "fr": "plaisir"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "syllabe": "CLA",
+    "categorie": "Groupes de consonnes",
+    "mots": [
+      {
+        "es": "clase",
+        "fr": "classe, cours"
+      },
+      {
+        "es": "clave",
+        "fr": "code ; clé (d'accès)"
+      },
+      {
+        "es": "claro",
+        "fr": "clair ; bien sûr !"
+      },
+      {
+        "es": "clavo",
+        "fr": "clou ; clou de girofle"
+      },
+      {
+        "es": "tecla",
+        "fr": "touche (de clavier)"
+      },
+      {
+        "es": "chancla",
+        "fr": "tong"
+      },
+      {
+        "es": "aclarar",
+        "fr": "clarifier"
+      },
+      {
+        "es": "clásico",
+        "fr": "classique"
+      },
+      {
+        "es": "teclado",
+        "fr": "clavier"
+      },
+      {
+        "es": "mezcla",
+        "fr": "mélange"
+      },
+      {
+        "es": "declarar",
+        "fr": "déclarer"
+      },
+      {
+        "es": "clavel",
+        "fr": "œillet"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "syllabe": "PER",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "perro",
+        "fr": "chien"
+      },
+      {
+        "es": "perder",
+        "fr": "perdre"
+      },
+      {
+        "es": "permiso",
+        "fr": "permission ; permis"
+      },
+      {
+        "es": "persona",
+        "fr": "personne"
+      },
+      {
+        "es": "perdón",
+        "fr": "pardon"
+      },
+      {
+        "es": "esperar",
+        "fr": "attendre ; espérer"
+      },
+      {
+        "es": "pera",
+        "fr": "poire"
+      },
+      {
+        "es": "periódico",
+        "fr": "journal"
+      },
+      {
+        "es": "perfecto",
+        "fr": "parfait"
+      },
+      {
+        "es": "perezoso",
+        "fr": "paresseux ; paresseux (animal)"
+      },
+      {
+        "es": "perfume",
+        "fr": "parfum"
+      },
+      {
+        "es": "experto",
+        "fr": "expert"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "syllabe": "POR",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "porque",
+        "fr": "parce que"
+      },
+      {
+        "es": "deporte",
+        "fr": "sport"
+      },
+      {
+        "es": "pasaporte",
+        "fr": "passeport"
+      },
+      {
+        "es": "importante",
+        "fr": "important"
+      },
+      {
+        "es": "porción",
+        "fr": "part, portion"
+      },
+      {
+        "es": "poroto",
+        "fr": "haricot (Cône Sud)"
+      },
+      {
+        "es": "portal",
+        "fr": "portail, entrée"
+      },
+      {
+        "es": "transporte",
+        "fr": "transport"
+      },
+      {
+        "es": "por",
+        "fr": "par, pour"
+      },
+      {
+        "es": "portero",
+        "fr": "gardien, concierge ; gardien de but"
+      },
+      {
+        "es": "oportunidad",
+        "fr": "occasion"
+      },
+      {
+        "es": "porvenir",
+        "fr": "avenir"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "syllabe": "CAR",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "carne",
+        "fr": "viande"
+      },
+      {
+        "es": "caro",
+        "fr": "cher"
+      },
+      {
+        "es": "carta",
+        "fr": "lettre ; menu"
+      },
+      {
+        "es": "cartera",
+        "fr": "portefeuille ; sac à main"
+      },
+      {
+        "es": "carretera",
+        "fr": "route"
+      },
+      {
+        "es": "carro",
+        "fr": "voiture (Am. lat.)"
+      },
+      {
+        "es": "cargar",
+        "fr": "charger ; porter"
+      },
+      {
+        "es": "cárcel",
+        "fr": "prison"
+      },
+      {
+        "es": "cariño",
+        "fr": "affection ; mon chéri"
+      },
+      {
+        "es": "carpa",
+        "fr": "tente (Am. lat.) ; carpe"
+      },
+      {
+        "es": "cargador",
+        "fr": "chargeur"
+      },
+      {
+        "es": "cartón",
+        "fr": "carton"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "syllabe": "COR",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "corazón",
+        "fr": "cœur"
+      },
+      {
+        "es": "correr",
+        "fr": "courir"
+      },
+      {
+        "es": "corto",
+        "fr": "court"
+      },
+      {
+        "es": "cortar",
+        "fr": "couper"
+      },
+      {
+        "es": "corbata",
+        "fr": "cravate"
+      },
+      {
+        "es": "recordar",
+        "fr": "se souvenir ; rappeler"
+      },
+      {
+        "es": "cordillera",
+        "fr": "chaîne de montagnes"
+      },
+      {
+        "es": "corona",
+        "fr": "couronne"
+      },
+      {
+        "es": "cortina",
+        "fr": "rideau"
+      },
+      {
+        "es": "corte",
+        "fr": "coupe ; tribunal"
+      },
+      {
+        "es": "correo",
+        "fr": "courrier, poste"
+      },
+      {
+        "es": "acordeón",
+        "fr": "accordéon"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "syllabe": "MAR",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "mar",
+        "fr": "mer"
+      },
+      {
+        "es": "martes",
+        "fr": "mardi"
+      },
+      {
+        "es": "marido",
+        "fr": "mari"
+      },
+      {
+        "es": "marrón",
+        "fr": "marron"
+      },
+      {
+        "es": "amarillo",
+        "fr": "jaune"
+      },
+      {
+        "es": "mareo",
+        "fr": "mal des transports, vertige"
+      },
+      {
+        "es": "mármol",
+        "fr": "marbre"
+      },
+      {
+        "es": "marca",
+        "fr": "marque"
+      },
+      {
+        "es": "marisco",
+        "fr": "fruit de mer"
+      },
+      {
+        "es": "amargo",
+        "fr": "amer"
+      },
+      {
+        "es": "marcar",
+        "fr": "marquer ; composer (un numéro)"
+      },
+      {
+        "es": "marcha",
+        "fr": "marche"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "syllabe": "TAR",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "tarde",
+        "fr": "après-midi ; tard"
+      },
+      {
+        "es": "tarjeta",
+        "fr": "carte (bancaire, de visite)"
+      },
+      {
+        "es": "tarea",
+        "fr": "tâche ; devoirs"
+      },
+      {
+        "es": "guitarra",
+        "fr": "guitare"
+      },
+      {
+        "es": "tarta",
+        "fr": "gâteau, tarte"
+      },
+      {
+        "es": "estar",
+        "fr": "être (état, lieu)"
+      },
+      {
+        "es": "tarifa",
+        "fr": "tarif"
+      },
+      {
+        "es": "tardar",
+        "fr": "mettre du temps, tarder"
+      },
+      {
+        "es": "contar",
+        "fr": "compter ; raconter"
+      },
+      {
+        "es": "visitar",
+        "fr": "visiter"
+      },
+      {
+        "es": "levantar",
+        "fr": "lever, soulever"
+      },
+      {
+        "es": "tarántula",
+        "fr": "tarentule"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "syllabe": "VER",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "verde",
+        "fr": "vert"
+      },
+      {
+        "es": "verdad",
+        "fr": "vérité ; c'est vrai"
+      },
+      {
+        "es": "ver",
+        "fr": "voir"
+      },
+      {
+        "es": "verano",
+        "fr": "été"
+      },
+      {
+        "es": "universidad",
+        "fr": "université"
+      },
+      {
+        "es": "conversar",
+        "fr": "discuter"
+      },
+      {
+        "es": "verdura",
+        "fr": "légume"
+      },
+      {
+        "es": "vergüenza",
+        "fr": "honte"
+      },
+      {
+        "es": "verbo",
+        "fr": "verbe"
+      },
+      {
+        "es": "divertido",
+        "fr": "amusant"
+      },
+      {
+        "es": "vértigo",
+        "fr": "vertige"
+      },
+      {
+        "es": "reversa",
+        "fr": "marche arrière (Am. lat.)"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "syllabe": "TEN",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "tenedor",
+        "fr": "fourchette"
+      },
+      {
+        "es": "tener",
+        "fr": "avoir"
+      },
+      {
+        "es": "tenis",
+        "fr": "tennis ; baskets"
+      },
+      {
+        "es": "atención",
+        "fr": "attention"
+      },
+      {
+        "es": "entender",
+        "fr": "comprendre"
+      },
+      {
+        "es": "contento",
+        "fr": "content"
+      },
+      {
+        "es": "pretender",
+        "fr": "prétendre, chercher à"
+      },
+      {
+        "es": "tentación",
+        "fr": "tentation"
+      },
+      {
+        "es": "intenso",
+        "fr": "intense"
+      },
+      {
+        "es": "atender",
+        "fr": "servir, s'occuper de"
+      },
+      {
+        "es": "mantener",
+        "fr": "maintenir"
+      },
+      {
+        "es": "detener",
+        "fr": "arrêter"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "syllabe": "MEN",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "mentira",
+        "fr": "mensonge"
+      },
+      {
+        "es": "menos",
+        "fr": "moins"
+      },
+      {
+        "es": "menú",
+        "fr": "menu"
+      },
+      {
+        "es": "momento",
+        "fr": "moment"
+      },
+      {
+        "es": "alimento",
+        "fr": "aliment"
+      },
+      {
+        "es": "comenzar",
+        "fr": "commencer"
+      },
+      {
+        "es": "solamente",
+        "fr": "seulement"
+      },
+      {
+        "es": "mente",
+        "fr": "esprit"
+      },
+      {
+        "es": "mensaje",
+        "fr": "message"
+      },
+      {
+        "es": "menor",
+        "fr": "plus petit ; mineur"
+      },
+      {
+        "es": "comentario",
+        "fr": "commentaire"
+      },
+      {
+        "es": "argumento",
+        "fr": "argument"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "syllabe": "NTE",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "gente",
+        "fr": "gens"
+      },
+      {
+        "es": "diente",
+        "fr": "dent"
+      },
+      {
+        "es": "puente",
+        "fr": "pont"
+      },
+      {
+        "es": "frente",
+        "fr": "front ; en face"
+      },
+      {
+        "es": "caliente",
+        "fr": "chaud"
+      },
+      {
+        "es": "presidente",
+        "fr": "président"
+      },
+      {
+        "es": "fuente",
+        "fr": "fontaine ; source"
+      },
+      {
+        "es": "entender",
+        "fr": "comprendre"
+      },
+      {
+        "es": "antes",
+        "fr": "avant"
+      },
+      {
+        "es": "entero",
+        "fr": "entier"
+      },
+      {
+        "es": "pariente",
+        "fr": "parent (de la famille)"
+      },
+      {
+        "es": "diferente",
+        "fr": "différent"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "syllabe": "EST",
+    "categorie": "Syllabes longues et terminaisons",
+    "mots": [
+      {
+        "es": "estrella",
+        "fr": "étoile"
+      },
+      {
+        "es": "estación",
+        "fr": "gare ; saison"
+      },
+      {
+        "es": "estómago",
+        "fr": "estomac"
+      },
+      {
+        "es": "fiesta",
+        "fr": "fête"
+      },
+      {
+        "es": "siesta",
+        "fr": "sieste"
+      },
+      {
+        "es": "este",
+        "fr": "est ; ce, celui-ci"
+      },
+      {
+        "es": "oeste",
+        "fr": "ouest"
+      },
+      {
+        "es": "respuesta",
+        "fr": "réponse"
+      },
+      {
+        "es": "estar",
+        "fr": "être (état, lieu)"
+      },
+      {
+        "es": "esto",
+        "fr": "ceci"
+      },
+      {
+        "es": "estudiante",
+        "fr": "étudiant"
+      },
+      {
+        "es": "testigo",
+        "fr": "témoin"
+      }
+    ]
+  }
+]

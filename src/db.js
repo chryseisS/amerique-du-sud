@@ -113,3 +113,19 @@ db.version(7).stores({
 db.version(8).stores({ 
 wordleParties: 'index',
 timelineRecords: 'mode'});
+
+db.version(9).stores({ 
+bombaFaites: 'id, date',
+bombaScores: 'joueur',
+escenariosFaits: 'id, date'});
+
+db.version(10).stores({
+  /**
+   * killerSemaines
+   *   semaine   : numéro de semaine depuis DATE_DEBUT (killerLogique.js)
+   *   cartes    : [{ joueur: 'martin' | 'chryseis', id, remplacee? }]
+   *   repioches : ids des joueurs qui ont déjà repioché cette semaine
+   *   date      : date ISO du tirage
+   */
+  killerSemaines: 'semaine'
+});

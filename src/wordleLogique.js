@@ -18,7 +18,7 @@ import ACCEPTES_BRUTS from './donnees/wordle-acceptes.json';
      (pas besoin de les dupliquer dans wordle-acceptes.json).
    ════════════════════════════════════════════════════════════════════ */
 
-export const DATE_DEBUT = '2026-09-27';
+export const DATE_DEBUT = '2027-05-02';
 export const LONGUEUR = 5;
 export const ESSAIS_MAX = 6;
 
