@@ -20,7 +20,7 @@ const ICONE_TYPE_DEFI = {
   Gastronomie: UtensilsCrossed,
   Culture: Landmark,
   Nature: Mountain,
-  Absurde: PartyPopper,
+  Insolite: PartyPopper,
   Aventure: Compass,
 };
 

@@ -129,3 +129,14 @@ db.version(10).stores({
    */
   killerSemaines: 'semaine'
 });
+
+db.version(11).stores({
+  /**
+   * Alchimie andine
+   *   alchimieDecouvertes : { id (élément, clé vers alchimie.json), date }
+   *                         (les 4 éléments de départ n'y sont pas)
+   *   alchimieIndices     : { id (élément visé), ingredient (id révélé), date }
+   */
+  alchimieDecouvertes: 'id, date',
+  alchimieIndices: 'id, date'
+});

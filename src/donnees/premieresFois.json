@@ -50,7 +50,7 @@
   {
     "id": "sieste-5000",
     "nom": "Faire une sieste à plus de 5000 m",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "repas-monochrome-violet",
@@ -144,17 +144,17 @@
   {
     "id": "trompo-30s",
     "nom": "Faire tourner un trompo pendant 30 secondes",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "emboque-10",
     "nom": "Réussir 10 coups d'emboque d'affilée",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "apero-4000",
     "nom": "Faire un apéro à plus de 4000 m",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "randonnee-2500-dplus",
@@ -164,7 +164,7 @@
   {
     "id": "avion-papier-col",
     "nom": "Faire voler un avion en papier depuis un col",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "yoga-sommet",
@@ -195,7 +195,7 @@
   {
     "id": "cartes-4000",
     "nom": "Faire une partie de cartes à plus de 4000 m",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "baignade-cascade",
@@ -210,12 +210,12 @@
   {
     "id": "journee-oui",
     "nom": "Passer une journée à dire oui à toutes les propositions",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "pile-ou-face-24h",
     "nom": "Prendre toutes ses décisions à pile ou face pendant 24h",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "baignade-chili",
@@ -261,7 +261,7 @@
   {
     "id": "marche-yeux-fermes",
     "nom": "Marcher 2 km les yeux fermés, guidé",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "glaces-inconnues",
@@ -292,7 +292,7 @@
   {
     "id": "repas-commande-surprise",
     "nom": "Faire un repas où chacun commande pour l'autre, sans rien dire",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "randonnee-nuit",
@@ -338,12 +338,12 @@
   {
     "id": "carte-postale-mensuelle",
     "nom": "Envoyer une carte postale à une personne différente chaque mois",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "pates-4000",
     "nom": "Faire cuire des pâtes à plus de 4000 m",
-    "type": "Absurde"
+    "type": "Insolite"
   },
   {
     "id": "la-paz-el-alto",
@@ -354,6 +354,6 @@
   {
     "id": "ricochets-lac",
     "nom": "Faire un concours de ricochets sur un lac",
-    "type": "Absurde"
+    "type": "Insolite"
   }
 ]

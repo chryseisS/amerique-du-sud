@@ -457,6 +457,17 @@
     ]
   },
   {
+    "id": "restaurant-borago",
+    "titre": "Cuisiner le territoire",
+    "raison": "Débloqué pour le repas au restaurant Boragó",
+    "defiTitre": "DÎNER D'EXCEPTION DÉBLOQUÉ",
+    "texte": "Ce soir, vous dînez chez Boragó, la table du chef Rodolfo Guzmán, au pied du cerro Manquehue.\n\nIci, pas de carte. Un seul menu dégustation, Endémica, qui change avec les saisons et avec ce qui arrive en cuisine chaque jour.\n\nLe principe : ne cuisiner que le Chili. Plus de 200 cueilleurs, pêcheurs et petits producteurs travaillent pour le restaurant, du désert d'Atacama jusqu'à la Patagonie. S'y ajoutent les légumes de son propre jardin.\n\nDans l'assiette : la fleur de copihue, des champignons sauvages du sud, des plantes du désert, les pignons de l'araucaria… Des ingrédients qu'on ne trouve presque nulle part ailleurs.\n\nLa cuisine s'inspire de la culture mapuche et des anciens peuples chasseurs-cueilleurs du sud. Le chef la résume en trois mots : « cocinar el territorio », cuisiner le territoire.\n\nEt le nom ? Boragó ne veut rien dire. Le chef l'a inventé parce qu'il sonnait bien… et qu'il rappelle la bourrache.\n\nAvant d'être cuisinier, il a étudié l'ingénierie industrielle et a été champion du Chili de ski nautique.\n\nInstallez-vous. Le Chili entier vous attend dans l'assiette.",
+    "declencheur": { "type": "mot-de-passe", "valeur": "ENDEMICA" },
+    "indice": "Une montagne veille sur la ville.\n\nUne cueilleuse, un panier d'herbes sauvages au bras, vous barre le chemin : « Mot de passe ? »",
+    "titreVerrou": "Ce qui ne pousse qu'ici",
+    "conditionVerrou": "Au pied d'une montagne, aux portes de la capitale"
+  },
+  {
     "id": "escape-game-santiago",
     "titre": "Évadez-vous",
     "raison": "Débloqué pour un escape game à Santiago",

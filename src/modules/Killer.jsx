@@ -26,12 +26,9 @@ import {
    ════════════════════════════════════════════════════════════════════ */
 
 const REGLES = [
-  ['Le principe', 'Chacun est à la fois tueur et cible. Avec tes deux missions, tu dois amener l’autre à faire quelque chose sans qu’il ou elle s’en doute.'],
-  ['Réussir', 'Interdit de demander directement : il faut ruser. Dès que c’est fait, annonce « Killer ! » et montre la carte. Tu marques ses points.'],
+  ['Le principe', 'Chacun est à la fois tueur et cible. Avec tes deux missions, tu dois amener l’autre à faire quelque chose sans qu’il s’en doute.'],
+  ['Réussir', 'Interdit de demander directement : il faut ruser. Dès que c’est fait, annonce « Killer ! ». Tu marques ses points.'],
   ['Démasquer', 'Si tu flaires un piège, dis « Démasqué ! » et décris la mission. Si tu as vu juste, elle échoue et c’est toi qui marques ses points. Trois accusations par semaine.'],
-  ['Repiocher', 'Mission impossible cette semaine ? Chacun peut remplacer une de ses cartes, une seule fois par semaine.'],
-  ['Fin du mois', 'Le gagnant choisit un gage pour le perdant.'],
-  ['Règle d’or', 'Jamais pendant la conduite ni sur un passage dangereux.'],
 ];
 
 /* ── Petits composants ──────────────────────────────────────────── */

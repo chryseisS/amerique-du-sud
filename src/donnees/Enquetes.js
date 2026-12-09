@@ -21,6 +21,18 @@ export const SECTIONS = [
     note: 'Le matériel se trouve dans un PDF, en dehors de l\u2019application. Aucune connexion internet n\u2019est nécessaire.',
   },
   {
+    id: 'murdoku',
+    titre: 'Murdoku',
+    sousTitre: 'Le sudoku version scène de crime',
+    type: 'explication',
+    image: '/images/jeux/enquetes/murdoku.png',
+    explication: [
+      "Un corps, quelques suspects et une scène de crime illustrée, découpée en cases. À l'aide des indices, placez chaque personne sur la grille, retrouvez où se trouvait la victime… et démasquez le meurtrier. Pièces, meubles, plantes, animaux : chaque détail du décor compte.",
+      "La règle d'or : chaque ligne et chaque colonne ne contient qu'une seule personne. Le coupable est celui qui était seul dans la même pièce que la victime. Les premières grilles sont faciles, puis la difficulté monte jusqu'au niveau expert, et certaines affaires ajoutent leurs propres règles.",
+    ],
+    note: 'Le matériel se trouve dans un PDF, en dehors de l\u2019application. Aucune connexion internet n\u2019est nécessaire.',
+  },
+  {
     id: 'sherlock',
     titre: 'The Unsolved Case Files of Sherlock Holmes',
     sousTitre: 'Serez-vous meilleur que Sherlock ?',

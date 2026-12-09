@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ChevronRight, Puzzle, Ban, Spade, Swords, History, Grid3x3, Bomb, Drama, Crosshair } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Puzzle, Ban, Spade, Swords, History, Grid3x3, Bomb, Drama, Crosshair, FlaskConical } from 'lucide-react';
 
 /* ════════════════════════════════════════════════════════════════════
    ÉCRAN « JEUX »  — route /jeux/mini-jeux
@@ -48,6 +48,10 @@ const JEUX = [
   {
     id: 'killer', titre: 'Killer', to: '/jeux/mini-jeux/killer', Icone: Crosshair,
     desc: 'Deux missions secrètes chacun, chaque semaine.',
+  },
+  {
+    id: 'alchimie', titre: 'Alchimie andine', to: '/jeux/mini-jeux/alchimie', Icone: FlaskConical,
+    desc: 'Combine les éléments, de l’eau jusqu’au Machu Picchu.',
   },
 ];
 

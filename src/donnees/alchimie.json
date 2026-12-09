@@ -1,0 +1,2095 @@
+{
+  "categories": [
+    {
+      "id": "depart",
+      "nom": "Éléments de départ",
+      "badge": null,
+      "couleur": "#8a6a44"
+    },
+    {
+      "id": "nature",
+      "nom": "Nature et paysages",
+      "badge": "Géographe",
+      "couleur": "#3F7D5C"
+    },
+    {
+      "id": "faune",
+      "nom": "Faune",
+      "badge": "Naturaliste",
+      "couleur": "#B67A1E"
+    },
+    {
+      "id": "plantes",
+      "nom": "Plantes et cultures",
+      "badge": "Agronome",
+      "couleur": "#6B7A3A"
+    },
+    {
+      "id": "europe",
+      "nom": "Venus d’Europe",
+      "badge": "Navigateur",
+      "couleur": "#2E6F8E"
+    },
+    {
+      "id": "cuisine",
+      "nom": "Cuisine et boissons",
+      "badge": "Gastronome",
+      "couleur": "#8C2F39"
+    },
+    {
+      "id": "artisanat",
+      "nom": "Artisanat et musique",
+      "badge": "Tisserand",
+      "couleur": "#9A4570"
+    },
+    {
+      "id": "mythes",
+      "nom": "Mythes et croyances",
+      "badge": "Fils du Soleil",
+      "couleur": "#C08321"
+    },
+    {
+      "id": "histoire",
+      "nom": "Constructions et histoire",
+      "badge": "Bâtisseur",
+      "couleur": "#6E4B33"
+    },
+    {
+      "id": "secrets",
+      "nom": "Éléments secrets",
+      "badge": "Voyageur",
+      "couleur": "#4a3b5c"
+    }
+  ],
+  "elements": [
+    {
+      "id": "eau",
+      "nom": "Eau",
+      "quechua": "Yaku",
+      "emoji": "💧",
+      "categorie": "depart",
+      "recette": null,
+      "niveau": 0,
+      "fiche": "Élément de départ. En quechua, l’eau se dit yaku."
+    },
+    {
+      "id": "feu",
+      "nom": "Feu",
+      "quechua": "Nina",
+      "emoji": "🔥",
+      "categorie": "depart",
+      "recette": null,
+      "niveau": 0,
+      "fiche": "Élément de départ. Nina signifie « feu » en quechua."
+    },
+    {
+      "id": "terre",
+      "nom": "Terre",
+      "quechua": "Allpa",
+      "emoji": "🟫",
+      "categorie": "depart",
+      "recette": null,
+      "niveau": 0,
+      "fiche": "Élément de départ. Allpa désigne la terre que l’on cultive."
+    },
+    {
+      "id": "vent",
+      "nom": "Vent",
+      "quechua": "Wayra",
+      "emoji": "💨",
+      "categorie": "depart",
+      "recette": null,
+      "niveau": 0,
+      "fiche": "Élément de départ. Wayra, le vent, souffle fort sur l’Altiplano et en Patagonie."
+    },
+    {
+      "id": "boue",
+      "nom": "Boue",
+      "quechua": null,
+      "emoji": "🟤",
+      "categorie": "nature",
+      "recette": [
+        "eau",
+        "terre"
+      ],
+      "niveau": 1,
+      "fiche": "Mélangée à de la paille, la boue sert à mouler les briques d’adobe."
+    },
+    {
+      "id": "eau-chaude",
+      "nom": "Eau chaude",
+      "quechua": null,
+      "emoji": "🫖",
+      "categorie": "nature",
+      "recette": [
+        "eau",
+        "feu"
+      ],
+      "niveau": 1,
+      "fiche": "La base de toutes les infusions, du mate au mate de coca."
+    },
+    {
+      "id": "foudre",
+      "nom": "Foudre",
+      "quechua": "Illapa",
+      "emoji": "⚡",
+      "categorie": "nature",
+      "recette": [
+        "feu",
+        "vent"
+      ],
+      "niveau": 1,
+      "fiche": "Illapa, dieu inca de la foudre et du tonnerre, était aussi celui qui apportait la pluie."
+    },
+    {
+      "id": "lac",
+      "nom": "Lac",
+      "quechua": "Qucha",
+      "emoji": "🏞️",
+      "categorie": "nature",
+      "recette": [
+        "eau",
+        "eau"
+      ],
+      "niveau": 1,
+      "fiche": "Beaucoup de noms de lacs andins se terminent par « cocha », du quechua qucha."
+    },
+    {
+      "id": "lave",
+      "nom": "Lave",
+      "quechua": null,
+      "emoji": "☄️",
+      "categorie": "nature",
+      "recette": [
+        "terre",
+        "feu"
+      ],
+      "niveau": 1,
+      "fiche": "Les Andes font partie de la ceinture de feu du Pacifique, une zone très volcanique."
+    },
+    {
+      "id": "montagne",
+      "nom": "Montagne",
+      "quechua": "Urqu",
+      "emoji": "⛰️",
+      "categorie": "nature",
+      "recette": [
+        "terre",
+        "terre"
+      ],
+      "niveau": 1,
+      "fiche": "Les Andes comptent des dizaines de sommets de plus de 6 000 m."
+    },
+    {
+      "id": "pluie",
+      "nom": "Pluie",
+      "quechua": null,
+      "emoji": "🌧️",
+      "categorie": "nature",
+      "recette": [
+        "eau",
+        "vent"
+      ],
+      "niveau": 1,
+      "fiche": "Dans les Andes centrales, la saison des pluies dure en gros de décembre à mars."
+    },
+    {
+      "id": "sable",
+      "nom": "Sable",
+      "quechua": null,
+      "emoji": "⏳",
+      "categorie": "nature",
+      "recette": [
+        "terre",
+        "vent"
+      ],
+      "niveau": 1,
+      "fiche": "Au Pérou, les dunes géantes de Huacachina entourent une petite oasis."
+    },
+    {
+      "id": "soleil",
+      "nom": "Soleil",
+      "quechua": "Inti",
+      "emoji": "☀️",
+      "categorie": "nature",
+      "recette": [
+        "feu",
+        "feu"
+      ],
+      "niveau": 1,
+      "fiche": "Inti, le dieu Soleil, était la divinité principale des Incas ; l’empereur se disait son fils."
+    },
+    {
+      "id": "tempete",
+      "nom": "Tempête",
+      "quechua": null,
+      "emoji": "🌪️",
+      "categorie": "nature",
+      "recette": [
+        "vent",
+        "vent"
+      ],
+      "niveau": 1,
+      "fiche": "Les vents violents sont presque permanents en Patagonie et au cap Horn."
+    },
+    {
+      "id": "cordillere-des-andes",
+      "nom": "Cordillère des Andes",
+      "quechua": null,
+      "emoji": "🏔️",
+      "categorie": "nature",
+      "recette": [
+        "montagne",
+        "montagne"
+      ],
+      "niveau": 2,
+      "fiche": "La plus longue chaîne de montagnes continentale du monde : environ 7 000 km du Venezuela à la Terre de Feu."
+    },
+    {
+      "id": "desert",
+      "nom": "Désert",
+      "quechua": null,
+      "emoji": "🏜️",
+      "categorie": "nature",
+      "recette": [
+        "sable",
+        "soleil"
+      ],
+      "niveau": 2,
+      "fiche": "Une longue bande désertique longe la côte du Pérou et du nord du Chili."
+    },
+    {
+      "id": "neige",
+      "nom": "Neige",
+      "quechua": "Rit’i",
+      "emoji": "🌨️",
+      "categorie": "nature",
+      "recette": [
+        "montagne",
+        "pluie"
+      ],
+      "niveau": 2,
+      "fiche": "Sur les sommets, la pluie tombe en neige ; rit’i en quechua."
+    },
+    {
+      "id": "nuit",
+      "nom": "Nuit",
+      "quechua": null,
+      "emoji": "🌙",
+      "categorie": "nature",
+      "recette": [
+        "soleil",
+        "montagne"
+      ],
+      "niveau": 2,
+      "fiche": "Le soleil passe derrière les sommets ; en altitude, la nuit tombe vite et le ciel étoilé est exceptionnel."
+    },
+    {
+      "id": "ocean",
+      "nom": "Océan",
+      "quechua": null,
+      "emoji": "🌊",
+      "categorie": "nature",
+      "recette": [
+        "lac",
+        "lac"
+      ],
+      "niveau": 2,
+      "fiche": "Le Pacifique longe toute la côte ouest ; le courant froid de Humboldt y remonte vers le nord."
+    },
+    {
+      "id": "pierre",
+      "nom": "Pierre",
+      "quechua": "Rumi",
+      "emoji": "🪨",
+      "categorie": "nature",
+      "recette": [
+        "lave",
+        "eau"
+      ],
+      "niveau": 2,
+      "fiche": "Rumi signifie « pierre » ; on le retrouve dans Rumiñahui, nom d’un général inca."
+    },
+    {
+      "id": "plante",
+      "nom": "Plante",
+      "quechua": null,
+      "emoji": "🌱",
+      "categorie": "nature",
+      "recette": [
+        "terre",
+        "pluie"
+      ],
+      "niveau": 2,
+      "fiche": "Entre Andes et Amazonie, le continent abrite une part immense des espèces végétales de la planète."
+    },
+    {
+      "id": "sel",
+      "nom": "Sel",
+      "quechua": "Kachi",
+      "emoji": "🧂",
+      "categorie": "nature",
+      "recette": [
+        "lac",
+        "soleil"
+      ],
+      "niveau": 2,
+      "fiche": "Quand l’eau d’un lac s’évapore au soleil, il ne reste que le sel."
+    },
+    {
+      "id": "vapeur",
+      "nom": "Vapeur",
+      "quechua": null,
+      "emoji": "☁️",
+      "categorie": "nature",
+      "recette": [
+        "eau-chaude",
+        "feu"
+      ],
+      "niveau": 2,
+      "fiche": "Au Chili, les geysers d’El Tatio crachent leurs colonnes de vapeur au lever du jour."
+    },
+    {
+      "id": "vie",
+      "nom": "Vie",
+      "quechua": null,
+      "emoji": "🧬",
+      "categorie": "nature",
+      "recette": [
+        "lac",
+        "foudre"
+      ],
+      "niveau": 2,
+      "fiche": "Dans le jeu, la vie naît d’un éclair qui frappe l’eau."
+    },
+    {
+      "id": "volcan",
+      "nom": "Volcan",
+      "quechua": null,
+      "emoji": "🌋",
+      "categorie": "nature",
+      "recette": [
+        "montagne",
+        "lave"
+      ],
+      "niveau": 2,
+      "fiche": "Le plus haut volcan du monde, l’Ojos del Salado (6 893 m), se dresse à la frontière Chili-Argentine."
+    },
+    {
+      "id": "altiplano",
+      "nom": "Altiplano",
+      "quechua": null,
+      "emoji": "🌄",
+      "categorie": "nature",
+      "recette": [
+        "cordillere-des-andes",
+        "cordillere-des-andes"
+      ],
+      "niveau": 3,
+      "fiche": "Haut plateau situé en moyenne vers 3 750 m, entre deux branches de la cordillère."
+    },
+    {
+      "id": "arbre",
+      "nom": "Arbre",
+      "quechua": null,
+      "emoji": "🌳",
+      "categorie": "nature",
+      "recette": [
+        "plante",
+        "plante"
+      ],
+      "niveau": 3,
+      "fiche": "Le queñua (Polylepis) pousse jusqu’à plus de 4 500 m : l’un des arbres qui vivent le plus haut au monde."
+    },
+    {
+      "id": "atacama",
+      "nom": "Atacama",
+      "quechua": null,
+      "emoji": "🪐",
+      "categorie": "nature",
+      "recette": [
+        "desert",
+        "cordillere-des-andes"
+      ],
+      "niveau": 3,
+      "fiche": "Le désert non polaire le plus sec du monde ; la cordillère y arrête l’humidité venue de l’est."
+    },
+    {
+      "id": "cactus",
+      "nom": "Cactus",
+      "quechua": null,
+      "emoji": "🌵",
+      "categorie": "nature",
+      "recette": [
+        "plante",
+        "desert"
+      ],
+      "niveau": 3,
+      "fiche": "Sur l’île Incahuasi, au milieu du salar d’Uyuni, poussent des cactus de plusieurs mètres."
+    },
+    {
+      "id": "cap-horn",
+      "nom": "Cap Horn",
+      "quechua": null,
+      "emoji": "⚓",
+      "categorie": "nature",
+      "recette": [
+        "tempete",
+        "ocean"
+      ],
+      "niveau": 3,
+      "fiche": "Le dernier cap au sud de l’Amérique, redouté des marins pour ses tempêtes."
+    },
+    {
+      "id": "fleur",
+      "nom": "Fleur",
+      "quechua": "T’ika",
+      "emoji": "🌺",
+      "categorie": "nature",
+      "recette": [
+        "plante",
+        "soleil"
+      ],
+      "niveau": 3,
+      "fiche": "La cantuta, fleur rouge sacrée des Incas, est aujourd’hui fleur nationale du Pérou et de la Bolivie."
+    },
+    {
+      "id": "gel",
+      "nom": "Gel",
+      "quechua": null,
+      "emoji": "❄️",
+      "categorie": "nature",
+      "recette": [
+        "neige",
+        "vent"
+      ],
+      "niveau": 3,
+      "fiche": "Sur l’Altiplano, des nuits sous zéro suivent des journées ensoleillées : un contraste utilisé pour conserver les aliments."
+    },
+    {
+      "id": "glacier",
+      "nom": "Glacier",
+      "quechua": null,
+      "emoji": "🧊",
+      "categorie": "nature",
+      "recette": [
+        "neige",
+        "neige"
+      ],
+      "niveau": 3,
+      "fiche": "Les glaciers tropicaux des Andes, comme ceux de la cordillère Blanche au Pérou, reculent rapidement."
+    },
+    {
+      "id": "lune",
+      "nom": "Lune",
+      "quechua": "Killa",
+      "emoji": "🌕",
+      "categorie": "nature",
+      "recette": [
+        "nuit",
+        "soleil"
+      ],
+      "niveau": 3,
+      "fiche": "Mama Killa, déesse de la Lune, était l’épouse d’Inti ; ses cycles rythmaient le calendrier inca."
+    },
+    {
+      "id": "or",
+      "nom": "Or",
+      "quechua": null,
+      "emoji": "🥇",
+      "categorie": "nature",
+      "recette": [
+        "pierre",
+        "soleil"
+      ],
+      "niveau": 3,
+      "fiche": "Pour les Incas, l’or était la « sueur du Soleil »."
+    },
+    {
+      "id": "patagonie",
+      "nom": "Patagonie",
+      "quechua": null,
+      "emoji": "🌬️",
+      "categorie": "nature",
+      "recette": [
+        "tempete",
+        "desert"
+      ],
+      "niveau": 3,
+      "fiche": "Steppe immense balayée par les vents, au sud du Chili et de l’Argentine."
+    },
+    {
+      "id": "totora",
+      "nom": "Totora",
+      "quechua": null,
+      "emoji": "🎋",
+      "categorie": "nature",
+      "recette": [
+        "plante",
+        "lac"
+      ],
+      "niveau": 3,
+      "fiche": "Roseau du lac Titicaca qui sert à construire des bateaux, des maisons et même des îles."
+    },
+    {
+      "id": "ile",
+      "nom": "Île",
+      "quechua": null,
+      "emoji": "🏝️",
+      "categorie": "nature",
+      "recette": [
+        "ocean",
+        "volcan"
+      ],
+      "niveau": 3,
+      "fiche": "Les Galápagos sont nées de volcans sous-marins ; leur nom vient d’un vieux mot espagnol désignant la tortue."
+    },
+    {
+      "id": "argent",
+      "nom": "Argent",
+      "quechua": null,
+      "emoji": "🥈",
+      "categorie": "nature",
+      "recette": [
+        "pierre",
+        "lune"
+      ],
+      "niveau": 4,
+      "fiche": "… et l’argent, les « larmes de la Lune »."
+    },
+    {
+      "id": "foret",
+      "nom": "Forêt",
+      "quechua": null,
+      "emoji": "🌲",
+      "categorie": "nature",
+      "recette": [
+        "arbre",
+        "arbre"
+      ],
+      "niveau": 4,
+      "fiche": "Les forêts de nuages couvrent les versants andins qui descendent vers l’Amazonie."
+    },
+    {
+      "id": "lac-titicaca",
+      "nom": "Lac Titicaca",
+      "quechua": null,
+      "emoji": "🛶",
+      "categorie": "nature",
+      "recette": [
+        "lac",
+        "altiplano"
+      ],
+      "niveau": 4,
+      "fiche": "À plus de 3 800 m entre Pérou et Bolivie, souvent présenté comme le plus haut lac navigable du monde."
+    },
+    {
+      "id": "perito-moreno",
+      "nom": "Perito Moreno",
+      "quechua": null,
+      "emoji": "🇦🇷",
+      "categorie": "nature",
+      "recette": [
+        "glacier",
+        "lac"
+      ],
+      "niveau": 4,
+      "fiche": "Ce glacier argentin avance dans le lac Argentino ; des blocs de glace s’en détachent régulièrement."
+    },
+    {
+      "id": "riviere",
+      "nom": "Rivière",
+      "quechua": "Mayu",
+      "emoji": "🚣",
+      "categorie": "nature",
+      "recette": [
+        "glacier",
+        "soleil"
+      ],
+      "niveau": 4,
+      "fiche": "La fonte des glaciers alimente les rivières et une partie de l’eau de villes comme La Paz."
+    },
+    {
+      "id": "salar-d-uyuni",
+      "nom": "Salar d’Uyuni",
+      "quechua": null,
+      "emoji": "🪞",
+      "categorie": "nature",
+      "recette": [
+        "sel",
+        "altiplano"
+      ],
+      "niveau": 4,
+      "fiche": "Le plus grand désert de sel du monde, plus de 10 000 km², à environ 3 650 m en Bolivie."
+    },
+    {
+      "id": "amazonie",
+      "nom": "Amazonie",
+      "quechua": null,
+      "emoji": "🌴",
+      "categorie": "nature",
+      "recette": [
+        "foret",
+        "pluie"
+      ],
+      "niveau": 5,
+      "fiche": "La plus grande forêt tropicale du monde, partagée entre neuf pays et territoires."
+    },
+    {
+      "id": "arc-en-ciel",
+      "nom": "Arc-en-ciel",
+      "quechua": "K’uychi",
+      "emoji": "🌈",
+      "categorie": "nature",
+      "recette": [
+        "pluie",
+        "soleil"
+      ],
+      "niveau": 2,
+      "fiche": "Selon le chroniqueur Garcilaso de la Vega, les Incas avaient pris l’arc-en-ciel pour emblème, parce qu’il naît du Soleil."
+    },
+    {
+      "id": "etoiles",
+      "nom": "Étoiles",
+      "quechua": "Quyllur",
+      "emoji": "🌌",
+      "categorie": "nature",
+      "recette": [
+        "nuit",
+        "nuit"
+      ],
+      "niveau": 3,
+      "fiche": "Quyllur signifie « étoile » ; on le retrouve dans Qoyllur Rit’i, la « neige étoilée », grand pèlerinage andin de la région de Cusco."
+    },
+    {
+      "id": "cotopaxi",
+      "nom": "Cotopaxi",
+      "quechua": null,
+      "emoji": "🗻",
+      "categorie": "nature",
+      "recette": [
+        "volcan",
+        "neige"
+      ],
+      "niveau": 3,
+      "fiche": "En Équateur, ce volcan enneigé de 5 897 m est l’un des plus hauts volcans actifs du monde."
+    },
+    {
+      "id": "animal",
+      "nom": "Animal",
+      "quechua": null,
+      "emoji": "🐾",
+      "categorie": "faune",
+      "recette": [
+        "vie",
+        "plante"
+      ],
+      "niveau": 3,
+      "fiche": "Andes, Amazonie et Galápagos abritent certaines des faunes les plus variées du monde."
+    },
+    {
+      "id": "cochenille",
+      "nom": "Cochenille",
+      "quechua": null,
+      "emoji": "🐞",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "cactus"
+      ],
+      "niveau": 4,
+      "fiche": "Petit insecte qui vit sur le figuier de Barbarie ; écrasé, il donne un rouge vif."
+    },
+    {
+      "id": "guanaco",
+      "nom": "Guanaco",
+      "quechua": null,
+      "emoji": "🐫",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "cordillere-des-andes"
+      ],
+      "niveau": 4,
+      "fiche": "Camélidé sauvage, ancêtre du lama, présent des Andes jusqu’en Patagonie."
+    },
+    {
+      "id": "oiseau",
+      "nom": "Oiseau",
+      "quechua": null,
+      "emoji": "🐦",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "vent"
+      ],
+      "niveau": 4,
+      "fiche": "L’Amérique du Sud compte plus d’espèces d’oiseaux que tout autre continent."
+    },
+    {
+      "id": "poisson",
+      "nom": "Poisson",
+      "quechua": null,
+      "emoji": "🐟",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "eau"
+      ],
+      "niveau": 4,
+      "fiche": "Grâce au courant de Humboldt, la côte péruvienne est l’une des plus poissonneuses du monde."
+    },
+    {
+      "id": "tatou",
+      "nom": "Tatou",
+      "quechua": null,
+      "emoji": "🦔",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "sable"
+      ],
+      "niveau": 4,
+      "fiche": "Appelé quirquincho dans les Andes ; sa carapace servait autrefois à fabriquer les charangos."
+    },
+    {
+      "id": "tortue-geante",
+      "nom": "Tortue géante",
+      "quechua": null,
+      "emoji": "🐢",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "ile"
+      ],
+      "niveau": 4,
+      "fiche": "Les tortues géantes des Galápagos peuvent vivre plus de 100 ans."
+    },
+    {
+      "id": "vigogne",
+      "nom": "Vigogne",
+      "quechua": null,
+      "emoji": "🦌",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "altiplano"
+      ],
+      "niveau": 4,
+      "fiche": "Camélidé sauvage des hauts plateaux, ancêtre de l’alpaga ; sa laine est l’une des plus fines du monde."
+    },
+    {
+      "id": "alpaga",
+      "nom": "Alpaga",
+      "quechua": null,
+      "emoji": "🐑",
+      "categorie": "faune",
+      "recette": [
+        "vigogne",
+        "humain"
+      ],
+      "niveau": 5,
+      "fiche": "Plus petit que le lama, il est élevé pour sa laine douce et chaude."
+    },
+    {
+      "id": "colibri",
+      "nom": "Colibri",
+      "quechua": null,
+      "emoji": "🪶",
+      "categorie": "faune",
+      "recette": [
+        "oiseau",
+        "fleur"
+      ],
+      "niveau": 5,
+      "fiche": "Un colibri géant est dessiné dans le désert de Nazca."
+    },
+    {
+      "id": "condor",
+      "nom": "Condor",
+      "quechua": null,
+      "emoji": "🦅",
+      "categorie": "faune",
+      "recette": [
+        "oiseau",
+        "cordillere-des-andes"
+      ],
+      "niveau": 5,
+      "fiche": "Le condor des Andes atteint environ 3 m d’envergure et plane presque sans battre des ailes."
+    },
+    {
+      "id": "cuy",
+      "nom": "Cuy",
+      "quechua": null,
+      "emoji": "🐹",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "maison"
+      ],
+      "niveau": 5,
+      "fiche": "Le cochon d’Inde, élevé dans les cuisines andines, est un plat de fête au Pérou et en Équateur."
+    },
+    {
+      "id": "dauphin-rose",
+      "nom": "Dauphin rose",
+      "quechua": null,
+      "emoji": "🐬",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "riviere"
+      ],
+      "niveau": 5,
+      "fiche": "Selon la légende amazonienne, le boto se change en séducteur les soirs de fête."
+    },
+    {
+      "id": "guano",
+      "nom": "Guano",
+      "quechua": null,
+      "emoji": "💩",
+      "categorie": "faune",
+      "recette": [
+        "oiseau",
+        "ocean"
+      ],
+      "niveau": 5,
+      "fiche": "Fiente d’oiseaux marins accumulée sur les îles du Pérou ; cet engrais fit la fortune du pays au XIXe siècle. Le mot vient du quechua wanu."
+    },
+    {
+      "id": "lama",
+      "nom": "Lama",
+      "quechua": null,
+      "emoji": "🦙",
+      "categorie": "faune",
+      "recette": [
+        "guanaco",
+        "humain"
+      ],
+      "niveau": 5,
+      "fiche": "Domestiqué il y a des millénaires, le lama sert surtout à porter des charges."
+    },
+    {
+      "id": "manchot-de-magellan",
+      "nom": "Manchot de Magellan",
+      "quechua": null,
+      "emoji": "🐧",
+      "categorie": "faune",
+      "recette": [
+        "oiseau",
+        "gel"
+      ],
+      "niveau": 5,
+      "fiche": "Il niche en grandes colonies sur les côtes de Patagonie."
+    },
+    {
+      "id": "pinson-de-darwin",
+      "nom": "Pinson de Darwin",
+      "quechua": null,
+      "emoji": "🐤",
+      "categorie": "faune",
+      "recette": [
+        "oiseau",
+        "ile"
+      ],
+      "niveau": 5,
+      "fiche": "Leurs becs, adaptés à des nourritures différentes selon les îles, sont devenus un symbole de l’évolution."
+    },
+    {
+      "id": "jaguar",
+      "nom": "Jaguar",
+      "quechua": null,
+      "emoji": "🐆",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "amazonie"
+      ],
+      "niveau": 6,
+      "fiche": "Le plus grand félin des Amériques, excellent nageur."
+    },
+    {
+      "id": "paresseux",
+      "nom": "Paresseux",
+      "quechua": null,
+      "emoji": "🦥",
+      "categorie": "faune",
+      "recette": [
+        "animal",
+        "arbre"
+      ],
+      "niveau": 4,
+      "fiche": "Il vit suspendu aux branches et ne descend au sol qu’environ une fois par semaine."
+    },
+    {
+      "id": "piranha",
+      "nom": "Piranha",
+      "quechua": null,
+      "emoji": "🦷",
+      "categorie": "faune",
+      "recette": [
+        "poisson",
+        "amazonie"
+      ],
+      "niveau": 6,
+      "fiche": "Ses dents tranchantes ont fait sa réputation, mais les attaques contre l’humain restent rares."
+    },
+    {
+      "id": "toucan",
+      "nom": "Toucan",
+      "quechua": null,
+      "emoji": "🦜",
+      "categorie": "faune",
+      "recette": [
+        "oiseau",
+        "fruit"
+      ],
+      "niveau": 5,
+      "fiche": "Son énorme bec, creux et léger, lui permet de cueillir les fruits au bout des branches."
+    },
+    {
+      "id": "aji",
+      "nom": "Ají",
+      "quechua": null,
+      "emoji": "🌶️",
+      "categorie": "plantes",
+      "recette": [
+        "plante",
+        "feu"
+      ],
+      "niveau": 3,
+      "fiche": "Le piment est originaire des Amériques ; l’ají amarillo est la base de nombreuses sauces péruviennes."
+    },
+    {
+      "id": "coca",
+      "nom": "Coca",
+      "quechua": null,
+      "emoji": "🍃",
+      "categorie": "plantes",
+      "recette": [
+        "plante",
+        "montagne"
+      ],
+      "niveau": 3,
+      "fiche": "Feuille sacrée des Andes, mâchée ou infusée depuis des millénaires."
+    },
+    {
+      "id": "fruit",
+      "nom": "Fruit",
+      "quechua": null,
+      "emoji": "🥭",
+      "categorie": "plantes",
+      "recette": [
+        "arbre",
+        "fleur"
+      ],
+      "niveau": 4,
+      "fiche": "Lúcuma, chirimoya, maracuja : les marchés andins regorgent de fruits."
+    },
+    {
+      "id": "mais",
+      "nom": "Maïs",
+      "quechua": "Sara",
+      "emoji": "🌽",
+      "categorie": "plantes",
+      "recette": [
+        "champ",
+        "soleil"
+      ],
+      "niveau": 5,
+      "fiche": "Venu du Mexique il y a des millénaires, le maïs est devenu une plante sacrée dans les Andes."
+    },
+    {
+      "id": "pomme-de-terre",
+      "nom": "Pomme de terre",
+      "quechua": "Papa",
+      "emoji": "🥔",
+      "categorie": "plantes",
+      "recette": [
+        "champ",
+        "altiplano"
+      ],
+      "niveau": 5,
+      "fiche": "Domestiquée près du lac Titicaca il y a plus de 7 000 ans ; le Pérou en compte des milliers de variétés."
+    },
+    {
+      "id": "quinoa",
+      "nom": "Quinoa",
+      "quechua": null,
+      "emoji": "🍚",
+      "categorie": "plantes",
+      "recette": [
+        "champ",
+        "salar-d-uyuni"
+      ],
+      "niveau": 5,
+      "fiche": "La quinoa royale pousse autour des salars boliviens ; on la lave pour retirer sa saponine amère."
+    },
+    {
+      "id": "yerba-mate",
+      "nom": "Yerba mate",
+      "quechua": null,
+      "emoji": "🌿",
+      "categorie": "plantes",
+      "recette": [
+        "arbre",
+        "foret"
+      ],
+      "niveau": 5,
+      "fiche": "Arbre des forêts subtropicales (Paraguay, nord de l’Argentine, sud du Brésil) dont on sèche les feuilles."
+    },
+    {
+      "id": "cacao",
+      "nom": "Cacao",
+      "quechua": null,
+      "emoji": "🫘",
+      "categorie": "plantes",
+      "recette": [
+        "arbre",
+        "amazonie"
+      ],
+      "niveau": 6,
+      "fiche": "Les plus anciennes traces de consommation de cacao, vieilles de plus de 5 000 ans, viennent de l’Amazonie équatorienne."
+    },
+    {
+      "id": "mais-violet",
+      "nom": "Maïs violet",
+      "quechua": null,
+      "emoji": "🟣",
+      "categorie": "plantes",
+      "recette": [
+        "mais",
+        "nuit"
+      ],
+      "niveau": 6,
+      "fiche": "Variété andine aux grains presque noirs, riches en pigments naturels."
+    },
+    {
+      "id": "araucaria",
+      "nom": "Araucaria",
+      "quechua": null,
+      "emoji": "🎄",
+      "categorie": "plantes",
+      "recette": [
+        "arbre",
+        "patagonie"
+      ],
+      "niveau": 4,
+      "fiche": "Le pehuén, arbre sacré des Mapuches, pousse sur les versants andins du Chili et de l’Argentine ; ses graines se mangent."
+    },
+    {
+      "id": "bateau",
+      "nom": "Bateau",
+      "quechua": null,
+      "emoji": "🪵",
+      "categorie": "europe",
+      "recette": [
+        "arbre",
+        "eau"
+      ],
+      "niveau": 4,
+      "fiche": "Bien avant les Européens, des radeaux de balsa naviguaient le long du Pacifique."
+    },
+    {
+      "id": "caravelle",
+      "nom": "Caravelle",
+      "quechua": null,
+      "emoji": "⛵",
+      "categorie": "europe",
+      "recette": [
+        "bateau",
+        "ocean"
+      ],
+      "niveau": 5,
+      "fiche": "Le navire des explorateurs européens des XVe et XVIe siècles."
+    },
+    {
+      "id": "ble",
+      "nom": "Blé",
+      "quechua": null,
+      "emoji": "🌾",
+      "categorie": "europe",
+      "recette": [
+        "caravelle",
+        "champ"
+      ],
+      "niveau": 6,
+      "fiche": "Céréale venue d’Europe, aujourd’hui cultivée jusque sur l’Altiplano."
+    },
+    {
+      "id": "canne-a-sucre",
+      "nom": "Canne à sucre",
+      "quechua": null,
+      "emoji": "🎍",
+      "categorie": "europe",
+      "recette": [
+        "caravelle",
+        "plante"
+      ],
+      "niveau": 6,
+      "fiche": "Venue d’Asie, elle est plantée en Amérique par les Européens."
+    },
+    {
+      "id": "citron-vert",
+      "nom": "Citron vert",
+      "quechua": null,
+      "emoji": "🍋",
+      "categorie": "europe",
+      "recette": [
+        "caravelle",
+        "arbre"
+      ],
+      "niveau": 6,
+      "fiche": "Les agrumes sont arrivés d’Europe avec les Espagnols."
+    },
+    {
+      "id": "conquistador",
+      "nom": "Conquistador",
+      "quechua": null,
+      "emoji": "⚔️",
+      "categorie": "europe",
+      "recette": [
+        "caravelle",
+        "or"
+      ],
+      "niveau": 6,
+      "fiche": "Attirés par l’or, Pizarro et ses hommes atteignent l’Empire inca en 1532."
+    },
+    {
+      "id": "vache",
+      "nom": "Vache",
+      "quechua": null,
+      "emoji": "🐄",
+      "categorie": "europe",
+      "recette": [
+        "caravelle",
+        "animal"
+      ],
+      "niveau": 6,
+      "fiche": "Les bovins arrivent avec les Espagnols et se multiplient dans les pampas."
+    },
+    {
+      "id": "vigne",
+      "nom": "Vigne",
+      "quechua": null,
+      "emoji": "🍇",
+      "categorie": "europe",
+      "recette": [
+        "caravelle",
+        "fruit"
+      ],
+      "niveau": 6,
+      "fiche": "Les Espagnols plantent la vigne dès le XVIe siècle, notamment pour le vin de messe."
+    },
+    {
+      "id": "pierre-chaude",
+      "nom": "Pierre chaude",
+      "quechua": null,
+      "emoji": "♨️",
+      "categorie": "cuisine",
+      "recette": [
+        "pierre",
+        "feu"
+      ],
+      "niveau": 3,
+      "fiche": "Chauffées au feu de bois, les pierres servent de four."
+    },
+    {
+      "id": "mate-de-coca",
+      "nom": "Mate de coca",
+      "quechua": null,
+      "emoji": "🍵",
+      "categorie": "cuisine",
+      "recette": [
+        "coca",
+        "eau-chaude"
+      ],
+      "niveau": 4,
+      "fiche": "Infusion traditionnellement bue en altitude contre le soroche, le mal des montagnes."
+    },
+    {
+      "id": "pachamanca",
+      "nom": "Pachamanca",
+      "quechua": null,
+      "emoji": "🍖",
+      "categorie": "cuisine",
+      "recette": [
+        "pierre-chaude",
+        "terre"
+      ],
+      "niveau": 4,
+      "fiche": "Viandes, pommes de terre et fèves cuites sous terre sur des pierres brûlantes ; de pacha (terre) et manka (marmite)."
+    },
+    {
+      "id": "cancha",
+      "nom": "Cancha",
+      "quechua": null,
+      "emoji": "🍿",
+      "categorie": "cuisine",
+      "recette": [
+        "mais",
+        "feu"
+      ],
+      "niveau": 6,
+      "fiche": "Grains de maïs grillés, servis en apéritif ou avec le ceviche."
+    },
+    {
+      "id": "charqui",
+      "nom": "Charqui",
+      "quechua": null,
+      "emoji": "🥓",
+      "categorie": "cuisine",
+      "recette": [
+        "lama",
+        "sel"
+      ],
+      "niveau": 6,
+      "fiche": "Viande de lama salée et séchée au soleil ; le mot a donné l’anglais « jerky »."
+    },
+    {
+      "id": "chicha-de-jora",
+      "nom": "Chicha de jora",
+      "quechua": null,
+      "emoji": "🍺",
+      "categorie": "cuisine",
+      "recette": [
+        "mais",
+        "eau"
+      ],
+      "niveau": 6,
+      "fiche": "Bière de maïs germé, boisson rituelle des Incas toujours servie dans les chicherías."
+    },
+    {
+      "id": "chuno",
+      "nom": "Chuño",
+      "quechua": null,
+      "emoji": "🌑",
+      "categorie": "cuisine",
+      "recette": [
+        "pomme-de-terre",
+        "gel"
+      ],
+      "niveau": 6,
+      "fiche": "Pommes de terre gelées la nuit, piétinées puis séchées au soleil ; elles se conservent des années."
+    },
+    {
+      "id": "humita",
+      "nom": "Humita",
+      "quechua": null,
+      "emoji": "🫔",
+      "categorie": "cuisine",
+      "recette": [
+        "mais",
+        "vapeur"
+      ],
+      "niveau": 6,
+      "fiche": "Pâte de maïs frais enveloppée dans sa feuille et cuite à la vapeur."
+    },
+    {
+      "id": "mate",
+      "nom": "Mate",
+      "quechua": null,
+      "emoji": "🧉",
+      "categorie": "cuisine",
+      "recette": [
+        "yerba-mate",
+        "eau-chaude"
+      ],
+      "niveau": 6,
+      "fiche": "Infusion bue dans une calebasse avec une bombilla et partagée entre amis en Argentine, en Uruguay et au Paraguay."
+    },
+    {
+      "id": "papa-a-la-huancaina",
+      "nom": "Papa a la huancaína",
+      "quechua": null,
+      "emoji": "🍛",
+      "categorie": "cuisine",
+      "recette": [
+        "pomme-de-terre",
+        "aji"
+      ],
+      "niveau": 6,
+      "fiche": "Pommes de terre nappées d’une sauce au fromage frais et à l’ají amarillo, originaire de la région de Huancayo."
+    },
+    {
+      "id": "asado",
+      "nom": "Asado",
+      "quechua": null,
+      "emoji": "🥩",
+      "categorie": "cuisine",
+      "recette": [
+        "vache",
+        "feu"
+      ],
+      "niveau": 7,
+      "fiche": "La grillade argentine, cuite lentement sur la braise."
+    },
+    {
+      "id": "ceviche",
+      "nom": "Ceviche",
+      "quechua": null,
+      "emoji": "🥣",
+      "categorie": "cuisine",
+      "recette": [
+        "poisson",
+        "citron-vert"
+      ],
+      "niveau": 7,
+      "fiche": "Poisson cru « cuit » dans le jus de citron vert avec ají et oignon rouge, plat emblématique du Pérou."
+    },
+    {
+      "id": "chicha-morada",
+      "nom": "Chicha morada",
+      "quechua": null,
+      "emoji": "🥤",
+      "categorie": "cuisine",
+      "recette": [
+        "mais-violet",
+        "eau-chaude"
+      ],
+      "niveau": 7,
+      "fiche": "Boisson sans alcool : maïs violet bouilli avec ananas, cannelle et clous de girofle."
+    },
+    {
+      "id": "farine",
+      "nom": "Farine",
+      "quechua": null,
+      "emoji": "🫙",
+      "categorie": "cuisine",
+      "recette": [
+        "ble",
+        "pierre"
+      ],
+      "niveau": 7,
+      "fiche": "Le grain écrasé à la meule devient farine."
+    },
+    {
+      "id": "lait",
+      "nom": "Lait",
+      "quechua": null,
+      "emoji": "🥛",
+      "categorie": "cuisine",
+      "recette": [
+        "vache",
+        "humain"
+      ],
+      "niveau": 7,
+      "fiche": "La base du dulce de leche et de nombreux desserts."
+    },
+    {
+      "id": "pisco",
+      "nom": "Pisco",
+      "quechua": null,
+      "emoji": "🍶",
+      "categorie": "cuisine",
+      "recette": [
+        "vigne",
+        "vapeur"
+      ],
+      "niveau": 7,
+      "fiche": "Eau-de-vie de raisin distillée, revendiquée à la fois par le Pérou et le Chili."
+    },
+    {
+      "id": "sucre",
+      "nom": "Sucre",
+      "quechua": null,
+      "emoji": "🍬",
+      "categorie": "cuisine",
+      "recette": [
+        "canne-a-sucre",
+        "feu"
+      ],
+      "niveau": 7,
+      "fiche": "Cuit longuement, le jus de canne donne aussi la chancaca, un sucre brut."
+    },
+    {
+      "id": "tunta",
+      "nom": "Tunta",
+      "quechua": null,
+      "emoji": "⚪",
+      "categorie": "cuisine",
+      "recette": [
+        "chuno",
+        "riviere"
+      ],
+      "niveau": 7,
+      "fiche": "Version blanche du chuño, trempée plusieurs semaines dans l’eau courante."
+    },
+    {
+      "id": "biscuit",
+      "nom": "Biscuit",
+      "quechua": null,
+      "emoji": "🍪",
+      "categorie": "cuisine",
+      "recette": [
+        "farine",
+        "sucre"
+      ],
+      "niveau": 8,
+      "fiche": "La base de l’alfajor."
+    },
+    {
+      "id": "chocolat",
+      "nom": "Chocolat",
+      "quechua": null,
+      "emoji": "🍫",
+      "categorie": "cuisine",
+      "recette": [
+        "cacao",
+        "sucre"
+      ],
+      "niveau": 8,
+      "fiche": "L’Équateur est réputé pour son cacao fin et aromatique."
+    },
+    {
+      "id": "dulce-de-leche",
+      "nom": "Dulce de leche",
+      "quechua": null,
+      "emoji": "🍯",
+      "categorie": "cuisine",
+      "recette": [
+        "lait",
+        "sucre"
+      ],
+      "niveau": 8,
+      "fiche": "Lait et sucre réduits longuement jusqu’à former une crème caramélisée."
+    },
+    {
+      "id": "pisco-sour",
+      "nom": "Pisco sour",
+      "quechua": null,
+      "emoji": "🍸",
+      "categorie": "cuisine",
+      "recette": [
+        "pisco",
+        "citron-vert"
+      ],
+      "niveau": 8,
+      "fiche": "Pisco, citron vert, sirop de sucre et blanc d’œuf, avec quelques gouttes d’amer."
+    },
+    {
+      "id": "pate",
+      "nom": "Pâte",
+      "quechua": null,
+      "emoji": "🫓",
+      "categorie": "cuisine",
+      "recette": [
+        "farine",
+        "eau"
+      ],
+      "niveau": 8,
+      "fiche": "La pâte qui enveloppe les empanadas."
+    },
+    {
+      "id": "alfajor",
+      "nom": "Alfajor",
+      "quechua": null,
+      "emoji": "🥮",
+      "categorie": "cuisine",
+      "recette": [
+        "biscuit",
+        "dulce-de-leche"
+      ],
+      "niveau": 9,
+      "fiche": "Deux biscuits fourrés de dulce de leche, souvent enrobés de chocolat."
+    },
+    {
+      "id": "empanada",
+      "nom": "Empanada",
+      "quechua": null,
+      "emoji": "🥟",
+      "categorie": "cuisine",
+      "recette": [
+        "pate",
+        "asado"
+      ],
+      "niveau": 9,
+      "fiche": "Chausson farci décliné dans chaque région ; la salteña bolivienne est juteuse et sucrée-salée."
+    },
+    {
+      "id": "locro",
+      "nom": "Locro",
+      "quechua": null,
+      "emoji": "🍲",
+      "categorie": "cuisine",
+      "recette": [
+        "mais",
+        "pomme-de-terre"
+      ],
+      "niveau": 6,
+      "fiche": "Soupe épaisse des Andes : en Équateur, le locro de papa ; en Argentine, un ragoût de maïs servi les jours de fête nationale."
+    },
+    {
+      "id": "ceramique",
+      "nom": "Céramique",
+      "quechua": null,
+      "emoji": "🏺",
+      "categorie": "artisanat",
+      "recette": [
+        "boue",
+        "feu"
+      ],
+      "niveau": 2,
+      "fiche": "Les Mochicas, sur la côte nord du Pérou, modelaient des vases-portraits très réalistes."
+    },
+    {
+      "id": "carmin",
+      "nom": "Carmin",
+      "quechua": null,
+      "emoji": "🎨",
+      "categorie": "artisanat",
+      "recette": [
+        "cochenille",
+        "pierre"
+      ],
+      "niveau": 5,
+      "fiche": "Ce rouge tiré de la cochenille broyée fut exporté en masse vers l’Europe."
+    },
+    {
+      "id": "caravane",
+      "nom": "Caravane",
+      "quechua": null,
+      "emoji": "🐪",
+      "categorie": "artisanat",
+      "recette": [
+        "lama",
+        "humain"
+      ],
+      "niveau": 6,
+      "fiche": "Les caravanes de lamas transportaient sel, laine et produits entre l’Altiplano et les vallées."
+    },
+    {
+      "id": "laine",
+      "nom": "Laine",
+      "quechua": null,
+      "emoji": "🧶",
+      "categorie": "artisanat",
+      "recette": [
+        "alpaga",
+        "humain"
+      ],
+      "niveau": 6,
+      "fiche": "La laine d’alpaga existe dans de nombreuses teintes naturelles, du blanc au noir."
+    },
+    {
+      "id": "fil",
+      "nom": "Fil",
+      "quechua": null,
+      "emoji": "🧵",
+      "categorie": "artisanat",
+      "recette": [
+        "laine",
+        "humain"
+      ],
+      "niveau": 7,
+      "fiche": "Filé à la main avec un fuseau que l’on fait tourner, souvent tout en marchant."
+    },
+    {
+      "id": "charango",
+      "nom": "Charango",
+      "quechua": null,
+      "emoji": "🎸",
+      "categorie": "artisanat",
+      "recette": [
+        "tatou",
+        "fil"
+      ],
+      "niveau": 8,
+      "fiche": "Petite guitare andine à 10 cordes, dont la caisse était faite d’une carapace de tatou."
+    },
+    {
+      "id": "textile-andin",
+      "nom": "Textile andin",
+      "quechua": null,
+      "emoji": "🧣",
+      "categorie": "artisanat",
+      "recette": [
+        "fil",
+        "carmin"
+      ],
+      "niveau": 8,
+      "fiche": "Les motifs tissés expriment l’identité de chaque communauté."
+    },
+    {
+      "id": "poncho",
+      "nom": "Poncho",
+      "quechua": null,
+      "emoji": "🧥",
+      "categorie": "artisanat",
+      "recette": [
+        "textile-andin",
+        "humain"
+      ],
+      "niveau": 9,
+      "fiche": "Couverture percée pour la tête ; couleurs et motifs varient selon les régions."
+    },
+    {
+      "id": "wiphala",
+      "nom": "Wiphala",
+      "quechua": null,
+      "emoji": "🏁",
+      "categorie": "artisanat",
+      "recette": [
+        "arc-en-ciel",
+        "textile-andin"
+      ],
+      "niveau": 9,
+      "fiche": "Drapeau à damier aux sept couleurs, emblème des peuples andins ; la Constitution bolivienne de 2009 en fait un symbole de l’État."
+    },
+    {
+      "id": "zampona",
+      "nom": "Zampoña",
+      "quechua": null,
+      "emoji": "🎶",
+      "categorie": "artisanat",
+      "recette": [
+        "totora",
+        "vent"
+      ],
+      "niveau": 4,
+      "fiche": "Flûte de Pan andine, appelée siku en aymara, faite de tubes de roseau de différentes longueurs."
+    },
+    {
+      "id": "chullo",
+      "nom": "Chullo",
+      "quechua": null,
+      "emoji": "🧢",
+      "categorie": "artisanat",
+      "recette": [
+        "laine",
+        "gel"
+      ],
+      "niveau": 7,
+      "fiche": "Bonnet tricoté à oreillettes, porté contre le froid des nuits d’altitude."
+    },
+    {
+      "id": "humain",
+      "nom": "Humain",
+      "quechua": "Runa",
+      "emoji": "🧑",
+      "categorie": "mythes",
+      "recette": [
+        "vie",
+        "boue"
+      ],
+      "niveau": 3,
+      "fiche": "Runa signifie « personne » en quechua ; un mythe raconte que Viracocha façonna les peuples dans l’argile."
+    },
+    {
+      "id": "pachamama",
+      "nom": "Pachamama",
+      "quechua": null,
+      "emoji": "🌍",
+      "categorie": "mythes",
+      "recette": [
+        "terre",
+        "vie"
+      ],
+      "niveau": 3,
+      "fiche": "La Terre Mère, toujours honorée par des offrandes, en particulier au mois d’août."
+    },
+    {
+      "id": "manco-capac",
+      "nom": "Manco Cápac",
+      "quechua": null,
+      "emoji": "👑",
+      "categorie": "mythes",
+      "recette": [
+        "lac-titicaca",
+        "soleil"
+      ],
+      "niveau": 5,
+      "fiche": "Fondateur légendaire des Incas, fils du Soleil, sorti du lac Titicaca avec Mama Ocllo."
+    },
+    {
+      "id": "viracocha",
+      "nom": "Viracocha",
+      "quechua": null,
+      "emoji": "✨",
+      "categorie": "mythes",
+      "recette": [
+        "lac-titicaca",
+        "nuit"
+      ],
+      "niveau": 5,
+      "fiche": "Dieu créateur : selon le mythe, il sortit du lac Titicaca dans un monde obscur et créa le Soleil et la Lune."
+    },
+    {
+      "id": "ch-alla",
+      "nom": "Ch’alla",
+      "quechua": null,
+      "emoji": "🫗",
+      "categorie": "mythes",
+      "recette": [
+        "chicha-de-jora",
+        "terre"
+      ],
+      "niveau": 7,
+      "fiche": "Avant de boire, on verse quelques gouttes sur le sol pour la Pachamama."
+    },
+    {
+      "id": "inti-raymi",
+      "nom": "Inti Raymi",
+      "quechua": null,
+      "emoji": "🌞",
+      "categorie": "mythes",
+      "recette": [
+        "cusco",
+        "soleil"
+      ],
+      "niveau": 7,
+      "fiche": "La fête du Soleil, au solstice d’hiver austral, toujours célébrée à Cusco chaque 24 juin."
+    },
+    {
+      "id": "apu",
+      "nom": "Apu",
+      "quechua": null,
+      "emoji": "🙏",
+      "categorie": "mythes",
+      "recette": [
+        "montagne",
+        "ch-alla"
+      ],
+      "niveau": 8,
+      "fiche": "Les Apus sont les esprits protecteurs des montagnes, à qui l’on fait des offrandes."
+    },
+    {
+      "id": "yacana",
+      "nom": "Yacana",
+      "quechua": null,
+      "emoji": "🌠",
+      "categorie": "mythes",
+      "recette": [
+        "etoiles",
+        "lama"
+      ],
+      "niveau": 6,
+      "fiche": "Dans la Voie lactée, les Incas voyaient un lama fait de taches sombres, Yacana ; ses yeux sont deux étoiles brillantes du Centaure."
+    },
+    {
+      "id": "adobe",
+      "nom": "Adobe",
+      "quechua": null,
+      "emoji": "🧱",
+      "categorie": "histoire",
+      "recette": [
+        "boue",
+        "soleil"
+      ],
+      "niveau": 2,
+      "fiche": "Brique de terre et de paille séchée au soleil, matériau traditionnel des maisons andines."
+    },
+    {
+      "id": "metal",
+      "nom": "Métal",
+      "quechua": null,
+      "emoji": "🔩",
+      "categorie": "histoire",
+      "recette": [
+        "lave",
+        "pierre"
+      ],
+      "niveau": 3,
+      "fiche": "Les Andes sont riches en minerais : argent, étain, cuivre…"
+    },
+    {
+      "id": "champ",
+      "nom": "Champ",
+      "quechua": null,
+      "emoji": "🧑‍🌾",
+      "categorie": "histoire",
+      "recette": [
+        "humain",
+        "terre"
+      ],
+      "niveau": 4,
+      "fiche": "Dans les Andes, les terres étaient travaillées en commun au sein de l’ayllu, la communauté."
+    },
+    {
+      "id": "locomotive",
+      "nom": "Locomotive",
+      "quechua": null,
+      "emoji": "🚂",
+      "categorie": "histoire",
+      "recette": [
+        "metal",
+        "vapeur"
+      ],
+      "niveau": 4,
+      "fiche": "À la fin du XIXe siècle, le train emporte les minerais boliviens vers les ports du Pacifique."
+    },
+    {
+      "id": "maison",
+      "nom": "Maison",
+      "quechua": "Wasi",
+      "emoji": "🏠",
+      "categorie": "histoire",
+      "recette": [
+        "adobe",
+        "humain"
+      ],
+      "niveau": 4,
+      "fiche": "Wasi signifie « maison » en quechua."
+    },
+    {
+      "id": "mur-inca",
+      "nom": "Mur inca",
+      "quechua": null,
+      "emoji": "🧩",
+      "categorie": "histoire",
+      "recette": [
+        "pierre",
+        "humain"
+      ],
+      "niveau": 4,
+      "fiche": "Les maçons incas ajustaient les pierres sans mortier ; à Cusco, la pierre aux douze angles en est le plus célèbre exemple."
+    },
+    {
+      "id": "cimetiere-de-trains",
+      "nom": "Cimetière de trains",
+      "quechua": null,
+      "emoji": "🛤️",
+      "categorie": "histoire",
+      "recette": [
+        "locomotive",
+        "salar-d-uyuni"
+      ],
+      "niveau": 5,
+      "fiche": "Près d’Uyuni rouillent des locomotives abandonnées après le déclin des mines."
+    },
+    {
+      "id": "lithium",
+      "nom": "Lithium",
+      "quechua": null,
+      "emoji": "🔋",
+      "categorie": "histoire",
+      "recette": [
+        "salar-d-uyuni",
+        "foudre"
+      ],
+      "niveau": 5,
+      "fiche": "Le salar d’Uyuni renferme l’une des plus grandes ressources de lithium, le métal des batteries."
+    },
+    {
+      "id": "machu-picchu",
+      "nom": "Machu Picchu",
+      "quechua": null,
+      "emoji": "🏛️",
+      "categorie": "histoire",
+      "recette": [
+        "mur-inca",
+        "montagne"
+      ],
+      "niveau": 5,
+      "fiche": "Citadelle inca du XVe siècle, perchée entre deux sommets au-dessus de l’Urubamba."
+    },
+    {
+      "id": "monnaie",
+      "nom": "Monnaie",
+      "quechua": null,
+      "emoji": "🪙",
+      "categorie": "histoire",
+      "recette": [
+        "argent",
+        "feu"
+      ],
+      "niveau": 5,
+      "fiche": "L’argent fondu était frappé à la Casa de la Moneda de Potosí."
+    },
+    {
+      "id": "potosi",
+      "nom": "Potosí",
+      "quechua": null,
+      "emoji": "⛏️",
+      "categorie": "histoire",
+      "recette": [
+        "argent",
+        "montagne"
+      ],
+      "niveau": 5,
+      "fiche": "Le Cerro Rico fournit à l’Espagne des quantités énormes d’argent ; Potosí devint l’une des plus grandes villes du monde."
+    },
+    {
+      "id": "terrasses",
+      "nom": "Terrasses",
+      "quechua": null,
+      "emoji": "🪜",
+      "categorie": "histoire",
+      "recette": [
+        "champ",
+        "montagne"
+      ],
+      "niveau": 5,
+      "fiche": "Les andenes sont des gradins agricoles taillés à flanc de montagne ; à Moray, ils forment des cercles concentriques."
+    },
+    {
+      "id": "ile-des-uros",
+      "nom": "Île des Uros",
+      "quechua": null,
+      "emoji": "🛖",
+      "categorie": "histoire",
+      "recette": [
+        "totora",
+        "lac-titicaca"
+      ],
+      "niveau": 5,
+      "fiche": "Îles flottantes construites en couches de totora sur le lac Titicaca."
+    },
+    {
+      "id": "cusco",
+      "nom": "Cusco",
+      "quechua": null,
+      "emoji": "🏘️",
+      "categorie": "histoire",
+      "recette": [
+        "manco-capac",
+        "or"
+      ],
+      "niveau": 6,
+      "fiche": "Selon la légende, le bâton d’or de Manco Cápac s’enfonça dans le sol à cet endroit, où il fonda la capitale inca."
+    },
+    {
+      "id": "tawantinsuyu",
+      "nom": "Tawantinsuyu",
+      "quechua": null,
+      "emoji": "🗺️",
+      "categorie": "histoire",
+      "recette": [
+        "cusco",
+        "cordillere-des-andes"
+      ],
+      "niveau": 7,
+      "fiche": "Nom de l’Empire inca, « les quatre régions réunies », du sud de l’actuelle Colombie au centre du Chili."
+    },
+    {
+      "id": "chasqui",
+      "nom": "Chasqui",
+      "quechua": null,
+      "emoji": "🏃",
+      "categorie": "histoire",
+      "recette": [
+        "humain",
+        "tawantinsuyu"
+      ],
+      "niveau": 8,
+      "fiche": "Coureurs qui se relayaient sur les chemins incas pour porter messages et quipus."
+    },
+    {
+      "id": "quipu",
+      "nom": "Quipu",
+      "quechua": null,
+      "emoji": "🪢",
+      "categorie": "histoire",
+      "recette": [
+        "fil",
+        "tawantinsuyu"
+      ],
+      "niveau": 8,
+      "fiche": "Cordelettes à nœuds qui servaient aux Incas à enregistrer des nombres : recensements, tributs, récoltes."
+    },
+    {
+      "id": "rancon-d-atahualpa",
+      "nom": "Rançon d’Atahualpa",
+      "quechua": null,
+      "emoji": "💰",
+      "categorie": "histoire",
+      "recette": [
+        "conquistador",
+        "tawantinsuyu"
+      ],
+      "niveau": 8,
+      "fiche": "Capturé à Cajamarca, l’Inca promit de remplir une salle d’or et deux d’argent ; il fut exécuté en 1533."
+    },
+    {
+      "id": "observatoire",
+      "nom": "Observatoire",
+      "quechua": null,
+      "emoji": "🔭",
+      "categorie": "histoire",
+      "recette": [
+        "etoiles",
+        "atacama"
+      ],
+      "niveau": 4,
+      "fiche": "Grâce à son ciel très sec, le nord du Chili accueille de grands observatoires, comme ALMA ou Paranal."
+    },
+    {
+      "id": "moai",
+      "nom": "Moaï",
+      "quechua": null,
+      "emoji": "🗿",
+      "categorie": "histoire",
+      "recette": [
+        "ile",
+        "pierre"
+      ],
+      "niveau": 4,
+      "fiche": "Près d’un millier de statues sur Rapa Nui (île de Pâques), taillées pour la plupart dans le tuf volcanique du Rano Raraku."
+    },
+    {
+      "id": "lignes-de-nazca",
+      "nom": "Lignes de Nazca",
+      "quechua": null,
+      "emoji": "〽️",
+      "categorie": "histoire",
+      "recette": [
+        "desert",
+        "humain"
+      ],
+      "niveau": 4,
+      "fiche": "Des centaines de lignes et de figures tracées dans le désert du sud du Pérou, que l’on voit surtout depuis le ciel."
+    },
+    {
+      "id": "telepherique",
+      "nom": "Téléphérique",
+      "quechua": null,
+      "emoji": "🚡",
+      "categorie": "histoire",
+      "recette": [
+        "metal",
+        "cordillere-des-andes"
+      ],
+      "niveau": 4,
+      "fiche": "À La Paz, Mi Teleférico relie la ville à El Alto : c’est le plus grand réseau de téléphériques urbains du monde."
+    },
+    {
+      "id": "van",
+      "nom": "Van",
+      "quechua": null,
+      "emoji": "🚐",
+      "categorie": "secrets",
+      "recette": [
+        "metal",
+        "maison"
+      ],
+      "niveau": 5,
+      "fiche": "Une maison sur roues, idéale pour traverser le continent."
+    },
+    {
+      "id": "vanicuna",
+      "nom": "Vanicuña",
+      "quechua": null,
+      "emoji": "🚐🦙",
+      "categorie": "secrets",
+      "recette": [
+        "van",
+        "vigogne"
+      ],
+      "niveau": 6,
+      "fiche": "Mi-van, mi-vigogne : la mascotte de l’application."
+    },
+    {
+      "id": "les-voyageurs",
+      "nom": "Les voyageurs",
+      "quechua": null,
+      "emoji": "🧑‍🤝‍🧑",
+      "categorie": "secrets",
+      "recette": [
+        "vanicuna",
+        "humain"
+      ],
+      "niveau": 7,
+      "fiche": "Élément final : les deux passagers du van."
+    }
+  ]
+}
