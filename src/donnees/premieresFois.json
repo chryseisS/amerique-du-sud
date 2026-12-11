@@ -261,7 +261,8 @@
   {
     "id": "marche-yeux-fermes",
     "nom": "Marcher 2 km les yeux fermés, guidé",
-    "type": "Insolite"
+    "type": "Insolite",
+    "description": "Puis dessiner de mémoire le chemin parcouru."
   },
   {
     "id": "glaces-inconnues",

@@ -18,10 +18,20 @@
     "raison": "Débloqué avec le mot de passe de l'expédition",
     "defiTitre": "L'EXPÉDITION SHACKLETON",
     "texte": "28 hommes. L'Antarctique. Deux ans loin de tout.\n\nTous sont rentrés.\n\nAujourd'hui, vous rejoignez l'équipage.\n\nSortez la boîte. Jouez.",
-    "declencheur": { "type": "mot-de-passe", "valeur": "ENDURANCE" },
+    "declencheur": { "type": "mot-de-passe", "valeur": "ELEPHANT" },
     "indice": "La banquise craque tout autour de la coque.\n\nUn marin couvert de givre vous barre le passage : « Mot de passe ? »",
     "titreVerrou": "Le grand froid",
     "conditionVerrou": "Là où la glace ne lâche jamais prise"
+  },
+  {
+    "id": "escape-pacarina",
+    "titre": "Pacarina",
+    "raison": "Débloqué à une date particulière",
+    "defiTitre": "PACARINA",
+    "texte": "Un grondement. Puis la poussière.\n\nDerrière vous, l'entrée du temple vient de s'effondrer.\n\nPour sortir, il n'y a qu'un chemin : traverser les trois mondes des Incas. Le monde d'en haut, Hanan Pacha. Le monde des vivants, Kay Pacha. Le monde d'en bas, Ukhu Pacha.\n\nDix salles. Des énigmes. Et une sortie, quelque part.\n\nSortez le livre. Jouez.",
+    "declencheur": { "type": "date", "valeur": "2027-05-01" },
+    "titreVerrou": "A un moment particulier",
+    "conditionVerrou": "Se débloque le 1er mai 2027"
   },
   {
     "id": "retrospective-6-mois",
@@ -714,6 +724,40 @@
     "conditionVerrou": "Elle ne s'ouvre pas pour tout le monde"
   },
   {
+    "id": "anniversaire-30-ans",
+    "titre": "Trente ans",
+    "raison": "Débloqué le jour de ton anniversaire",
+    "declencheur": { "type": "date", "valeur": "2027-12-20" },
+    "titreVerrou": "Un jour pas comme les autres",
+    "conditionVerrou": "Se débloque le 20 décembre 2027",
+    "jours": [
+      {
+        "titre": "Au réveil",
+        "defiTitre": "JOYEUX ANNIVERSAIRE",
+        "texte": "Joyeux anniversaire, mon bébé d'amour !\n\nTrente ans. Et des milliers de kilomètres en van à mes côtés, sans jamais demander à descendre.\n\nMerci pour les nuits froides passées à me réchauffer, pour les levers et couchers de soleil au milieu de nulle part. \n\nMerci pour tes câlins, tes petites attentions quand je ne suis pas bien, et tes recettes que je goûte toujours avec amour... et parfois avec méfiance.\n\nAujourd'hui, c'est ta journée. J'ai tout prévu. Tu n'as qu'à te laisser porter.\n\nJe t'aime.",
+        "heuresDepuisDebut": 0
+      },
+      {
+        "titre": "Le matin",
+        "defiTitre": "LES AVENTURES DE LAMARTIN",
+        "texte": "Trois boîtes. Trois aventures de Lamartin.\n\nChaque image a été découpée en tuiles, et certaines se ressemblent beaucoup trop pour être honnêtes.\n\nUne seule règle : il n'existe qu'une seule façon de tout remettre en place. À toi de la trouver.",
+        "heuresDepuisDebut": 2
+      },
+      {
+        "titre": "L'après-midi",
+        "defiTitre": "UNLOCK!",
+        "texte": "Une nouvelle boîte vous attend.\n\nDes cartes, des objets cachés, des codes… et un chrono qui tourne.",
+        "heuresDepuisDebut": 4
+      },
+      {
+        "titre": "Le soir",
+        "defiTitre": "UNE TABLE POUR DEUX",
+        "texte": "Ce soir, pas de cuisine au réchaud.\n\nUne table est réservée.\n\nTrente ans, ça se fête.",
+        "heuresDepuisDebut": 8
+      }
+    ]
+  },
+  {
     "id": "fin-voyage",
     "titre": "Fin du voyage",
     "defiTitre": "SOUVENIRS DÉFORMÉS",
@@ -721,10 +765,93 @@
     "texte": "Vous pensiez connaître les endroits que vous avez visités ?\n\nPas si sûr…\n\nCertains de vos souvenirs ont été complètement transformés.\n\nSaurez-vous reconnaître votre voyage… sous sa forme la plus étrange ?",
     "declencheur": {
       "type": "date",
-      "valeur": "2028-09-28"
+      "valeur": "2028-02-25"
     },
     "titreVerrou": "A un moment particulier",
     "conditionVerrou": "Se débloque le 25 février 2028"
+  },
+  {
+    "id": "grasse-matinee",
+    "titre": "Grasse matinée d'honneur",
+    "raison": "Débloqué après une semaine de réveils au lever du soleil",
+    "defiTitre": "GRASSE MATINÉE D'HONNEUR",
+    "texte": "Sept levers de soleil d'affilée. Le soleil commence à vous reconnaître.\n\nRécompense : demain, grasse matinée obligatoire. Interdiction de mettre un réveil.\n\nLe premier réveillé prépare le petit-déjeuner.",
+    "declencheur": {
+      "type": "defi",
+      "valeur": "lever-soleil-semaine"
+    },
+    "titreVerrou": "Surprise mystère",
+    "conditionVerrou": "Pas encore débloqué"
+  },
+  {
+    "id": "palais-des-couleurs",
+    "titre": "Le palais des couleurs",
+    "raison": "Débloqué après les 4 repas monochromes",
+    "defiTitre": "LE PALAIS DES COULEURS",
+    "texte": "Violet, jaune, noir, blanc. Quatre repas, quatre couleurs.\n\nÉlisez votre préféré… et le pire.\n\nMais un dernier défi vous attend : le repas arc-en-ciel.\n\nAu moins 7 couleurs différentes dans l'assiette, sans colorant.",
+    "declencheur": {
+      "type": "defis",
+      "valeur": [
+        "repas-monochrome-violet",
+        "repas-monochrome-jaune",
+        "repas-monochrome-noir",
+        "repas-monochrome-blanc"
+      ]
+    },
+    "titreVerrou": "Surprise mystère",
+    "conditionVerrou": "Pas encore débloqué"
+  },
+  {
+    "id": "le-fruit-defendu",
+    "titre": "Le fruit défendu",
+    "raison": "Débloqué après un fruit inconnu, un jus et des glaces jamais goûtés",
+    "defiTitre": "LE FRUIT DÉFENDU",
+    "texte": "Lúcuma, chirimoya, maracuyá… Votre liste de découvertes s'allonge.\n\nChacun choisit son coup de cœur et le présente dans une publicité de 30 secondes\n\nSlogan obligatoire. Mauvaise foi autorisée.\n\nL'autre achète… ou pas.",
+    "declencheur": {
+      "type": "defis",
+      "valeur": ["fruit-inconnu", "jus-fruit-inconnu", "glaces-inconnues"]
+    },
+    "titreVerrou": "Surprise mystère",
+    "conditionVerrou": "Pas encore débloqué"
+  },
+  {
+    "id": "la-revanche-du-menu",
+    "titre": "La revanche du menu",
+    "raison": "Débloqué après un repas commandé par l'autre",
+    "defiTitre": "LA REVANCHE DU MENU",
+    "texte": "Vous avez mangé ce que l'autre a choisi pour vous. Avec le sourire. Ou presque.\n\nCelui qui a le moins aimé son plat obtient sa revanche : au prochain restaurant, c'est lui qui commande pour l'autre.",
+    "declencheur": {
+      "type": "defi",
+      "valeur": "repas-commande-surprise"
+    },
+    "titreVerrou": "Surprise mystère",
+    "conditionVerrou": "Pas encore débloqué"
+  },
+  {
+    "id": "parler-andin",
+    "titre": "Parler andin",
+    "raison": "Débloqué après 10 mots appris en quechua ou en aymara",
+    "defiTitre": "PARLER ANDIN",
+    "texte": "Vous connaissez maintenant 10 mots de la langue des Andes.\n\nPendant 24 heures, ces mots remplacent leurs équivalents français.\n\nChaque fois que l'un de vous utilise le mot français, l'autre marque un point.\n\nLe perdant a un gage.",
+    "declencheur": {
+      "type": "defi",
+      "valeur": "mots-quechua-aymara"
+    },
+    "titreVerrou": "Surprise mystère",
+    "conditionVerrou": "Pas encore débloqué"
+  },
+  {
+    "id": "la-suite",
+    "titre": "La suite",
+    "raison": "Débloqué après une histoire écrite et racontée en espagnol",
+    "defiTitre": "CONTINUARÁ…",
+    "texte": "Votre histoire a eu son public. Elle mérite une suite.\n\nL'autre a une semaine pour une double mission :\n\n1. Illustrer le chapitre 1, scène par scène.\n2. Écrire le chapitre 2, en espagnol lui aussi.\n\nLe soir venu, à la lampe frontale : lecture du chapitre 2… et présentation des illustrations.",
+    "declencheur": {
+      "type": "defi",
+      "valeur": "histoire-espagnol"
+    },
+    "titreVerrou": "Surprise mystère",
+    "conditionVerrou": "Pas encore débloqué"
   },
   {
     "id": "frontiere-equateur",

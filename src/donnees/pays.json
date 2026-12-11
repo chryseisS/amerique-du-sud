@@ -34,6 +34,10 @@
       {
         "titre": "Conduite & sécurité routière",
         "contenu": "Conduite à droite. Ceinture obligatoire pour tous les passagers. Téléphone au volant strictement interdit (amende élevée). Les contrôles de police (retenes) sont fréquents sur les axes principaux : toujours avoir passeport, carte grise et documents du van à portée.\n\nAvoir des pièces sur soi pour payer les péages (pas de carte bleue).\n\nLes routes de montagne (páramo, entre Quito et Cuenca notamment) peuvent être enveloppées de brouillard dense en fin d'après-midi. Éviter de rouler la nuit en dehors des axes principaux.\n\nÉviter de laisser des affaires visibles dans le van en stationnement, notamment dans les grandes villes (Quito, Guayaquil)."
+      },
+      {
+        "titre": "Infos utiles",
+        "contenu": "Applications utiles : \n\n - VTC : Cabify à Quito ou Cuenca. Uber également présent.\n\n - Transports publics : Moovit."
       }
     ]
   },
@@ -80,6 +84,10 @@
       {
         "titre": "Conduite & routes",
         "contenu": "Conduite à droite. Port de la ceinture obligatoire. Les phares doivent être allumés même en plein jour (obligation légale).\n\nLes routes de la côte (Panaméricaine) sont excellentes. Les routes de la sierra sont souvent étroites, sinueuses et défoncées — prévoir des moyennes horaires faibles (40 à 60 km/h) sur les axes de montagne.\n\nSaison des pluies (décembre à avril) : les huaycos (glissements de terrain) peuvent couper les routes plusieurs jours. Consulter l'état des routes sur l'application Waze ou les groupes Facebook de voyageurs en van.\n\nLes bus et camions péruviens dépassent à des endroits improbables. Rester vigilant, ne jamais supposer qu'une route de montagne est libre dans les virages en épingle."
+      },
+      {
+        "titre": "Infos utiles",
+        "contenu": "Applications utiles : \n\n - VTC : Cabify à Lima. Uber, DiDi et inDrive fonctionnent aussi à Lima. A cuzco, seulement Uber est présent.\n\n - Transports publics : Moovit (Lima et bus urbains à Cuzco), TuRuta (transports urbains à Lima), redBus (horaires des bus)."
       }
     ]
   },
@@ -114,6 +122,10 @@
       {
         "titre": "Visa & formalités",
         "contenu": "Le tampon d'entrée nous couvre 90 jours. Tout étranger entrant sur le territoire bolivien, par voie aérienne ou terrestre, doit s'enregistrer dans un délai de 48 heures auprès de la Direction Générale de la Migration bolivienne et remplir le formulaire Declaración Jurada de Domicilio en indiquant où il sera logé au cours de son séjour. Ce formulaire sera vérifié par les autorités douanières à la sortie de Bolivie. Tout ressortissant étranger n'étant pas en mesure de présenter ce formulaire complété s'expose au paiement d'une amende à hauteur d'environ 300 bolivianos.\n\nLes voyageurs entrant sur le territoire bolivien doivent également présenter le formulaire 250 de déclaration sur l'honneur de bagages et de devises (Formulario de Declaración Jurada de Equipaje Acompañado y Divisas)."
+      },
+      {
+        "titre": "Infos utiles",
+        "contenu": "Applications utiles : \n\n - VTC : Uber n'est pas enregistré. Deux applis existent. Yango (équivalent Uber) à La Paz, Cochabamba ou Santa Cruz. inDrive à La Paz, El Alto, Sucre, Oruro, etc. Le tarif se négocie sur cette appli : on fait une proposition, le chauffeur peut faire une contre-proposition. Passer par Yango pour commencer et avoir une idée des prix.\n\n - Transports publics : Moovit (télécabines de La Paz, ainsi que les bus municipaux). Mi Teleférico, carte virtuelle permettant de passer les portiques à La Paz.\n\n - Paiement : au marché comme en taxi, les Boliviens paient par QR depuis leur appli bancaire, mais en général c'est impossible avec une banque étrangère. Le liquide reste donc indispensable. Retirer de l'argent à Banco Union ou Banco FIE pour retirer sans frais."
       }
     ]
   },
@@ -156,6 +168,10 @@
       {
         "titre": "Conduite & routes",
         "contenu": "Conduite à droite. Ceinture obligatoire. Alcool au volant : tolérance zéro.\n\nLa Ruta Nacional 40 (RN40) longe la cordillère des Andes du nord au sud sur plus de 5 000 km — l'un des axes emblématiques du voyage. En Patagonie, certains tronçons de la RN40 sont encore en ripio. L'état du revêtement change d'une année sur l'autre : vérifier les forums de voyageurs avant de choisir un itinéraire.\n\nLes routes de Salta et de la Quebrada de Humahuaca sont spectaculaires mais sinueuses et en altitude. Certains accès (Cuesta del Lipán vers Salinas Grandes) montent à plus de 4 000 m.\n\nLa Gendarmería National effectue des contrôles réguliers aux entrées de provinces : avoir les papiers du van à portée de main."
+      },
+      {
+        "titre": "Infos utiles",
+        "contenu": "Applications utiles : \n\n - VTC : Cabify est le plus fiable en Argentine et présent dans toutes les grandes villes. Uber et DiDi sont également présents.\n\n - Transports publics : BA Cómo Llego et Moovit sont les deux applis de référence."
       }
     ]
   },
@@ -202,6 +218,10 @@
       {
         "titre": "Urgences",
         "contenu": "133 (Carabineros — police), 132 (pompiers), 131 (SAMU — ambulance). 911 fonctionne également comme numéro unique dans la plupart des régions."
+      },
+      {
+        "titre": "Infos utiles",
+        "contenu": "Applications utiles : \n\n - VTC : Uber, DiDi, Cabify, inDrive. DiDi est en général le moins cher.\n\n - Transports publics : Red Movilidad pour les transports à Santiago. Acheter la carte Bip! si on prévoit de prendre le bus. Le paiement par carte bancaire directement aux portiques du métro est possible. Application Moovit également présente à Santiago."
       }
     ]
   }

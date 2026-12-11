@@ -22,7 +22,7 @@ const DOSSIER_SOURCE = './images-brutes';
 const DOSSIER_DESTINATION = './public/images/activites';
 const LARGEUR_MAX = 1200;       // pixels, max width
 const QUALITE_JPEG = 78;        // 0-100, sweet spot pour photos
-const EXTENSIONS_ACCEPTEES = ['.jpg', '.jpeg', '.png', '.webp', '.heic'];
+const EXTENSIONS_ACCEPTEES = ['.png','.jpg', '.jpeg', '.png', '.webp', '.heic'];
 
 // ─── Formatage humain des tailles de fichier ────────────────────────────────
 function formaterTaille(octets) {
@@ -71,7 +71,7 @@ async function compresser() {
 
     // Force l'extension de sortie en .jpg (on compresse tout en JPEG)
     const nomBase = path.parse(nomFichier).name;
-    const nomSortie = `${nomBase}.jpg`;
+    const nomSortie = `${nomBase}.png`;
     const cheminDestination = path.join(DOSSIER_DESTINATION, nomSortie);
 
     // Taille du fichier original
@@ -86,11 +86,12 @@ async function compresser() {
         width: LARGEUR_MAX,
         withoutEnlargement: true,  // ne pas agrandir les petites images
       })
-      .jpeg({
-        quality: QUALITE_JPEG,
-        progressive: true,         // chargement progressif
-        mozjpeg: true,             // encodage plus optimisé
-      })
+  .png({
+    compressionLevel: 9,
+    progressive: true,
+    palette: true,
+    effort: 10,
+  })
       .toFile(cheminDestination);
 
     // Taille du fichier compressé
