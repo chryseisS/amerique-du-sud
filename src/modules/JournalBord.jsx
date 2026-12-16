@@ -1,10 +1,11 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, Plus, BookOpen, Search, X, Map as IconeCarte } from 'lucide-react';
 import { useJournal } from '../hooks/useJournal';
 import CarteEntreeJournal from '../composants/CarteEntreeJournal';
 import { moisAnnee } from '../utils/dates';
 import { cheminImage } from '../utils/cheminImage';
+import { useEtatPersistant } from '../hooks/useEtatPersistant';
 
 
 const normaliser = (s) =>
@@ -13,8 +14,23 @@ const normaliser = (s) =>
 function JournalBord() {
   const navigate = useNavigate();
   const { entrees } = useJournal();
-  const [chrono, setChrono] = useState(true);
-  const [recherche, setRecherche] = useState('');
+  // Tri retenu durablement (localStorage) : il ne change plus au retour
+  // d'une étape, ni à la réouverture de l'app.
+  const [chrono, setChrono] = useState(() => {
+    try {
+      return localStorage.getItem('journal:chrono') !== 'false';
+    } catch {
+      return true;
+    }
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem('journal:chrono', String(chrono));
+    } catch { /* stockage indisponible */ }
+  }, [chrono]);
+
+  // Recherche gardée le temps de la session (aller-retour sur une étape).
+  const [recherche, setRecherche] = useEtatPersistant('journal:recherche', '');
 
   const q = normaliser(recherche.trim());
 
