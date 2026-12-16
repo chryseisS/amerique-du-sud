@@ -1,7 +1,7 @@
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { ArrowLeft, ExternalLink, Music } from 'lucide-react';
 import { DRAPEAUX, paysDuSlug } from '../donnees/constantes';
-import PLAYLISTS from '../donnees/playlists.json';
+import PLAYLISTS from '../donnees/Playlists.json';
 import { cheminImage } from '../utils/cheminImage';
 
 

@@ -161,7 +161,7 @@ export default function Bomba() {
     try {
       db.bombaFaites.put({ id: carteTerminee.id, date: new Date().toISOString() })
         .catch((err) => console.error('Erreur en enregistrant la carte Bomba :', err));
-      db.bombaScores.put({ joueur: joueur.id, score: scoreDe(joueur.id) + 1 })
+      db.bombaScores.put({ joueur: joueur.id, score: scoreDe(joueur.id) + 1, date: new Date().toISOString() })
         .catch((err) => console.error('Erreur en enregistrant le score Bomba :', err));
     } catch (err) {
       console.error('Erreur en enregistrant la manche Bomba :', err);

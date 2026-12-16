@@ -5,6 +5,7 @@ import { ArrowLeft, ImagePlus, X, Check, Trash2 } from 'lucide-react';
 import { db } from '../db';
 import { useJournal } from '../hooks/useJournal';
 import { useUrlBlob } from '../hooks/useUrlBlob';
+import ChoixPosition from '../composants/ChoixPosition';
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
 function aujourdHuiIso() {
@@ -82,6 +83,8 @@ function EditeurEntree() {
   // ─── État du formulaire ───────────────────────────────────────────────────
   const [titre, setTitre] = useState('');
   const [lieu, setLieu] = useState('');
+  const [position, setPosition] = useState(null); // { lat, lng } ou null
+  const [enAvion, setEnAvion] = useState(false);  // arrivée à cette étape en avion
   const [texte, setTexte] = useState('');
   const [plusieursJours, setPlusieursJours] = useState(false);
   const [dateDebut, setDateDebut] = useState(aujourdHuiIso());
@@ -100,6 +103,8 @@ function EditeurEntree() {
     if (modeEdition && entree && !initialise.current) {
       setTitre(entree.titre || '');
       setLieu(entree.lieu || '');
+      setEnAvion(Boolean(entree.enAvion));
+      setPosition(Number.isFinite(entree.lat) && Number.isFinite(entree.lng) ? { lat: entree.lat, lng: entree.lng } : null);
       setTexte(entree.texte || '');
       setDateDebut(entree.dateDebut || aujourdHuiIso());
       setPlusieursJours(Boolean(entree.dateFin));
@@ -145,6 +150,9 @@ function EditeurEntree() {
     const champs = {
       titre,
       lieu,
+      lat: position?.lat ?? null,
+      lng: position?.lng ?? null,
+      enAvion: Boolean(position) && enAvion,
       texte,
       dateDebut,
       dateFin: plusieursJours ? dateFin || null : null,
@@ -274,6 +282,34 @@ function EditeurEntree() {
             className="w-full bg-white border border-terra-border rounded-lg px-3 py-2 text-sm text-terra-900 placeholder:text-terra-muted outline-none focus:border-terra-500 transition-colors"
           />
         </div>
+
+        {/* ─── Position ─── */}
+        <ChoixPosition
+          lat={position?.lat ?? null}
+          lng={position?.lng ?? null}
+          onChange={setPosition}
+          lieu={lieu}
+          onLieu={setLieu}
+          proposerPositionActuelle={!modeEdition && dateDebut === aujourdHuiIso()}
+        />
+
+        {/* ─── Arrivée en avion (seulement utile sur la carte) ─── */}
+        {position && (
+          <label className="flex items-start gap-2.5 -mt-1 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={enAvion}
+              onChange={(e) => setEnAvion(e.target.checked)}
+              className="mt-0.5 w-4 h-4 accent-terra-500 shrink-0"
+            />
+            <span>
+              <span className="block text-sm text-terra-900">Arrivée en avion</span>
+              <span className="block text-[10.5px] text-terra-muted leading-snug">
+                Le trajet depuis l'étape précédente sera discret sur la carte.
+              </span>
+            </span>
+          </label>
+        )}
 
         {/* ─── Texte ─── */}
         <div>

@@ -2,7 +2,7 @@ import { useParams, Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, HelpCircle, Check } from 'lucide-react';
 import { db } from '../db';
-import { sectionParId, casParId } from '../donnees/enquetes';
+import { sectionParId, casParId } from '../donnees/Enquetes';
 import TexteFormate from '../composants/TexteFormate';
 
 export default function DetailCas() {

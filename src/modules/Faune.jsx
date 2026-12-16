@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Search, X } from 'lucide-react';
 import faune from '../donnees/faune.json';
-import CarteFaune from '../composants/CarteFaune';
+import CarteFaune from '../composants/carteFaune';
 import { useObservationsFaune } from '../hooks/useObservationsFaune';
 
 function Faune() {

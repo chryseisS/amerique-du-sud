@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, Images, RefreshCw, Play, Eye, EyeOff } from 'lucide-react';
 import { db } from '../db';
-import IMAGES from '../donnees/taquin.json';
+import IMAGES from '../donnees/Taquin.json';
 import { cheminImage } from '../utils/cheminImage';
 
 

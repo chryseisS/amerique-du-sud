@@ -3,7 +3,7 @@ import { Link, useParams, Navigate, useLocation } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, ChevronLeft, ChevronRight, Gift } from 'lucide-react';
 import { db } from '../db';
-import SURPRISES from '../donnees/surprises.json';
+import SURPRISES from '../donnees/Surprises.json';
 
 /* ════════════════════════════════════════════════════════════════════
    Une surprise a soit un contenu unique (texte/defiTitre/format/...

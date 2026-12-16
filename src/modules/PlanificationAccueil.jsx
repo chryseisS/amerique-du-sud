@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ChevronRight, Compass } from 'lucide-react';
+import { ChevronRight, Compass, ClipboardCheck, ListChecks } from 'lucide-react';
 import activites from '../donnees/activites.json';
 import { cheminImage } from '../utils/cheminImage';
 import {
@@ -124,6 +124,31 @@ function PlanificationAccueil() {
             </Link>
           );
         })}
+      </div>
+
+      {/* ─── LABEL PRÉPARER ─── */}
+      <div className="px-4 mt-7 mb-3">
+        <div className="flex items-center gap-2.5">
+          <ClipboardCheck className="w-4 h-4 text-terra-500 flex-shrink-0" strokeWidth={2} />
+          <h2 className="text-xs font-medium text-terra-500 uppercase tracking-[0.15em] whitespace-nowrap">
+            Se préparer
+          </h2>
+          <div className="flex-1 h-px bg-gradient-to-r from-terra-500/40 to-transparent" />
+        </div>
+      </div>
+
+      {/* ─── CHECKLISTS ─── */}
+      <div className="px-4">
+        <Link
+          to="/planification/checklists"
+          className="flex items-center gap-3 bg-white border-2 border-terra-500 rounded-xl px-3.5 py-3"
+        >
+          <div className="w-8 h-8 rounded-full bg-terra-500/15 flex items-center justify-center flex-shrink-0">
+            <ListChecks className="w-5 h-5 text-terra-500" strokeWidth={2} />
+          </div>
+          <div className="flex-1 text-sm text-terra-900 font-medium">Checklists</div>
+          <ChevronRight className="w-5 h-5 text-terra-500" strokeWidth={2} />
+        </Link>
       </div>
     </div>
   );

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ChevronRight, Music } from 'lucide-react';
 import { PAYS, DRAPEAUX, COULEURS_PAYS, versSlug } from '../donnees/constantes';
-import PLAYLISTS from '../donnees/playlists.json';
+import PLAYLISTS from '../donnees/Playlists.json';
 import { cheminImage } from '../utils/cheminImage';
 
 

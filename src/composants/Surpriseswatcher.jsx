@@ -3,8 +3,8 @@ import { useNavigate } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Gift } from 'lucide-react';
 import { db } from '../db';
-import { declencherEvenement } from '../declencheurs';
-import SURPRISES from '../donnees/surprises.json';
+import { declencherEvenement } from '../Declencheurs';
+import SURPRISES from '../donnees/Surprises.json';
 
 /* ════════════════════════════════════════════════════════════════════
    SURPRISES WATCHER

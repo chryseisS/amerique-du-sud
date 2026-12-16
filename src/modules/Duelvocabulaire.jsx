@@ -118,7 +118,7 @@ export default function DuelVocabulaire() {
     try {
       db.duelCartesFaites.put({ id: carteTerminee.id, date: new Date().toISOString() })
         .catch((err) => console.error('Erreur en enregistrant la carte du duel :', err));
-      db.duelScores.put({ joueur, score: scoreActuel + 1 })
+      db.duelScores.put({ joueur, score: scoreActuel + 1, date: new Date().toISOString() })
         .catch((err) => console.error('Erreur en enregistrant le score du duel :', err));
     } catch (err) {
       console.error('Erreur en enregistrant le duel :', err);

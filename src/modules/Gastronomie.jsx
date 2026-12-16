@@ -4,7 +4,7 @@ import { ArrowLeft, Search, X } from 'lucide-react';
 import gastronomie from '../donnees/gastronomie.json';
 import { PAYS } from '../donnees/constantes';
 import CartePlat from '../composants/CartePlat';
-import { useAvisGastronomie } from '../hooks/useAvisGastronomie';
+import { useAvisGastronomie } from '../hooks/Useavisgastronomie';
 
 function Gastronomie() {
   // ─── ÉTATS UI ───────────────────────────────────────

@@ -110,9 +110,13 @@ export function useJournal() {
       dateDebut: champs.dateDebut,
       dateFin: champs.dateFin || null,
       lieu: champs.lieu?.trim() || '',
+      lat: Number.isFinite(champs.lat) ? champs.lat : null,
+      lng: Number.isFinite(champs.lng) ? champs.lng : null,
       texte: champs.texte || '',
+      enAvion: Boolean(champs.enAvion),
       recapAuto,
       createdAt: new Date(),
+      modifieLe: new Date(),
     });
     if (fichiers.length) await ajouterPhotos(id, fichiers, onProgres);
     return id;
@@ -127,8 +131,12 @@ export function useJournal() {
       dateDebut: champs.dateDebut,
       dateFin: champs.dateFin || null,
       lieu: champs.lieu?.trim() || '',
+      lat: Number.isFinite(champs.lat) ? champs.lat : null,
+      lng: Number.isFinite(champs.lng) ? champs.lng : null,
       texte: champs.texte || '',
+      enAvion: Boolean(champs.enAvion),
       recapAuto,
+      modifieLe: new Date(),
     });
   };
 
@@ -167,11 +175,16 @@ export function useJournal() {
       fait += 1;
       onProgres?.(fait, fichiers.length);
     }
+    // Date de modification de l'étape : sert à la fusion des sauvegardes
+    // (« le plus récent gagne », photos comprises).
+    if (fichiers.length) await db.journalEntrees.update(entreeId, { modifieLe: new Date() });
   };
 
   const supprimerPhoto = async (photoId) => {
+    const photo = await db.journalPhotos.get(photoId);
     await db.journalPhotosPleines.delete(photoId);
     await db.journalPhotos.delete(photoId);
+    if (photo) await db.journalEntrees.update(photo.entreeId, { modifieLe: new Date() });
   };
 
   return {

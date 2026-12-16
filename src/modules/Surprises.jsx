@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, ChevronRight, Lock, Unlock, Gift } from 'lucide-react';
 import { db } from '../db';
-import SURPRISES from '../donnees/surprises.json';
+import SURPRISES from '../donnees/Surprises.json';
 import BarreProgression from '../composants/BarreProgression';
 
 /* ════════════════════════════════════════════════════════════════════

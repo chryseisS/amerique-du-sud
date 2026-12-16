@@ -1,0 +1,202 @@
+[
+  {
+    "id": "trek",
+    "titre": "Départ en trek",
+    "sousTitre": "Plusieurs jours à pied, van laissé au départ",
+    "icone": "trek",
+    "sections": [
+      {
+        "titre": "Quelques jours avant",
+        "items": [
+          { "id": "meteo", "texte": "Météo et état du sentier vérifiés" },
+          {
+            "id": "trace",
+            "texte": "Trace GPX et cartes téléchargées hors ligne"
+          },
+          {
+            "id": "eau-points",
+            "texte": "Points d'eau et campements repérés sur l'itinéraire"
+          },
+          {
+            "id": "permis",
+            "texte": "Entrée du parc, permis ou campings réservés si nécessaire"
+          },
+          {
+            "id": "liquide",
+            "texte": "Liquide en monnaie locale",
+            "detail": "Droits d'entrée et droits de passage communautaires se paient souvent en espèces."
+          }
+        ]
+      },
+      {
+        "titre": "Le sac",
+        "items": [
+          { "id": "tente", "texte": "Tente, sacs de couchage, matelas" },
+          {
+            "id": "rechaud",
+            "texte": "Réchaud, cartouche de gaz pleine"
+          },
+          {
+            "id": "repas",
+            "texte": "Repas pour tous les jours + 1 jour de réserve"
+          },
+          { "id": "filtre", "texte": "Filtre à eau et pastilles de secours" },
+          {
+            "id": "sous-couche",
+            "texte": "Pantalon de randonnée, sous-couche de pantalon, tee-shirt mérinos, manche longue mérinos"
+          },
+          {
+            "id": "sous-vetements",
+            "texte": "Sous-vêtements (2 paires de chaussettes + chaussettes nuit, brassière, 3 culottes)"
+          },
+          {
+            "id": "chaud",
+            "texte": "Doudoune, polaire, bonnet, gants, sous-gants, tour de cou"
+          },
+          { "id": "pluie", "texte": "Veste imperméable" },
+          { "id": "frontales", "texte": "Frontales" },
+          {
+            "id": "pharmacie",
+            "texte": "Trousse de secours",
+            "detail": "Ampoules, antidouleurs, médicaments contre le mal d'altitude, pansements."
+          },
+          {
+            "id": "soleil",
+            "texte": "Crème solaire, lunettes, baume à lèvres"
+          },
+          { "id": "batterie", "texte": "Batterie externe chargée et câbles" },
+          { "id": "batons", "texte": "Bâtons de marche" },
+          {
+            "id": "hygiene",
+            "texte": "Papier toilette, sacs poubelle"
+          },
+          {
+            "id": "papiers-trek",
+            "texte": "Passeports",
+            "detail": "Certains parcs contrôlent les identités à l'entrée."
+          }
+        ]
+      },
+      {
+        "titre": "Le van",
+        "items": [
+          {
+            "id": "parking",
+            "texte": "Garé dans un endroit gardé ou chez l'habitant"
+          },
+          {
+            "id": "gardien",
+            "texte": "Nom et numéro du gardien notés, prix et date de retour convenus"
+          },
+          { "id": "photo-van", "texte": "Photo du van et de l'endroit" }
+        ]
+      },
+      {
+        "titre": "Au moment de partir",
+        "items": [
+          { "id": "gourdes", "texte": "Gourdes pleines" },
+          { "id": "telephone", "texte": "Téléphones chargés, mode avion" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "frontiere",
+    "titre": "Passage de frontière",
+    "sousTitre": "Avec le van, d'un pays à l'autre",
+    "icone": "frontiere",
+    "sections": [
+      {
+        "titre": "Avant d'arriver",
+        "items": [
+          {
+            "id": "horaires",
+            "texte": "Horaires d'ouverture du poste vérifiés",
+            "detail": "Certains postes ferment la nuit."
+          },
+          {
+            "id": "col",
+            "texte": "Col ouvert",
+            "detail": "Les cols andins peuvent fermer pour neige, surtout en hiver."
+          },
+          {
+            "id": "aliments",
+            "texte": "Fruits, légumes, viande, fromage, miel mangés ou jetés",
+            "detail": "Le Chili contrôle très strictement les produits d'origine animale et végétale."
+          },
+          {
+            "id": "declarer",
+            "texte": "Ce qui doit être déclaré repéré",
+            "detail": "Bois, graines, plantes, produits animaux, grosses sommes en liquide."
+          }
+        ]
+      },
+      {
+        "titre": "Papiers à portée de main",
+        "items": [
+          { "id": "passeports", "texte": "Passeports" },
+          { "id": "carte-grise", "texte": "Carte grise originale" },
+          {
+            "id": "permis",
+            "texte": "Permis de conduire et permis international"
+          },
+          {
+            "id": "import-sortie",
+            "texte": "Document d'importation temporaire du van, à rendre en sortant"
+          },
+          {
+            "id": "assurance",
+            "texte": "Assurance obligatoire du pays d'entrée",
+            "detail": "SOAT au Pérou et en Bolivie, SOAPEX au Chili, assurance responsabilité civile en Argentine. Parfois vendue au poste, parfois à prendre avant."
+          },
+          { "id": "copies", "texte": "Photocopies de tous les documents" },
+          { "id": "stylo", "texte": "Un stylo" }
+        ]
+      },
+      {
+        "titre": "Au poste",
+        "items": [
+          {
+            "id": "migration-sortie",
+            "texte": "Migration — sortie : tampon dans les passeports"
+          },
+          {
+            "id": "douane-sortie",
+            "texte": "Douane — sortie : document du van rendu"
+          },
+          {
+            "id": "migration-entree",
+            "texte": "Migration — entrée : tampon et durée de séjour vérifiés"
+          },
+          {
+            "id": "douane-entree",
+            "texte": "Douane — entrée : nouveau document du van",
+            "detail": "Vérifier plaque, numéro de châssis, noms et dates avant de partir du guichet."
+          },
+          {
+            "id": "papiers-gardes",
+            "texte": "Tous les papiers remis gardés ensemble",
+            "detail": "Ils seront demandés à la sortie du pays."
+          }
+        ]
+      },
+      {
+        "titre": "Une fois passés",
+        "items": [
+          {
+            "id": "dates",
+            "texte": "Date limite de séjour et du document du van notées"
+          },
+          { "id": "sim", "texte": "Carte SIM locale ou forfait" },
+          { "id": "argent", "texte": "Distributeur ou bureau de change" },
+          {
+            "id": "equipement",
+            "texte": "Équipement obligatoire du pays à bord",
+            "detail": "Selon le pays : extincteur, triangles, gilets, trousse de secours."
+          },
+          { "id": "urgences", "texte": "Numéros d'urgence du pays notés" }
+        ]
+      }
+    ]
+  }
+]

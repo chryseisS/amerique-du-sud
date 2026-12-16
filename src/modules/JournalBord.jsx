@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArrowLeft, Plus, BookOpen, Search, X } from 'lucide-react';
+import { ArrowLeft, Plus, BookOpen, Search, X, Map as IconeCarte } from 'lucide-react';
 import { useJournal } from '../hooks/useJournal';
 import CarteEntreeJournal from '../composants/CarteEntreeJournal';
 import { moisAnnee } from '../utils/dates';
@@ -96,14 +96,23 @@ function JournalBord() {
         </button>
       </div>
 
-      {/* ─── CHRONO — gauche, juste sous le + ─── */}
-      {total > 1 && (
-        <div className="px-4 pt-0 -mt-4 pb-1">
+      {/* ─── CHRONO à gauche, CARTE à droite, juste sous le + ─── */}
+      {total > 0 && (
+        <div className="px-4 pt-0 -mt-4 pb-1 flex items-center justify-between">
+          {total > 1 ? (
+            <button
+              onClick={() => setChrono((c) => !c)}
+              className="text-[11px] px-2.5 py-1 rounded-full bg-terra-100 text-terra-muted border border-terra-border"
+            >
+              {chrono ? 'Chrono ↑' : 'Récent ↓'}
+            </button>
+          ) : <span />}
           <button
-            onClick={() => setChrono((c) => !c)}
-            className="text-[11px] px-2.5 py-1 rounded-full bg-terra-100 text-terra-muted border border-terra-border"
+            onClick={() => navigate('/journal/bord/carte')}
+            className="flex items-center gap-1 text-[11px] px-2.5 py-1 rounded-full bg-terra-100 text-terra-500 border border-terra-500/40"
           >
-            {chrono ? 'Chrono ↑' : 'Récent ↓'}
+            <IconeCarte className="w-3.5 h-3.5" strokeWidth={2} />
+            Carte
           </button>
         </div>
       )}

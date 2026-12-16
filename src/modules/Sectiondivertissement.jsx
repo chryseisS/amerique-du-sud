@@ -1,6 +1,6 @@
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { ArrowLeft, Film, Music, Mic, ExternalLink } from 'lucide-react';
-import divertissement from '../donnees/divertissement.json';
+import divertissement from '../donnees/Divertissement.json';
 import { cheminImage } from '../utils/cheminImage';
 
 

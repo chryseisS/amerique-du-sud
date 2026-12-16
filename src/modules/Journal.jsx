@@ -4,7 +4,7 @@ import faune from '../donnees/faune.json';
 import gastronomie from '../donnees/gastronomie.json';
 import premieresFoisJson from '../donnees/premieresFois.json';
 import { useObservationsFaune } from '../hooks/useObservationsFaune';
-import { useAvisGastronomie } from '../hooks/useAvisGastronomie';
+import { useAvisGastronomie } from '../hooks/Useavisgastronomie';
 import { usePremieresFois } from '../hooks/usePremieresFois';
 import JournalBlock from '../composants/JournalBlock';
 import { cheminImage } from '../utils/cheminImage';

@@ -12,6 +12,8 @@ import DetailActivite from './modules/DetailActivite.jsx';
 import DetailLieu from './modules/DetailLieu.jsx';
 import DetailPays from './modules/DetailPays.jsx';
 import PlanificationAccueil from './modules/PlanificationAccueil.jsx';
+import Checklists from './modules/Checklists.jsx';
+import DetailChecklist from './modules/DetailChecklist.jsx';
 
 // Journal
 import Journal from './modules/Journal.jsx';
@@ -19,6 +21,7 @@ import Reglages from './modules/Reglages.jsx';
 import JournalBord from './modules/JournalBord.jsx';
 import EditeurEntree from './modules/EditeurEntree.jsx';
 import DetailEntree from './modules/DetailEntree.jsx';
+import CarteJournal from './modules/CarteJournal.jsx';
 import Gastronomie from './modules/Gastronomie.jsx';
 import PremieresFois from './modules/PremieresFois.jsx';
 import Faune from './modules/Faune.jsx';
@@ -27,20 +30,20 @@ import DetailFaune from './modules/DetailFaune.jsx';
 import Quiz from './modules/Quiz.jsx';
 import Enquetes from './modules/Enquetes.jsx';
 import SectionEnquete from './modules/SectionEnquete.jsx';
-import DetailCas from './modules/DetailCas.jsx';
+import DetailCas from './modules/Detailcas.jsx';
 import Escapes from './modules/Escapes.jsx';
 import SectionEscape from './composants/SectionEscape';
 import Medias from './modules/Medias.jsx';
 import Films from './modules/Films.jsx';
-import DetailFilm from './modules/DetailFilm.jsx';
+import DetailFilm from './modules/Detailfilm.jsx';
 import Lecture from './modules/Lecture.jsx';
-import DetailLecture from './modules/DetailLecture.jsx';
+import DetailLecture from './modules/Detaillecture.jsx';
 import Playlists from './modules/Playlists.jsx';
-import DetailPlaylist from './modules/DetailPlaylist.jsx';
-import MiniJeux from './modules/MiniJeux.jsx';
+import DetailPlaylist from './modules/Detailplaylist.jsx';
+import MiniJeux from './modules/Minijeux.jsx';
 import Taquin from './modules/Taquin.jsx';
 import Tabou from './modules/Tabou.jsx';
-import DuelVocabulaire from './modules/DuelVocabulaire.jsx';
+import DuelVocabulaire from './modules/Duelvocabulaire.jsx';
 import Timeline from './modules/Timeline.jsx';
 import Wordle from './modules/Wordle.jsx';
 import Bomba from './modules/Bomba.jsx';
@@ -48,11 +51,11 @@ import Escenarios from './modules/Escenarios.jsx';
 import Killer from './modules/Killer.jsx';
 import Alchimie from './modules/Alchimie.jsx';
 import WordleRattrapage from './modules/WordleRattrapage.jsx';
-import JeuxCartes from './modules/JeuxCartes.jsx';
-import DetailJeuCarte from './modules/DetailJeuCarte.jsx';
+import JeuxCartes from './modules/Jeuxcartes.jsx';
+import DetailJeuCarte from './modules/Detailjeucarte.jsx';
 import Surprises from './modules/Surprises.jsx';
-import DetailSurprise from './modules/DetailSurprise.jsx';
-import SurprisesWatcher from './composants/SurprisesWatcher.jsx';
+import DetailSurprise from './modules/Detailsurprise.jsx';
+import SurprisesWatcher from './composants/Surpriseswatcher.jsx';
 import StockagePersistantSilencieux from './composants/StockagePersistantSilencieux.jsx';
 
 // Autres
@@ -108,6 +111,8 @@ function App() {
             <Route path="/planification/activites/:slug" element={<DetailActivite />} />
             <Route path="/planification/pays/:id" element={<DetailPays />} />
             <Route path="/planification/lieux/:id" element={<DetailLieu />} />
+            <Route path="/planification/checklists" element={<Checklists />} />
+            <Route path="/planification/checklists/:id" element={<DetailChecklist />} />
 
             {/* Apprendre / Jeux (= "Divertissement" à l'écran) */}
             <Route path="/apprendre"                          element={<Apprendre />} />
@@ -152,6 +157,7 @@ function App() {
             <Route path="/journal/reglages"         element={<Reglages />} />
             <Route path="/journal/bord"             element={<JournalBord />} />
             <Route path="/journal/bord/nouveau"     element={<EditeurEntree />} />
+            <Route path="/journal/bord/carte"       element={<CarteJournal />} />
             <Route path="/journal/bord/:id"         element={<DetailEntree />} />
             <Route path="/journal/bord/:id/modifier" element={<EditeurEntree />} />
             <Route path="/journal/gastronomie"      element={<Gastronomie />} />

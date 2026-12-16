@@ -10,7 +10,7 @@ import {
   IMAGES_PAYS_HEADER,
   COULEURS_PAYS,
 } from '../donnees/constantes';
-import CarteZone from '../composants/CarteZone';
+import CarteZone from '../composants/carteZone';
 
 // Détecte si la valeur est une URL d'image ou un emoji
 const estUneImage = (v) => typeof v === 'string' && v.startsWith('/');

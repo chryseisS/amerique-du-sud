@@ -27,7 +27,21 @@ export default defineConfig(({ command }) => ({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,png,jpg,jpeg,webp,svg,json}'],
-        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+        maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
+        // Tuiles de la carte du voyage : gardées une fois vues, pour
+        // rester visibles hors ligne. Plafonné pour ne pas grignoter
+        // l'espace des photos du journal.
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/tile\.openstreetmap\.org\//,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'tuiles-carte',
+              expiration: { maxEntries: 3000, maxAgeSeconds: 60 * 60 * 24 * 180 },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
+        ],
       },
     }),
   ],

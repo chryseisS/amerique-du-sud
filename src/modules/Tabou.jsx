@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, RefreshCw, Play, Ban, SkipForward, Check } from 'lucide-react';
 import { db } from '../db';
-import MOTS from '../donnees/tabou.json';
+import MOTS from '../donnees/Tabou.json';
 
 /* ════════════════════════════════════════════════════════════════════
    ÉCRAN « TABOU »

@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, ChevronRight, BookText, Check } from 'lucide-react';
 import { db } from '../db';
-import { sectionParId } from '../donnees/enquetes';
+import { sectionParId } from '../donnees/Enquetes';
 
 export default function SectionEnquete() {
   const { sectionId } = useParams();

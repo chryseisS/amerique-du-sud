@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Search, X } from 'lucide-react';
 import activites from '../donnees/activites.json';
 import { PAYS, TYPES_ACTIVITES } from '../donnees/constantes';
-import CarteActivite from '../composants/CarteActivite';
+import CarteActivite from '../composants/carteActivite';
 import OngletsPlanification from '../composants/OngletsPlanification';
 import { useEtatPersistant } from '../hooks/useEtatPersistant';
 

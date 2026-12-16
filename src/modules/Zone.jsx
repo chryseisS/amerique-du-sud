@@ -3,7 +3,7 @@ import { ArrowLeft, ChevronRight, Map } from 'lucide-react';
 import activites from '../donnees/activites.json';
 import lieux from '../donnees/lieux.json';
 import { versSlug, estIncontournable, COULEURS_PAYS } from '../donnees/constantes';
-import CarteActivite from '../composants/CarteActivite';
+import CarteActivite from '../composants/carteActivite';
 
 function Zone() {
   const { zoneSlug } = useParams();

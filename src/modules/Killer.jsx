@@ -257,7 +257,7 @@ export default function Killer() {
         const [nouvelle] = tirerAuHasard(missionsSorties(toutes), 1, new Set(courante.cartes.map((c) => c.id)));
         if (nouvelle == null) return;
         const cartes = courante.cartes.map((c, i) => (i === index ? { ...c, id: nouvelle, remplacee: c.id } : c));
-        await db.killerSemaines.put({ ...courante, cartes, repioches: [...courante.repioches, carte.joueur] });
+        await db.killerSemaines.put({ ...courante, cartes, repioches: [...courante.repioches, carte.joueur], modifieLe: new Date().toISOString() });
       });
     } catch (err) {
       console.error('Erreur en repiochant une carte Killer :', err);

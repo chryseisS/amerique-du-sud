@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, ChevronRight, Calendar, Clapperboard, Check, Download } from 'lucide-react';
 import { db } from '../db';
-import films from '../donnees/films.json';
+import films from '../donnees/Films.json';
 import { COULEURS_PAYS } from '../donnees/constantes';
 
 function BadgePays({ pays }) {

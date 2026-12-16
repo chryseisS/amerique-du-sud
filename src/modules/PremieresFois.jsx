@@ -5,7 +5,7 @@ import premieresFois from '../donnees/premieresFois.json';
 import CartePremiereFois from '../composants/CartePremiereFois';
 import { usePremieresFois } from '../hooks/usePremieresFois';
 import { TYPES_DEFI } from '../donnees/constantes';
-import { declencherEvenement } from '../declencheurs';
+import { declencherEvenement } from '../Declencheurs';
 
 function PremieresFois() {
   // ─── ÉTATS ──────────────────────────────────────────

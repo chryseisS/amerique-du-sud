@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, ChevronRight, FileText, Files } from 'lucide-react';
-import { SECTIONS } from '../donnees/enquetes';
+import { SECTIONS } from '../donnees/Enquetes';
 import escapes from '../donnees/escapes.json';
 import { db } from '../db';
 import { cheminImage } from '../utils/cheminImage';

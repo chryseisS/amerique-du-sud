@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ChevronRight, Film, Music, Mic } from 'lucide-react';
-import divertissement from '../donnees/divertissement.json';
+import divertissement from '../donnees/Divertissement.json';
 
 /* ════════════════════════════════════════════════════════════════════
    ÉCRAN « DIVERTISSEMENT »
