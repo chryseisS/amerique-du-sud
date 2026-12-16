@@ -321,9 +321,6 @@ function EditeurEntree() {
               className="hidden"
             />
           </label>
-          <p className="text-[10px] text-terra-muted/70 mt-1.5">
-            Les photos sont compressées et stockées sur ton téléphone, hors-ligne.
-          </p>
         </div>
 
         {/* ─── Erreur ─── */}

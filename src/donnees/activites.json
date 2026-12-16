@@ -748,17 +748,6 @@
     "visiteGuidee": true
   },
   {
-    "type": "Culture",
-    "nom": "Pampachiri",
-    "lieu": "De Cuzco à Nazca",
-    "lieuId": "cuzco-nazca",
-    "pays": "Pérou",
-    "importance": null,
-    "duree": null,
-    "description": "Sur le chemin entre Cuzco et Lima. Deux attractions principales : le bosquet de pierre (Bosque de Piedras), et le village des Schtroumpfs (la Casa de los Pitufos), dans lequel des gens vivent encore.",
-    "visiteGuidee": true
-  },
-  {
     "type": "Randonnée",
     "nom": "Santuario Nacional d'Ampay",
     "lieu": "De Cuzco à Nazca",
@@ -767,6 +756,17 @@
     "importance": null,
     "duree": null,
     "description": "A côté de la ville d'Abancay. Route carrossable qui monte jusqu'à 3200m d'altitude. Prix : 30 soles. Randonnée de 10km aller-retour qui permet d'aller à la lagune Uspaccocha en passant par la lagune Angasqocha et la forêt d'Intimpas.",
+    "visiteGuidee": true
+  },
+  {
+    "type": "Culture",
+    "nom": "Pampachiri",
+    "lieu": "De Cuzco à Nazca",
+    "lieuId": "cuzco-nazca",
+    "pays": "Pérou",
+    "importance": null,
+    "duree": null,
+    "description": "Sur le chemin entre Cuzco et Lima. Deux attractions principales : le bosquet de pierre (Bosque de Piedras), et le village des Schtroumpfs (la Casa de los Pitufos), dans lequel des gens vivent encore.",
     "visiteGuidee": true
   },
   {

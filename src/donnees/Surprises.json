@@ -28,7 +28,7 @@
     "titre": "Pacarina",
     "raison": "Débloqué à une date particulière",
     "defiTitre": "PACARINA",
-    "texte": "Un grondement. Puis la poussière.\n\nDerrière vous, l'entrée du temple vient de s'effondrer.\n\nPour sortir, il n'y a qu'un chemin : traverser les trois mondes des Incas. Le monde d'en haut, Hanan Pacha. Le monde des vivants, Kay Pacha. Le monde d'en bas, Ukhu Pacha.\n\nDix salles. Des énigmes. Et une sortie, quelque part.\n\nSortez le livre. Jouez.",
+    "texte": "Un grondement. Puis la poussière.\n\nDerrière vous, l'entrée du temple vient de s'effondrer.\n\nPour sortir, il n'y a qu'un chemin : traverser les trois mondes des Incas. Le monde d'en haut, Hanan Pacha. Le monde des vivants, Kay Pacha. Le monde d'en bas, Ukhu Pacha.",
     "declencheur": { "type": "date", "valeur": "2027-05-01" },
     "titreVerrou": "A un moment particulier",
     "conditionVerrou": "Se débloque le 1er mai 2027"
@@ -47,7 +47,11 @@
       "Quel est le meilleur moment du voyage ?",
       "Quel est le meilleur plat que tu as mangé ?",
       "Quel est ton endroit préféré ?",
-      "Quelle est ta plus grosse attente pour les mois à venir ?"
+      "Quelle situation nous a fait le plus perdre patience ?",
+      "Quelle est ta plus grosse attente pour les mois à venir ?",
+      "Dans quelle situation avons-nous eu le plus de mal à nous comprendre ?",
+      "Qu'as-tu découvert sur moi pendant ce voyage ?",
+      "Si tu devais changer quelque chose sur notre manière de voyager pour le reste du voyage, ce serait quoi ?"
     ],
     "declencheur": {
       "type": "date",
@@ -328,7 +332,7 @@
     "titre": "Le poumon des Andes",
     "raison": "Débloqué après 50 burpees à plus de 5000 m",
     "defiTitre": "LE POUMON DES ANDES",
-    "texte": "Vous avez survécu aux 50 burpees à plus de 5000 mètres.\n\nFélicitations.\n\nMais malheureusement…\n\nCe n'est pas terminé.\n\nMaintenant, place à l'épreuve ultime : JUMPING JACKS JUSQU'À L'ÉLIMINATION.\n\nLes deux commencent en même temps.\n\nLe premier qui s'arrête a perdu.",
+    "texte": "Vous avez survécu aux 50 burpees à plus de 5000 mètres.\n\nFélicitations.\n\nMais malheureusement…\n\nCe n'est pas terminé.\n\nMaintenant, place à l'épreuve ultime : JUMPING JACKS JUSQU'À L'ÉLIMINATION.\n\nVous commencez en même temps.\n\nLe premier qui s'arrête a perdu.",
     "declencheur": {
       "type": "defi",
       "valeur": "burpees-5000"
@@ -437,7 +441,7 @@
       {
         "titre": "Jour 4",
         "defiTitre": "LE SAUT LE PLUS BEAU",
-        "texte": "Il est temps d'immortaliser votre grâce.\n\nChacun a 3 essais pour réaliser le plus beau saut de sa vie, photographié en plein vol.\n\nSur un terrain plat, loin de tout bord, évidemment.\n\nLe juge est l'autre. Il sera impitoyable.",
+        "texte": "Il est temps d'immortaliser votre grâce.\n\nChacun a 3 essais pour réaliser le plus beau saut de sa vie, photographié en plein vol.\n\nLe juge est l'autre. Il sera impitoyable.",
         "heuresDepuisDebut": 72
       },
       {
@@ -558,7 +562,7 @@
   {
     "id": "dome-vallee-sacree",
     "titre": "Une nuit dans une bulle",
-    "raison": "Débloqué pour la nuit en dôme à Cuzco",
+    "raison": "Débloqué pour une nuit en dôme à Cuzco",
     "defiTitre": "Une nuit sous la voûte",
     "texte": "Ce soir, le plafond a disparu.\n\nIl ne reste qu'une bulle, les montagnes de la Vallée sacrée, et la Voie lactée juste au-dessus de vos têtes.\n\nÉteignez les écrans.\n\nLevez les yeux.",
     "declencheur": {
@@ -588,7 +592,7 @@
     "titre": "Table d'exception",
     "raison": "Débloqué pour un repas au restaurant Kjolle",
     "defiTitre": "Expérience gastronomique",
-    "texte": "Ce soir, on ne dîne pas : on goûte les Andes.\n\nDes fleurs, des couleurs, des produits venus de toutes les altitudes, assiette après assiette.\n\nUne table réservée à votre nom, un menu dégustation, et un dîner dont vous parlerez longtemps.\n\nLes couverts de camping restent à la maison.",
+    "texte": "Ce soir, on ne dîne pas : on goûte les Andes.\n\nDes fleurs, des couleurs, des produits venus de toutes les altitudes, assiette après assiette.\n\nUne table réservée à votre nom, un menu dégustation, et un dîner dont vous parlerez longtemps.",
     "declencheur": {
       "type": "mot-de-passe",
       "valeur": "KJOLLE"
@@ -602,7 +606,7 @@
     "titre": "Soirée chez Merito",
     "raison": "Débloqué pour un repas au restaurant Merito",
     "defiTitre": "Diner d'exception débloqué",
-    "texte": "Ce soir, cap sur le Venezuela, sans quitter Lima.\n\nUn chef venu de Caracas, une cuisine faite de voyages et de souvenirs, et une table prête pour vous deux.\n\nEntre deux villes, entre deux cultures : bon appétit.",
+    "texte": "Ce soir, cap sur le Venezuela, sans quitter Lima.\n\nUn chef venu de Caracas, une cuisine faite de voyages et de souvenirs, et une table prête.\n\nEntre deux villes, entre deux cultures : bon appétit.",
     "declencheur": {
       "type": "mot-de-passe",
       "valeur": "MERITO"
@@ -819,7 +823,7 @@
     "titre": "La revanche du menu",
     "raison": "Débloqué après un repas commandé par l'autre",
     "defiTitre": "LA REVANCHE DU MENU",
-    "texte": "Vous avez mangé ce que l'autre a choisi pour vous. Avec le sourire. Ou presque.\n\nCelui qui a le moins aimé son plat obtient sa revanche : au prochain restaurant, c'est lui qui commande pour l'autre.",
+    "texte": "Vous avez mangé ce que l'autre a choisi pour vous. Avec le sourire. Ou presque.\n\nCelui qui a le moins aimé son plat obtient sa revanche : au prochain restaurant, c'est uniquement lui qui commande pour l'autre.",
     "declencheur": {
       "type": "defi",
       "valeur": "repas-commande-surprise"
@@ -845,7 +849,7 @@
     "titre": "La suite",
     "raison": "Débloqué après une histoire écrite et racontée en espagnol",
     "defiTitre": "CONTINUARÁ…",
-    "texte": "Votre histoire a eu son public. Elle mérite une suite.\n\nL'autre a une semaine pour une double mission :\n\n1. Illustrer le chapitre 1, scène par scène.\n2. Écrire le chapitre 2, en espagnol lui aussi.\n\nLe soir venu, à la lampe frontale : lecture du chapitre 2… et présentation des illustrations.",
+    "texte": "Votre histoire a eu son public. Elle mérite une suite.\n\nL'autre a une semaine pour une double mission :\n\n1. Illustrer le chapitre 1, scène par scène.\n\n2. Écrire le chapitre 2, en espagnol lui aussi.\n\nLe soir venu, à la lampe frontale : lecture du chapitre 2… et présentation des illustrations.",
     "declencheur": {
       "type": "defi",
       "valeur": "histoire-espagnol"
