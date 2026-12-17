@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, X, ChevronRight, Image as ImageIcon, MapPinOff } from 'lucide-react';
 import { db } from '../db';
+import { versBlob } from '../utils/photos';
 import ImageBlob from '../composants/ImageBlob';
 import { formaterPeriode } from '../utils/dates';
 import { creerCarte, marqueurPhoto, positionValide, arc, COULEUR_POINT, L } from '../utils/carte';
@@ -98,7 +99,7 @@ export default function CarteJournal() {
   const [urls, setUrls] = useState(new Map());
   useEffect(() => {
     if (!couvertures) return undefined;
-    const nouvelles = new Map([...couvertures].map(([id, blob]) => [id, URL.createObjectURL(blob)]));
+    const nouvelles = new Map([...couvertures].map(([id, donnees]) => [id, URL.createObjectURL(versBlob(donnees))]));
     setUrls(nouvelles);
     return () => nouvelles.forEach((u) => URL.revokeObjectURL(u));
   }, [couvertures]);

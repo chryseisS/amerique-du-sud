@@ -19,8 +19,8 @@
 //   • Une très grande photo décodée d'un bloc (createImageBitmap) peut échouer
 //     en silence. On essaie deux méthodes de décodage, et on VÉRIFIE que le
 //     JPEG produit se relit bien avant de l'accepter.
-//   • Le résultat est recopié dans un Blob « en mémoire » (depuis un
-//     ArrayBuffer), la forme que Safari range le plus sûrement dans IndexedDB.
+//   • Le résultat est rendu sous forme d'ArrayBuffer (données brutes) : c'est
+//     ce qu'on range dans IndexedDB, voir utils/photos.js pour la raison.
 // ═══════════════════════════════════════════════════════════════════════════
 
 const TAILLE_MIN_JPEG = 500; // octets : en dessous, le JPEG est forcément raté
@@ -80,13 +80,13 @@ async function versJpeg(image, largeurMax, qualite) {
   }
 }
 
-// Vérifie qu'un JPEG se relit, et le recopie en Blob « en mémoire ».
+// Vérifie qu'un JPEG se relit, et renvoie ses données brutes (ArrayBuffer).
 async function verifierEtFiger(blob) {
   const bitmap = await createImageBitmap(blob); // lève une erreur si illisible
   const ok = bitmap.width > 0 && bitmap.height > 0;
   bitmap.close?.();
   if (!ok) throw new Error('JPEG vide');
-  return new Blob([await blob.arrayBuffer()], { type: 'image/jpeg' });
+  return blob.arrayBuffer();
 }
 
 async function essayer(chargeur, file, opts) {
@@ -111,7 +111,7 @@ async function essayer(chargeur, file, opts) {
  * d'enregistrer une image cassée).
  *
  * @param {File} file
- * @returns {Promise<{plein: Blob, miniature: Blob, largeur: number, hauteur: number}>}
+ * @returns {Promise<{plein: ArrayBuffer, miniature: ArrayBuffer, largeur: number, hauteur: number}>}
  */
 export async function preparerPhoto(
   file,

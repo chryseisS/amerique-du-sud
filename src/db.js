@@ -41,7 +41,7 @@ db.version(2).stores({
   /**
    * journalPhotos (miniatures)
    *   entreeId   : id de l'entrée parente
-   *   miniature  : Blob JPEG ~600px
+   *   miniature  : JPEG ~600px, en ArrayBuffer (anciennement Blob, voir utils/photos.js)
    *   largeur    : largeur de la version pleine (pour le ratio d'affichage)
    *   hauteur    : hauteur de la version pleine
    *   ordre      : entier, ordre d'affichage

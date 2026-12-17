@@ -28,8 +28,8 @@ function estObjetSimple(v) {
 }
 
 function serialiser(valeur, blobs) {
-  if (valeur instanceof Blob) {
-    blobs.push(valeur);
+  if (valeur instanceof Blob || valeur instanceof ArrayBuffer || ArrayBuffer.isView(valeur)) {
+    blobs.push(valeur instanceof Blob ? valeur : new Blob([valeur]));
     return { __blob: blobs.length - 1 };
   }
   if (valeur instanceof Date) return { __date: valeur.toISOString() };

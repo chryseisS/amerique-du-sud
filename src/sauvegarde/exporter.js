@@ -15,9 +15,12 @@
 import { db } from '../db';
 import { ecrireConteneur } from './format';
 import { TABLES_JOURNAL, horodatage, empreinte } from './cles';
+import { versBlob, tailleOctets } from '../utils/photos';
 
-// Au-delà, le mois est coupé en plusieurs fichiers.
-export const LIMITE_PARTIE = 150 * 1024 * 1024;
+// Au-delà, le mois est coupé en plusieurs fichiers. Les photos étant
+// stockées en données brutes, elles passent par la mémoire à l'export :
+// limite modeste pour rester sous les plafonds de Safari.
+export const LIMITE_PARTIE = 60 * 1024 * 1024;
 
 export const CLE_RESTE = 'reste';
 const CLE_STOCKAGE = 'sauvegardesParMois';
@@ -114,11 +117,16 @@ export async function fichiersDuMois(mois) {
   const parties = [];
   let courante = { entrees: [], photos: [], pleines: [], taille: 0 };
   for (const e of entrees) {
-    const photos = await db.journalPhotos.where('entreeId').equals(e.id).toArray();
-    const pleines = (await db.journalPhotosPleines.bulkGet(photos.map((p) => p.id))).filter(Boolean);
+    // Données brutes → Blob tout de suite (le Blob garde les octets, les
+    // ArrayBuffer intermédiaires peuvent être libérés).
+    const photos = (await db.journalPhotos.where('entreeId').equals(e.id).toArray())
+      .map((p) => ({ ...p, miniature: versBlob(p.miniature) }));
+    const pleines = (await db.journalPhotosPleines.bulkGet(photos.map((p) => p.id)))
+      .filter(Boolean)
+      .map((p) => ({ ...p, plein: versBlob(p.plein) }));
     const taille =
-      photos.reduce((s, p) => s + (p.miniature?.size || 0), 0) +
-      pleines.reduce((s, p) => s + (p.plein?.size || 0), 0);
+      photos.reduce((s, p) => s + tailleOctets(p.miniature), 0) +
+      pleines.reduce((s, p) => s + tailleOctets(p.plein), 0);
 
     if (courante.entrees.length && courante.taille + taille > LIMITE_PARTIE) {
       parties.push(courante);

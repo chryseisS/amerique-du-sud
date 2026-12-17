@@ -24,6 +24,7 @@ import { importDB } from 'dexie-export-import';
 import { db, ecrituresSilencieuses } from '../db';
 import { lireConteneur } from './format';
 import { TABLES_SANS_SUIVI, cleNaturelle, horodatage, importeGagne, ms } from './cles';
+import { versDonnees } from '../utils/photos';
 
 const BASE_TEMPORAIRE = 'MonVoyage-import-temporaire';
 
@@ -199,7 +200,14 @@ async function fusionnerJournal(source, supprSource, supprLocales, rapport, prog
 
     // Photos lues AVANT la transaction (une transaction IndexedDB se
     // referme si on attend autre chose qu'elle-même).
-    const photos = await source.photosDe(e.id);
+    // Photos rangées en données brutes (ArrayBuffer), voir utils/photos.js
+    const photos = [];
+    for (const { photo, plein } of await source.photosDe(e.id)) {
+      photos.push({
+        photo: { ...photo, miniature: await versDonnees(photo.miniature) },
+        plein: await versDonnees(plein),
+      });
+    }
     const { id: _ancienId, ...champs } = e;
 
     await db.transaction('rw', db.journalEntrees, db.journalPhotos, db.journalPhotosPleines, async () => {

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { versBlob } from '../utils/photos';
 
 // ═══════════════════════════════════════════════════════════════════════════
 // useUrlBlob — transforme un Blob (IndexedDB) en URL affichable, et la révoque
@@ -14,7 +15,14 @@ export function useUrlBlob(blob) {
       setUrl(null);
       return undefined;
     }
-    const u = URL.createObjectURL(blob);
+    // `blob` peut être un ArrayBuffer (format de stockage des photos) :
+    // on recrée un Blob neuf en mémoire à chaque affichage.
+    const b = versBlob(blob);
+    if (!b) {
+      setUrl(null);
+      return undefined;
+    }
+    const u = URL.createObjectURL(b);
     setUrl(u);
     return () => URL.revokeObjectURL(u);
   }, [blob]);
