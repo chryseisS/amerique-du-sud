@@ -245,12 +245,12 @@ input, textarea, select {
   transform: scale(var(--echelle-marqueur, 1));
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
-.marqueur-etape-rond img {
+.marqueur-etape-photo {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  display: block;
-  pointer-events: none;
+  background-size: cover;
+  background-position: center;
 }
 .marqueur-etape-vide {
   display: block;

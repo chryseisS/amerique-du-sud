@@ -11,6 +11,8 @@ function Lightbox({ photos, index, onChangeIndex, onFermer }) {
   const courante = photos[index];
   const [pleinBlob, setPleinBlob] = useState(null);
   const url = useUrlBlob(pleinBlob);
+  const [casse, setCasse] = useState(false);
+  useEffect(() => { setCasse(false); }, [url]);
 
   // Charge le blob plein de la photo courante
   useEffect(() => {
@@ -80,12 +82,19 @@ function Lightbox({ photos, index, onChangeIndex, onFermer }) {
 
       {/* Image */}
       {url ? (
-        <img
-          src={url}
-          alt=""
-          className="max-h-[88vh] max-w-[94vw] object-contain"
-          onClick={(e) => e.stopPropagation()}
-        />
+        casse ? (
+          <div className="text-white/60 text-sm text-center px-6">
+            Photo illisible.<br />Tu peux la supprimer en modifiant l'étape, puis l'ajouter à nouveau.
+          </div>
+        ) : (
+          <img
+            src={url}
+            alt=""
+            className="max-h-[88vh] max-w-[94vw] object-contain"
+            onClick={(e) => e.stopPropagation()}
+            onError={() => setCasse(true)}
+          />
+        )
       ) : (
         <div className="text-white/50 text-sm">Chargement…</div>
       )}

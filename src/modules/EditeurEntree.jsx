@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, ImagePlus, X, Check, Trash2 } from 'lucide-react';
 import { db } from '../db';
 import { useJournal } from '../hooks/useJournal';
-import { useUrlBlob } from '../hooks/useUrlBlob';
+import ImageBlob from '../composants/ImageBlob';
 import ChoixPosition from '../composants/ChoixPosition';
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
@@ -16,10 +16,9 @@ function aujourdHuiIso() {
 
 // Vignette d'une photo DÉJÀ enregistrée (miniature depuis la DB)
 function VignettePhotoExistante({ photo, onSupprimer }) {
-  const url = useUrlBlob(photo.miniature);
   return (
     <div className="relative aspect-square rounded-lg overflow-hidden bg-terra-100">
-      {url && <img src={url} alt="" className="w-full h-full object-cover" />}
+      <ImageBlob blob={photo.miniature} className="w-full h-full object-cover" />
       <button
         type="button"
         onClick={onSupprimer}
@@ -158,6 +157,17 @@ function EditeurEntree() {
       dateFin: plusieursJours ? dateFin || null : null,
     };
 
+    const echecs = [];
+    const onEchec = (fichier) => echecs.push(fichier.name || 'photo');
+    const prevenirEchecs = () => {
+      if (!echecs.length) return;
+      window.alert(
+        echecs.length === 1
+          ? `Une photo n'a pas pu être lue et n'a pas été ajoutée :\n${echecs[0]}\n\nRéessaie de l'ajouter seule.`
+          : `${echecs.length} photos n'ont pas pu être lues et n'ont pas été ajoutées :\n${echecs.join('\n')}\n\nRéessaie de les ajouter, quelques-unes à la fois.`
+      );
+    };
+
     try {
       const onProgres = (fait, total) => setProgres({ fait, total });
 
@@ -167,12 +177,14 @@ function EditeurEntree() {
         for (const photoId of aSupprimer) await supprimerPhoto(photoId);
         // Ajouts
         if (nouveauxFichiers.length) {
-          await ajouterPhotos(entreeId, nouveauxFichiers, onProgres);
+          await ajouterPhotos(entreeId, nouveauxFichiers, onProgres, onEchec);
         }
+        prevenirEchecs();
         navigate(`/journal/bord/${entreeId}`);
       } else {
         if (nouveauxFichiers.length) setProgres({ fait: 0, total: nouveauxFichiers.length });
-        const nouvelId = await creerEntree(champs, nouveauxFichiers, onProgres);
+        const nouvelId = await creerEntree(champs, nouveauxFichiers, onProgres, onEchec);
+        prevenirEchecs();
         navigate(`/journal/bord/${nouvelId}`);
       }
     } catch (err) {

@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { MapPin, ChevronRight, Image as ImageIcon } from 'lucide-react';
 import { db } from '../db';
-import { useUrlBlob } from '../hooks/useUrlBlob';
+import ImageBlob from '../composants/ImageBlob';
 import { formaterPeriode } from '../utils/dates';
 
 // ═══════════════════════════════════════════════════════════════════════════
@@ -23,7 +23,6 @@ function CarteEntreeJournal({ entree }) {
     0
   );
 
-  const url = useUrlBlob(couverture?.miniature);
 
   return (
     <Link
@@ -32,13 +31,8 @@ function CarteEntreeJournal({ entree }) {
     >
       {/* Vignette */}
       <div className="relative w-16 h-16 rounded-lg overflow-hidden bg-terra-200 flex-shrink-0">
-        {url ? (
-          <img
-            src={url}
-            alt=""
-            className="w-full h-full object-cover"
-            loading="lazy"
-          />
+        {couverture?.miniature ? (
+          <ImageBlob blob={couverture.miniature} className="w-full h-full object-cover" loading="lazy" compact />
         ) : (
           <div className="w-full h-full flex items-center justify-center text-terra-muted/50">
             <ImageIcon className="w-5 h-5" strokeWidth={1.7} />

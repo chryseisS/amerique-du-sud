@@ -103,7 +103,7 @@ export function useJournal() {
     []
   );
 
-  const creerEntree = async (champs, fichiers = [], onProgres) => {
+  const creerEntree = async (champs, fichiers = [], onProgres, onEchec) => {
     const recapAuto = await genererRecapAuto(champs.dateDebut, champs.dateFin);
     const id = await db.journalEntrees.add({
       titre: champs.titre?.trim() || 'Sans titre',
@@ -118,7 +118,7 @@ export function useJournal() {
       createdAt: new Date(),
       modifieLe: new Date(),
     });
-    if (fichiers.length) await ajouterPhotos(id, fichiers, onProgres);
+    if (fichiers.length) await ajouterPhotos(id, fichiers, onProgres, onEchec);
     return id;
   };
 
@@ -152,8 +152,11 @@ export function useJournal() {
    * @param {number} entreeId
    * @param {File[]} fichiers
    * @param {(fait:number, total:number)=>void} [onProgres]
+   * @param {(fichier:File, erreur:Error)=>void} [onEchec] photo illisible :
+   *        elle n'est PAS enregistrée (plutôt qu'une image cassée), les
+   *        suivantes continuent.
    */
-  const ajouterPhotos = async (entreeId, fichiers, onProgres) => {
+  const ajouterPhotos = async (entreeId, fichiers, onProgres, onEchec) => {
     // Point de départ de l'ordre : après la dernière photo existante.
     const existantes = await db.journalPhotos
       .where('entreeId')
@@ -163,15 +166,22 @@ export function useJournal() {
 
     let fait = 0;
     for (const fichier of fichiers) {
-      const { plein, miniature, largeur, hauteur } = await preparerPhoto(fichier);
-      const photoId = await db.journalPhotos.add({
-        entreeId,
-        miniature,
-        largeur,
-        hauteur,
-        ordre: ordre++,
-      });
-      await db.journalPhotosPleines.add({ photoId, plein });
+      try {
+        const { plein, miniature, largeur, hauteur } = await preparerPhoto(fichier);
+        await db.transaction('rw', db.journalPhotos, db.journalPhotosPleines, async () => {
+          const photoId = await db.journalPhotos.add({
+            entreeId,
+            miniature,
+            largeur,
+            hauteur,
+            ordre: ordre++,
+          });
+          await db.journalPhotosPleines.add({ photoId, plein });
+        });
+      } catch (err) {
+        console.error(`Photo ${fichier.name} non ajoutée :`, err);
+        onEchec?.(fichier, err);
+      }
       fait += 1;
       onProgres?.(fait, fichiers.length);
     }

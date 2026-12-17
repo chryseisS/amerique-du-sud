@@ -4,27 +4,23 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, MapPin, Calendar, Pencil, Trash2 } from 'lucide-react';
 import { db } from '../db';
 import { useJournal } from '../hooks/useJournal';
-import { useUrlBlob } from '../hooks/useUrlBlob';
+import ImageBlob from '../composants/ImageBlob';
 import { formaterPeriode, nbJours } from '../utils/dates';
 import Lightbox from '../composants/Lightbox';
 
 // Vignette de galerie (miniature depuis la DB)
 function VignetteGalerie({ photo, onClick }) {
-  const url = useUrlBlob(photo.miniature);
   return (
     <button
       type="button"
       onClick={onClick}
       className="aspect-square rounded-lg overflow-hidden bg-terra-100"
     >
-      {url && (
-        <img
-          src={url}
-          alt=""
-          className="w-full h-full object-cover hover:opacity-90 transition-opacity"
-          loading="lazy"
-        />
-      )}
+      <ImageBlob
+        blob={photo.miniature}
+        className="w-full h-full object-cover hover:opacity-90 transition-opacity"
+        loading="lazy"
+      />
     </button>
   );
 }

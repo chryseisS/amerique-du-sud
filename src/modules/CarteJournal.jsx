@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, X, ChevronRight, Image as ImageIcon, MapPinOff } from 'lucide-react';
 import { db } from '../db';
-import { useUrlBlob } from '../hooks/useUrlBlob';
+import ImageBlob from '../composants/ImageBlob';
 import { formaterPeriode } from '../utils/dates';
 import { creerCarte, marqueurPhoto, positionValide, arc, COULEUR_POINT, L } from '../utils/carte';
 
@@ -21,7 +21,6 @@ function Miniature({ entree, onFermer }) {
     () => db.journalPhotos.where('entreeId').equals(entree.id).first(),
     [entree.id]
   );
-  const url = useUrlBlob(couverture?.miniature);
 
   return (
     <div className="absolute left-3 right-3 bottom-3 z-[500]">
@@ -31,8 +30,8 @@ function Miniature({ entree, onFermer }) {
           className="flex items-center gap-3 bg-terra-100 rounded-2xl p-2 pr-9 border border-terra-border shadow-lg active:bg-terra-200/60"
         >
           <div className="w-20 h-20 rounded-xl overflow-hidden bg-terra-200 flex-shrink-0">
-            {url ? (
-              <img src={url} alt="" className="w-full h-full object-cover" />
+            {couverture?.miniature ? (
+              <ImageBlob blob={couverture.miniature} className="w-full h-full object-cover" />
             ) : (
               <div className="w-full h-full flex items-center justify-center text-terra-muted/50">
                 <ImageIcon className="w-6 h-6" strokeWidth={1.7} />

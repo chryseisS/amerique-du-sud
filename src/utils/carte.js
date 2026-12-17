@@ -79,8 +79,11 @@ export function styleEtape({ actif = false, dernier = false } = {}) {
 export const TAILLE_MARQUEUR = 42;
 
 export function marqueurPhoto(latlng, urlPhoto, { dernier = false } = {}) {
+  // Photo en image de fond et non en <img> : leaflet.css impose
+  // `width: auto !important` aux <img> des marqueurs, ce qui laissait une
+  // photo verticale au milieu du rond (moitié orange).
   const contenu = urlPhoto
-    ? `<img src="${urlPhoto}" alt="" draggable="false" />`
+    ? `<span class="marqueur-etape-photo" style="background-image:url('${urlPhoto}')"></span>`
     : '<span class="marqueur-etape-vide"></span>';
   const icone = L.divIcon({
     className: `marqueur-etape${dernier ? ' dernier' : ''}`,
