@@ -187,7 +187,7 @@ export default function Reglages() {
       setPrets(null);
       setMessage({
         type: 'ok',
-        texte: 'Sauvegarde faite. Pense à vérifier que le fichier est bien parti hors du téléphone (iCloud, ordi, téléphone de Martin).',
+        texte: 'Sauvegarde faite.',
       });
     } catch (err) {
       if (err?.name === 'AbortError') {
