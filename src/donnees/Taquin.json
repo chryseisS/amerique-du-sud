@@ -86,7 +86,7 @@
   {
     "id": "cuys",
     "titre": "Entourés de cochons d'inde curieux",
-    "image": "/images/jeux/taquin/cuy.webp",
+    "image": "/images/jeux/taquin/cuys.webp",
     "cases": 16
   },
   {
@@ -98,7 +98,7 @@
   {
     "id": "flamant",
     "titre": "Deux flamands roses devant une lagune",
-    "image": "/images/jeux/taquin/flamant.webp",
+    "image": "/images/jeux/taquin/flamand.webp",
     "cases": 16
   },
   {
