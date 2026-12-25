@@ -1,5 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '../db';
+import { clePhotoPlat } from '../utils/photosNotes';
 
 /**
  * Tout ce dont on a besoin pour les avis gastronomiques.
@@ -28,7 +29,15 @@ export function useAvisGastronomie() {
       avis: texte,
     });
 
-  const supprimerAvis = (id) => db.avisGastronomie.delete(id);
+  // Supprimer l'avis supprime aussi sa photo (s'il n'en reste pas
+  // d'autre pour le même plat).
+  const supprimerAvis = async (id) => {
+    const a = await db.avisGastronomie.get(id);
+    await db.avisGastronomie.delete(id);
+    if (a && !(await db.avisGastronomie.filter((x) => x.platNom === a.platNom).count())) {
+      await db.photosNotes.delete(clePhotoPlat(a.platNom));
+    }
+  };
 
   return { testeSet, avisDe, ajouterAvis, supprimerAvis };
 }

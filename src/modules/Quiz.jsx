@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, History, RefreshCw, Play, Search, X } from 'lucide-react';
 import { db } from '../db';
+import { useDefilementDetail } from '../utils/defilement';
 import QUESTIONS from '../donnees/quiz.json';
 
 /* ════════════════════════════════════════════════════════════════════
@@ -113,6 +114,7 @@ export default function Quiz() {
   const [reponseChoisie, setReponseChoisie] = useState(null);
   const [recherche, setRecherche] = useState('');
   const [revueDetail, setRevueDetail] = useState(null);
+  useDefilementDetail(revueDetail);
 
   const lues = useLiveQuery(() => db.quizLu.toArray(), []) ?? [];
   const luesIds = useMemo(() => new Set(lues.map((l) => l.id)), [lues]);

@@ -298,7 +298,7 @@ export default function Reglages() {
         <Bloc>
           <div>
             <div className="font-serif text-lg text-terra-900 leading-tight">Sauvegarde</div>
-            <p className="text-[11.5px] text-terra-muted mt-1 leading-snug">
+            <p className="text-[11.5px] text-terra-muted mt-1 text-justify leading-snug">
               Un fichier par mois pour le journal et ses photos, et un pour tout le reste.
             </p>
           </div>
@@ -388,7 +388,7 @@ export default function Reglages() {
           >
             <Upload className="w-4 h-4" strokeWidth={2} />Importer des sauvegardes
           </button>
-          <p className="text-[10.5px] text-terra-muted/80 leading-snug -mt-1">
+          <p className="text-[10.5px] text-terra-muted/80 text-justify leading-snug -mt-1">
             Tu peux choisir plusieurs fichiers à la fois. Rien n'est effacé en bloc : pour chaque
             élément, la version la plus récente est gardée.
           </p>
@@ -416,7 +416,7 @@ export default function Reglages() {
         {statutNotif !== 'granted' && (
           <Bloc>
             <div>
-              <div className="font-serif text-lg text-terra-900 leading-tight">Notifications</div>
+              <div className="font-serif text-lg text-justify text-terra-900 leading-tight">Notifications</div>
               <p className="text-[11.5px] text-terra-muted mt-1 leading-snug">
                 L'app n'envoie aucune notification. Les autoriser ne sert qu'à tenter de
                 débloquer le stockage persistant sur Safari — sans garantie, mais sans risque

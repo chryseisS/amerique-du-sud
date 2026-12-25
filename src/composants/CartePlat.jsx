@@ -2,6 +2,9 @@ import { useState } from 'react';
 import { Check, ChevronDown, PenLine, Trash2, Calendar } from 'lucide-react';
 import { couleursDuType, ICONES_TYPES_GASTRONOMIE } from '../donnees/constantes';
 import { cheminImage } from '../utils/cheminImage';
+import ChoixPhotoNote from './ChoixPhotoNote';
+import PhotoNote from './PhotoNote';
+import { clePhotoPlat, enregistrerPhotoNote, aUnePhoto } from '../utils/photosNotes';
 
 /**
  * CartePlat
@@ -16,6 +19,7 @@ function CartePlat({ plat, avis, onAjouter, onSupprimer }) {
   const [ouvert, setOuvert] = useState(false);
   const [formulaireOuvert, setFormulaireOuvert] = useState(false);
   const [texteAvis, setTexteAvis] = useState('');
+  const [photo, setPhoto] = useState(null); // File choisi dans le formulaire
   const [enCours, setEnCours] = useState(false);
 
   const cType = couleursDuType(plat.type);
@@ -28,8 +32,17 @@ function CartePlat({ plat, avis, onAjouter, onSupprimer }) {
     setEnCours(true);
     try {
       await onAjouter({ platNom: plat.nom, avis: texteAvis.trim() });
+      if (photo) {
+        try {
+          await enregistrerPhotoNote(clePhotoPlat(plat.nom), photo);
+        } catch (err) {
+          console.error(err);
+          window.alert("L'avis est enregistré, mais la photo n'a pas pu être lue. Tu peux réessayer avec « Ajouter une photo ».");
+        }
+      }
       setFormulaireOuvert(false);
       setTexteAvis('');
+      setPhoto(null);
       // Referme la carte une fois l'avis validé
       setOuvert(false);
     } finally {
@@ -159,7 +172,11 @@ function CartePlat({ plat, avis, onAjouter, onSupprimer }) {
                   Mon avis
                 </div>
                 <button
-                  onClick={() => onSupprimer(avis.id)}
+                  onClick={async () => {
+                    if (await aUnePhoto(clePhotoPlat(plat.nom))
+                        && !window.confirm('Supprimer ton avis et sa photo ?')) return;
+                    onSupprimer(avis.id);
+                  }}
                   className="text-terra-muted hover:text-red-400 transition-colors"
                   title="Supprimer (pour modifier)"
                 >
@@ -181,6 +198,7 @@ function CartePlat({ plat, avis, onAjouter, onSupprimer }) {
               <p className="font-serif text-sm italic text-terra-900/80 leading-relaxed">
                 « {avis.avis} »
               </p>
+              <PhotoNote cle={clePhotoPlat(plat.nom)} />
             </div>
           )}
 
@@ -211,11 +229,14 @@ function CartePlat({ plat, avis, onAjouter, onSupprimer }) {
                 autoFocus
               />
 
+              <ChoixPhotoNote fichier={photo} onChange={setPhoto} />
+
               <div className="flex gap-2">
                 <button
                   onClick={() => {
                     setFormulaireOuvert(false);
                     setTexteAvis('');
+                    setPhoto(null);
                   }}
                   className="flex-1 bg-terra-100 border border-terra-border text-terra-muted rounded-lg py-2 text-xs"
                 >

@@ -27,8 +27,8 @@ import SYLLABES from '../donnees/bomba.json';
    ════════════════════════════════════════════════════════════════════ */
 
 const JOUEURS = [
-  { id: 'martin', nom: 'Martin' },
-  { id: 'chryseis', nom: 'Chryséis' },
+  { id: 'martin', nom: 'Martin', couleur: 'bg-joueur-martin' },
+  { id: 'chryseis', nom: 'Chryséis', couleur: 'bg-joueur-chryseis' },
 ];
 
 function auHasard(liste) {
@@ -54,15 +54,19 @@ function JaugeScore({ martin, chryseis, onReinitialiser }) {
   return (
     <div className="relative px-5 pt-4">
       <div className="flex items-center justify-between text-[12px] text-encre-douce mb-1.5">
-        <span className="font-semibold">Martin — {martin}</span>
+        <span className="font-semibold flex items-center gap-1.5">
+          <span className="w-2.5 h-2.5 rounded-full bg-joueur-martin" aria-hidden="true" />Martin — {martin}
+        </span>
         <button onClick={onReinitialiser} className="text-[10.5px] font-semibold text-sepia">
           Réinitialiser les scores
         </button>
-        <span className="font-semibold">Chryséis — {chryseis}</span>
+        <span className="font-semibold flex items-center gap-1.5">
+          Chryséis — {chryseis}<span className="w-2.5 h-2.5 rounded-full bg-joueur-chryseis" aria-hidden="true" />
+        </span>
       </div>
       <div className="h-2 rounded-full overflow-hidden flex bg-parchemin-bordure">
-        <div className="h-full bg-jeu-minijeux transition-all duration-300" style={{ width: `${pctMartin}%` }} />
-        <div className="h-full bg-terra-500 transition-all duration-300" style={{ width: `${100 - pctMartin}%` }} />
+        <div className="h-full bg-joueur-martin transition-all duration-300" style={{ width: `${pctMartin}%` }} />
+        <div className="h-full bg-joueur-chryseis transition-all duration-300" style={{ width: `${100 - pctMartin}%` }} />
       </div>
     </div>
   );
@@ -253,8 +257,8 @@ export default function Bomba() {
               <div className="flex gap-3">
                 {JOUEURS.map((j) => (
                   <button key={j.id} onClick={() => declarerGagnant(j)}
-                          className="flex-1 bg-parchemin-carte border border-parchemin-bordure text-encre font-semibold text-[13.5px] rounded-full py-2.5">
-                    {j.nom}
+                          className="flex-1 flex items-center justify-center gap-2 bg-parchemin-carte border border-parchemin-bordure text-encre font-semibold text-[13.5px] rounded-full py-2.5">
+                    <span className={`w-2.5 h-2.5 rounded-full ${j.couleur}`} aria-hidden="true" />{j.nom}
                   </button>
                 ))}
               </div>

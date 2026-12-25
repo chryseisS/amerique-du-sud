@@ -1,5 +1,6 @@
 import { NavLink } from 'react-router-dom';
 import { cheminImage } from '../utils/cheminImage';
+import { oublierDefilement } from '../utils/defilement';
 
 function BarreOnglets() {
   const onglets = [
@@ -15,6 +16,7 @@ function BarreOnglets() {
         <NavLink
           key={chemin}
           to={chemin}
+          onClick={oublierDefilement}
           className="flex flex-col items-center gap-1 py-1.5"
         >
           {({ isActive }) => (

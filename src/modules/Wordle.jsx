@@ -30,16 +30,17 @@ const CLAVIER = [
   ['ENVIAR', 'Z', 'X', 'C', 'V', 'B', 'N', 'M', 'BORRAR'],
 ];
 
+// Couleurs définies dans index.css (--color-wordle-…)
 const COULEUR_CASE = {
-  juste: 'bg-vert-cta border-vert-cta text-creme',
-  present: 'bg-jeu-minijeux border-jeu-minijeux text-creme',
-  absent: 'bg-[#8c7f6e] border-[#8c7f6e] text-creme',
+  juste: 'bg-wordle-juste border-wordle-juste text-white',
+  present: 'bg-wordle-present border-wordle-present text-encre',
+  absent: 'bg-wordle-absent border-wordle-absent text-creme',
 };
 
 const COULEUR_TOUCHE = {
-  juste: 'bg-vert-cta text-creme',
-  present: 'bg-jeu-minijeux text-creme',
-  absent: 'bg-[#8c7f6e]/70 text-creme',
+  juste: 'bg-wordle-juste text-white',
+  present: 'bg-wordle-present text-encre',
+  absent: 'bg-wordle-absent/70 text-creme',
 };
 
 // ─── En-tête ──────────────────────────────────────────────────────────
@@ -107,7 +108,7 @@ function FenetreStats({ stats, essaisGagnants, onFermer }) {
             <div key={i} className="flex items-center gap-2 text-[12px]">
               <span className="w-3 text-encre-douce font-semibold">{i + 1}</span>
               <div className="flex-1">
-                <div className={`h-5 rounded-md flex items-center justify-end px-1.5 text-[11px] font-bold text-creme ${essaisGagnants === i + 1 ? 'bg-vert-cta' : 'bg-[#8c7f6e]'}`}
+                <div className={`h-5 rounded-md flex items-center justify-end px-1.5 text-[11px] font-bold text-creme ${essaisGagnants === i + 1 ? 'bg-wordle-juste' : 'bg-wordle-absent'}`}
                      style={{ width: `${Math.max(8, (n / max) * 100)}%` }}>
                   {n}
                 </div>

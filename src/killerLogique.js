@@ -20,8 +20,8 @@ export const DUREE = 7;
 export const PAR_JOUEUR = 2;
 
 export const JOUEURS = [
-  { id: 'martin', nom: 'Martin', couleur: 'bg-jeu-minijeux' },
-  { id: 'chryseis', nom: 'Chryséis', couleur: 'bg-terra-500' },
+  { id: 'martin', nom: 'Martin', couleur: 'bg-joueur-martin' },
+  { id: 'chryseis', nom: 'Chryséis', couleur: 'bg-joueur-chryseis' },
 ];
 
 // Mêmes couleurs que les cartes imprimées

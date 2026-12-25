@@ -289,7 +289,7 @@ export default function Killer() {
           <div className="flex flex-col items-center gap-3 pt-2">
             <div className="grid grid-cols-4 gap-2 w-full max-w-[300px]" aria-hidden="true">
               {[0, 1, 2, 3].map((i) => (
-                <div key={i} className={`aspect-[3/4] rounded-xl border border-dashed border-encre/25 ${i < 2 ? 'bg-jeu-minijeux/15' : 'bg-terra-500/15'}`} />
+                <div key={i} className={`aspect-[3/4] rounded-xl border border-dashed border-encre/25 ${i < 2 ? 'bg-joueur-martin/15' : 'bg-joueur-chryseis/15'}`} />
               ))}
             </div>
             <BoutonPrincipal onClick={tirer} desactive={enCours}>

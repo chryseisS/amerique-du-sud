@@ -58,6 +58,24 @@ async function photosParEntree() {
   return map;
 }
 
+// Mois local 'YYYY-MM' d'une date ISO.
+function moisLocal(iso) {
+  const d = new Date(iso);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+}
+
+// mois → ["cle:date", …] des photos d'observations / d'avis, sans charger
+// les photos (lecture de l'index seulement).
+async function photosNotesParMois() {
+  const map = new Map();
+  await db.photosNotes.orderBy('date').eachKey((date, curseur) => {
+    const m = moisLocal(date);
+    if (!map.has(m)) map.set(m, []);
+    map.get(m).push(`${curseur.primaryKey}:${date}`);
+  });
+  return map;
+}
+
 function tablesReste() {
   return db.tables.filter((t) => !TABLES_JOURNAL.has(t.name));
 }
@@ -68,7 +86,9 @@ function tablesReste() {
  *   reste : { cle: 'reste', nbElements, empreinte }
  */
 export async function etatActuel() {
-  const [entrees, photos] = await Promise.all([db.journalEntrees.toArray(), photosParEntree()]);
+  const [entrees, photos, notes] = await Promise.all([
+    db.journalEntrees.toArray(), photosParEntree(), photosNotesParMois(),
+  ]);
 
   const parMois = new Map();
   for (const e of entrees) {
@@ -76,18 +96,22 @@ export async function etatActuel() {
     if (!parMois.has(m)) parMois.set(m, []);
     parMois.get(m).push(e);
   }
+  for (const m of notes.keys()) if (!parMois.has(m)) parMois.set(m, []);
 
   const mois = [...parMois.entries()]
     .map(([cle, liste]) => {
       liste.sort((a, b) => a.id - b.id);
       let nbPhotos = 0;
-      const signature = liste
+      const signatureEtapes = liste
         .map((e) => {
           const ids = photos.get(e.id) || [];
           nbPhotos += ids.length;
           return `${e.id}:${horodatage(e)}:${ids.join(',')}`;
         })
         .join('|');
+      const notesDuMois = notes.get(cle) || [];
+      nbPhotos += notesDuMois.length;
+      const signature = `${signatureEtapes}|notes:${notesDuMois.join(',')}`;
       return { cle, nbEtapes: liste.length, nbPhotos, empreinte: empreinte(signature) };
     })
     .sort((a, b) => (a.cle < b.cle ? 1 : -1));
@@ -112,10 +136,12 @@ function nouveauFichier(blob, nom) {
 /** Fichier(s) d'un mois du journal. Renvoie File[]. */
 export async function fichiersDuMois(mois) {
   const entrees = await db.journalEntrees.where('dateDebut').startsWith(mois).sortBy('dateDebut');
-  const suppressions = await db.suppressions.where('table').equals('journalEntrees').toArray();
+  const suppressions = await db.suppressions.where('table').anyOf(['journalEntrees', 'photosNotes']).toArray();
 
+  const nouvellePartie = () => ({ entrees: [], photos: [], pleines: [], notes: [], taille: 0 });
   const parties = [];
-  let courante = { entrees: [], photos: [], pleines: [], taille: 0 };
+  let courante = nouvellePartie();
+  const estVide = (p) => !p.entrees.length && !p.notes.length;
   for (const e of entrees) {
     // Données brutes → Blob tout de suite (le Blob garde les octets, les
     // ArrayBuffer intermédiaires peuvent être libérés).
@@ -128,13 +154,31 @@ export async function fichiersDuMois(mois) {
       photos.reduce((s, p) => s + tailleOctets(p.miniature), 0) +
       pleines.reduce((s, p) => s + tailleOctets(p.plein), 0);
 
-    if (courante.entrees.length && courante.taille + taille > LIMITE_PARTIE) {
+    if (!estVide(courante) && courante.taille + taille > LIMITE_PARTIE) {
       parties.push(courante);
-      courante = { entrees: [], photos: [], pleines: [], taille: 0 };
+      courante = nouvellePartie();
     }
     courante.entrees.push(e);
     courante.photos.push(...photos);
     courante.pleines.push(...pleines);
+    courante.taille += taille;
+  }
+
+  // Photos des observations / avis ajoutées ce mois-ci (heure locale)
+  const [a, m] = mois.split('-').map(Number);
+  const debutMois = new Date(a, m - 1, 1).toISOString();
+  const finMois = new Date(a, m, 1).toISOString();
+  const cles = await db.photosNotes.where('date').between(debutMois, finMois, true, false).primaryKeys();
+  for (const cle of cles) {
+    const n = await db.photosNotes.get(cle);
+    if (!n) continue;
+    const note = { ...n, miniature: versBlob(n.miniature), plein: versBlob(n.plein) };
+    const taille = tailleOctets(note.miniature) + tailleOctets(note.plein);
+    if (!estVide(courante) && courante.taille + taille > LIMITE_PARTIE) {
+      parties.push(courante);
+      courante = nouvellePartie();
+    }
+    courante.notes.push(note);
     courante.taille += taille;
   }
   parties.push(courante);
@@ -148,6 +192,7 @@ export async function fichiersDuMois(mois) {
         journalEntrees: p.entrees,
         journalPhotos: p.photos,
         journalPhotosPleines: p.pleines,
+        photosNotes: p.notes,
         suppressions,
       }
     );

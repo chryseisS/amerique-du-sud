@@ -19,7 +19,7 @@ import path from 'path';
 
 // ─── Configuration ──────────────────────────────────────────────────────────
 const DOSSIER_SOURCE = './images-brutes';
-const DOSSIER_DESTINATION = './public/images/activites';
+const DOSSIER_DESTINATION = './public/images/onglet';
 const LARGEUR_MAX = 1200;       // pixels, max width
 const QUALITE_JPEG = 78;        // 0-100, sweet spot pour photos
 const EXTENSIONS_ACCEPTEES = ['.png','.jpg', '.jpeg', '.png', '.webp', '.heic'];

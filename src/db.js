@@ -164,6 +164,18 @@ db.version(13).stores({
   checklistCoches: 'id'
 });
 
+db.version(14).stores({
+  /**
+   * photosNotes — photo jointe à une observation (Pokédex) ou à un avis
+   * (Gastronomie). Une par animal / par plat. Voir utils/photosNotes.js.
+   *   cle  : "faune|<animal>" ou "gastro|<plat>"
+   *   date : date ISO d'ajout (sert aussi à ranger la photo dans la
+   *          sauvegarde du bon mois)
+   *   miniature, plein : JPEG en ArrayBuffer ; largeur, hauteur
+   */
+  photosNotes: 'cle, date'
+});
+
 // ─── Trace automatique des suppressions ───────────────────────────────────
 // Chaque suppression (delete, bulkDelete, clear…) dans une table suivie
 // laisse une trace datée dans `suppressions`, sans que les modules aient

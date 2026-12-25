@@ -20,8 +20,10 @@ export const TABLES_PHOTOS = ['journalPhotos', 'journalPhotosPleines'];
 export const TABLES_SANS_SUIVI = new Set([...TABLES_PHOTOS, 'suppressions']);
 
 // Tables sauvegardées mois par mois (les autres vont dans le fichier
-// « jeux et suivis »).
-export const TABLES_JOURNAL = new Set(['journalEntrees', ...TABLES_PHOTOS]);
+// « jeux et suivis ») : le journal, et les photos jointes aux observations
+// et aux avis (rangées selon leur date), pour que le fichier « jeux et
+// suivis » reste léger.
+export const TABLES_JOURNAL = new Set(['journalEntrees', ...TABLES_PHOTOS, 'photosNotes']);
 
 /** Convertit Date / ISO / nombre en millisecondes (NaN si invalide). */
 export function ms(v) {

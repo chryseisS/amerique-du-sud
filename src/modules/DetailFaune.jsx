@@ -7,6 +7,9 @@ import Accordeon from '../composants/Accordeon';
 import { useObservationsFaune } from '../hooks/useObservationsFaune';
 import { declencherEvenement } from '../Declencheurs';
 import { cheminImage } from '../utils/cheminImage';
+import ChoixPhotoNote from '../composants/ChoixPhotoNote';
+import PhotoNote from '../composants/PhotoNote';
+import { clePhotoFaune, enregistrerPhotoNote, aUnePhoto } from '../utils/photosNotes';
 
 
 function DetailFaune() {
@@ -19,6 +22,7 @@ function DetailFaune() {
   const [formulaireOuvert, setFormulaireOuvert] = useState(false);
   const [lieu, setLieu] = useState('');
   const [note, setNote] = useState('');
+  const [photo, setPhoto] = useState(null); // File choisi dans le formulaire
   const [enCours, setEnCours] = useState(false);
 
   if (!animal) {
@@ -46,9 +50,18 @@ function DetailFaune() {
     try {
       await marquerVu({ animalNom: animal.nom, lieu, note });
       await declencherEvenement('animal', versSlug(animal.nom));
+      if (photo) {
+        try {
+          await enregistrerPhotoNote(clePhotoFaune(animal.nom), photo);
+        } catch (err) {
+          console.error(err);
+          window.alert("L'observation est enregistrée, mais la photo n'a pas pu être lue. Tu peux réessayer avec « Ajouter une photo ».");
+        }
+      }
       setFormulaireOuvert(false);
       setLieu('');
       setNote('');
+      setPhoto(null);
     } finally {
       setEnCours(false);
     }
@@ -56,6 +69,8 @@ function DetailFaune() {
 
   const handleSupprimer = async () => {
     if (observation) {
+      if (await aUnePhoto(clePhotoFaune(animal.nom))
+          && !window.confirm("Supprimer l'observation et sa photo ?")) return;
       await supprimerObservation(observation.id);
     }
   };
@@ -146,6 +161,7 @@ function DetailFaune() {
               « {observation.note} »
             </div>
           )}
+          <PhotoNote cle={clePhotoFaune(animal.nom)} />
         </div>
       )}
 
@@ -154,7 +170,7 @@ function DetailFaune() {
         <div className="text-[10px] uppercase tracking-wider text-terra-muted mb-1">
           Comment le reconnaître
         </div>
-        <p className="text-sm text-terra-900 leading-relaxed text-justify">
+        <p className="text-sm text-terra-900 leading-relaxed text-justify whitespace-pre-line">
           {animal.reconnaitre}
         </p>
       </div>
@@ -246,6 +262,9 @@ function DetailFaune() {
             />
           </div>
 
+          {/* Photo */}
+          <ChoixPhotoNote fichier={photo} onChange={setPhoto} />
+
           {/* Boutons */}
           <div className="flex gap-2">
             <button
@@ -253,6 +272,7 @@ function DetailFaune() {
                 setFormulaireOuvert(false);
                 setLieu('');
                 setNote('');
+                setPhoto(null);
               }}
               className="flex-1 bg-white border border-terra-border text-terra-muted rounded-xl py-2.5 text-xs"
             >

@@ -34,6 +34,15 @@ html, body {
   --color-surprise-date: #3d5a73;
   --color-surprise-mdp: #a4763a;
   --color-surprise-animal: #3f6b4a;
+
+  /* ── Couleurs des joueurs (jauges de score : Duel de vocabulaire, Bomba) ── */
+  --color-joueur-chryseis: #d63a3a;   /* rouge */
+  --color-joueur-martin: #1f4f8f;     /* bleu */
+
+  /* ── Wordle ── */
+  --color-wordle-juste: #4f9a5c;      /* vert  : bonne lettre, bonne place */
+  --color-wordle-present: #e8b923;    /* jaune : bonne lettre, mauvaise place */
+  --color-wordle-absent: #8c7f6e;     /* gris  : lettre absente du mot */
 }
 
 body {

@@ -5,7 +5,7 @@ import sharp from 'sharp';
 import { readdir, stat, readFile, writeFile, mkdir, copyFile, access } from 'node:fs/promises';
 import path from 'node:path';
 
-const DOSSIER = process.argv[2] ?? 'public/images';
+const DOSSIER = process.argv[2] ?? 'images-brutes';
 const DOSSIER_BACKUP = process.argv[3] ?? '../images-backup';  // dossier de sauvegarde
 const LARGEUR_MAX = 1000;   // plus large que ça = redimensionné (inutile sur un téléphone)
 const QUALITE_JPG = 78;

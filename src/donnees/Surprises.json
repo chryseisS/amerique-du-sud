@@ -275,6 +275,19 @@
     "conditionVerrou": "Pas encore débloqué"
   },
   {
+    "id": "a-toi-de-reconstituer",
+    "titre": "À toi de reconstituer",
+    "raison": "Débloqué en voyant un colibri",
+    "defiTitre": "À TOI DE RECONSTITUER",
+    "texte": "Le colibri ne tient pas en place. Il va si vite qu'on n'en voit jamais que des morceaux.\n\nVoici donc une histoire en morceaux.\n\nLes images arrivent par vagues. À toi de trouver ce qui les relie, puis de raconter ce qui s'est vraiment passé.\n\nInutile de poser des questions : le maître du jeu ne dira pas un mot.\n\nEt si tu es sûr de toi… regarde encore.",
+    "declencheur": {
+      "type": "animal",
+      "valeur": "colibris"
+    },
+    "titreVerrou": "Surprise mystère",
+    "conditionVerrou": "Pas encore débloqué"
+  },
+  {
     "id": "grand-verdict-capitales",
     "titre": "Le grand verdict des capitales",
     "raison": "Débloqué après une sortie course à pied dans les 4 capitales",
@@ -744,7 +757,7 @@
       {
         "titre": "Le matin",
         "defiTitre": "LES AVENTURES DE LAMARTIN",
-        "texte": "Trois boîtes. Trois aventures de Lamartin.\n\nChaque image a été découpée en tuiles, et certaines se ressemblent beaucoup trop pour être honnêtes.\n\nUne seule règle : il n'existe qu'une seule façon de tout remettre en place. À toi de la trouver.",
+        "texte": "1 journal à reconstituer.\n\nChaque image a été découpée en tuiles, et certaines se ressemblent beaucoup trop.\n\nUne seule règle : il n'existe qu'une seule façon de tout remettre en place. À toi de la trouver.",
         "heuresDepuisDebut": 2
       },
       {
@@ -926,5 +939,61 @@
     "indice": "Poste-frontière.\n\nLe douanier lève les yeux : « Mot de passe ? »",
     "titreVerrou": "Frontière chilienne",
     "conditionVerrou": "À un endroit particulier"
+  },
+  {
+    "id": "behind-arbre-lamartin",
+    "titre": "L'arbre généalogique de Lamartin",
+    "raison": "Débloqué pour Behind : la généalogie de Lamartin",
+    "defiTitre": "L'ARBRE DE LAMARTIN",
+    "texte": "Lamartin n'est pas né de nulle part.\n\nDes générations de lamas avant lui, des couples, des petits, et des tuiles qui se ressemblent beaucoup trop.\n\nUn arbre à reconstituer. \n\nIl n'existe qu'une seule façon de tout remettre en place.\n\nÀ toi de la trouver.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "PAQARI"
+    },
+    "indice": "Au pied d'un arbre aux mille branches, un vieux lama vous barre la route.\n\nIl connaît chaque nom de la famille. Il attend le mot de passe.",
+    "titreVerrou": "Sa généalogie",
+    "conditionVerrou": "Mais d'où vient-il ?"
+  },
+  {
+    "id": "behind-ecran-radar",
+    "titre": "Écran radar",
+    "raison": "Débloqué pour un Behind : l'écran radar d'El Alto",
+    "defiTitre": "TOUR DE CONTRÔLE : EL ALTO",
+    "texte": "Une nuit calme au-dessus de La Paz.\n\nSur l'écran radar, des avions, des balises, des routes qui se croisent. Puis l'image s'est brisée, et quelque chose d'inhabituel est passé dans le ciel.\n\nRemets l'écran en place. Il n'existe qu'une seule configuration possible.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "SQUAWK"
+    },
+    "indice": "Une voix grésille dans la radio.\n\n« Tour de contrôle. Identifiez-vous. Mot de passe ? »",
+    "titreVerrou": "Tour de contrôle",
+    "conditionVerrou": "Là où l'air se fait rare"
+  },
+  {
+    "id": "behind-plan-van",
+    "titre": "Le plan de Vanicuña",
+    "raison": "Débloqué pour un Behind : le plan d'ensemble du van",
+    "defiTitre": "VANICUÑA, PLAN D'ENSEMBLE",
+    "texte": "Le bureau d'études vient de livrer le plan de ton van. Vérifié par Lamartin en personne.\n\nMais quelqu'un est passé avec un cutter : 48 morceaux.\n\nReconstitue-le en ne regardant que le recto. Tout ce qu'il faut savoir est écrit sur le plan, et il n'existe qu'une seule façon de le remonter.\n\nA toi de jouer.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "EPURE"
+    },
+    "indice": "Une table à dessin, une lampe, une odeur de café froid.\n\nL'ingénieur lève les yeux de ses plans : « Bureau d'études, accès réservé. Mot de passe ? »",
+    "titreVerrou": "Bureau d'études",
+    "conditionVerrou": "Là où tout commence par un trait de crayon"
+  },
+  {
+    "id": "restaurant-petit-chef",
+    "titre": "Le plus petit chef du monde",
+    "raison": "Débloqué pour l'expérience gastronomique Le Petit Chef à Lima",
+    "defiTitre": "DÎNER SPECTACLE DÉBLOQUÉ",
+    "texte": "Ce soir, un tout petit chef s'invite à votre table.\n\nMinuscule, animé, il cuisine sous vos yeux, directement autour de votre assiette. Chaque plat a son histoire, projetée en 3D sur la table.\n\nRegardez bien : le spectacle est autant dans l'assiette que dessus.",
+    "declencheur": {
+      "type": "mot-de-passe",
+      "valeur": "LILLIPUT"
+    },
+    "indice": "Une lumière douce tombe sur la table.\n\nUne toute petite voix, quelque part près de votre assiette : « Mot de passe ? »",
+    "titreVerrou": "La nappe du chef",
+    "conditionVerrou": "Là où vit un minuscule petit chef"
   }
 ]

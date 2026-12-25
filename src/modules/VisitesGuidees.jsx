@@ -1,12 +1,12 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Search, X } from 'lucide-react';
 import visites from '../donnees/visitesGuidees.json';
 import { PAYS } from '../donnees/constantes';
+import { useEtatRetour } from '../utils/defilement';
 
 function VisitesGuidees() {
-  const [paysActif, setPaysActif] = useState('Tous');
-  const [recherche, setRecherche] = useState('');
+  const [paysActif, setPaysActif] = useEtatRetour('pays', 'Tous');
+  const [recherche, setRecherche] = useEtatRetour('recherche', '');
   const rechercheNorm = recherche.trim().toLowerCase();
 
   // Filtre pays : pays est une chaîne ici, pas un tableau

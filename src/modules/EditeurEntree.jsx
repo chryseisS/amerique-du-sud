@@ -6,6 +6,7 @@ import { db } from '../db';
 import { useJournal } from '../hooks/useJournal';
 import ImageBlob from '../composants/ImageBlob';
 import ChoixPosition from '../composants/ChoixPosition';
+import { compterPhotosNotesDeLaPeriode } from '../utils/photosNotes';
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
 function aujourdHuiIso() {
@@ -197,6 +198,16 @@ function EditeurEntree() {
 
   const photosVisibles = photosExistantes.filter((p) => !aSupprimer.has(p.id));
 
+  // Création : photos d'animaux / de plats de la période qui seront
+  // ajoutées automatiquement à l'étape.
+  const nbPhotosNotes = useLiveQuery(
+    () => (modeEdition || !dateDebut
+      ? 0
+      : compterPhotosNotesDeLaPeriode(dateDebut, plusieursJours ? dateFin || null : null)),
+    [modeEdition, dateDebut, dateFin, plusieursJours],
+    0
+  );
+
   return (
     <div className="p-4 pb-10">
       {/* Bouton retour */}
@@ -356,6 +367,13 @@ function EditeurEntree() {
                 />
               ))}
             </div>
+          )}
+
+          {nbPhotosNotes > 0 && (
+            <p className="text-[11px] text-terra-muted leading-snug mb-2">
+              + {nbPhotosNotes} photo{nbPhotosNotes > 1 ? 's' : ''} d'animaux ou de plats de cette
+              date, ajoutée{nbPhotosNotes > 1 ? 's' : ''} automatiquement à l'étape.
+            </p>
           )}
 
           <label className="flex items-center justify-center gap-2 w-full border border-dashed border-terra-border rounded-xl py-3 text-sm text-terra-500 cursor-pointer bg-terra-100/40">

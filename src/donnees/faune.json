@@ -1253,39 +1253,40 @@
   },
   {
     "numero": 44,
-    "nom": "Colibri géant",
+    "nom": "Colibris",
     "emoji": "🐦",
     "photo": "colibri.png",
-    "rarete": 2,
+    "rarete": 1,
     "ouLeTrouver": [
-      "Vallée du Colca (Pérou)",
-      "Machu Picchu (Pérou)",
-      "Bolivie (La Paz et environs)",
-      "Andes chiliennes",
-      "Équateur andin"
+      "Mindo (Équateur)",
+      "Quito et Andes équatoriennes",
+      "Aguas Calientes et Machu Picchu (Pérou)",
+      "Cuzco et Vallée du Colca (Pérou)",
+      "La Paz et environs (Bolivie)",
+      "Patagonie (Chili et Argentine)"
     ],
-    "reconnaitre": "Le plus grand colibri du monde — 22 à 23 cm de long, soit la taille d'un martinet ou d'une hirondelle. Rien à voir avec les petits colibris verts et brillants qu'on imagine : son plumage est terne, brun-verdâtre dessus, beige rosé dessous, avec une tache blanche bien visible sur le croupion. Bec long, noir, légèrement recourbé vers le bas. En vol, ses battements d'ailes sont lents et amples pour un colibri — 8 à 10 battements par seconde contre 50 chez les petites espèces — ce qui lui donne une allure de papillon ou de martinet plutôt que de colibri. Se pose souvent sur des buissons ou des fils électriques, ce qu'un colibri normal ne fait presque jamais.",
-    "anecdoteCourte": "C'est le seul colibri qui se pose régulièrement pour boire le nectar des fleurs, posé sur la tige comme un oiseau ordinaire. Les autres colibris planent en vol stationnaire. Lui est trop lourd — il a trouvé un raccourci.",
+    "reconnaitre": "Un tout petit oiseau immobile devant une fleur, les ailes floues et un bourdonnement d'insecte : c'est un colibri. Il en existe environ 375 espèces : en voir un compte, quel qu'il soit. Les plus probables sur la route :\n\nColibri d'Anaïs — 13 à 14 cm, vert étincelant, joues et ventre bleu-violet. Parcs et jardins des villes andines, comme Quito. Souvent le plus commun, et le plus bagarreur.\n\nSylphe à queue violette — longue queue violette et turquoise chez le mâle. Mindo.\n\nColibri à raquettes — minuscule, deux pompons blancs aux pattes et deux plumes de queue terminées par un disque. Mindo.\n\nColibri porte-épée — bec plus long que son corps. Forêts humides des Andes, de l'Équateur à la Bolivie.\n\nColibri géant — 23 cm, brun et terne, croupion clair, battements d'ailes lents. Andes sèches, cactus et puyas.\n\nColibri du Chili — trapu, vert sombre, une tache blanche derrière l'œil. Le seul colibri de l'extrême sud du continent.",
+    "anecdoteCourte": "Chaque nuit froide, certains colibris s'éteignent presque. Dans les Andes péruviennes, on a mesuré un colibri à 3,3 °C : la température la plus basse jamais relevée chez un oiseau. Au matin, il s'est réchauffé et il est reparti.",
     "sections": [
       {
-        "titre": "Un colibri qui ne ressemble pas à un colibri",
-        "contenu": "Le colibri géant (Patagona gigas) est la seule espèce de son genre — une évolution isolée dans la famille des Trochilidae qui a poussé la taille à l'extrême. À 22 cm et 18 à 20 grammes, il est environ huit fois plus lourd qu'un colibri moyen. Cette différence de masse change tout à son comportement.\n\nLà où un petit colibri bat des ailes 50 fois par seconde pour maintenir un vol stationnaire parfait, le colibri géant n'en fait que 8 à 10. Son vol est lent, presque lourd, avec de grandes ailes qui s'agitent en mouvements amples. Il plane de façon irrégulière et saccadée, change de direction avec moins d'agilité. Et surtout, quand une fleur est accessible depuis une tige ou un buisson, il se pose simplement dessus pour boire — un comportement quasi inexistant chez les autres colibris qui sont des maîtres du vol stationnaire.\n\nSon plumage terne le distingue aussi radicalement de ses cousins aux gorges irisées. Il a sacrifié le spectacle visuel à la taille — et la taille lui donne un avantage décisif : il peut chasser les autres colibris loin des meilleures fleurs, simplement en se montrant agressif."
+        "titre": "Un moteur poussé à fond",
+        "contenu": "Le colibri est le seul oiseau capable de rester longtemps immobile en l'air, et le seul à voler vraiment en marche arrière. Ses ailes battent d'environ 12 fois par seconde chez la plus grande espèce à 99 fois par seconde chez une des plus petites. C'est ce battement qui produit le bourdonnement.\n\nLe prix à payer est énorme. Le cœur peut dépasser 1 200 battements par minute, et l'oiseau doit se nourrir sans arrêt. Le nectar est surtout de l'eau sucrée : en une journée, il peut en tirer jusqu'à cinq fois son poids en eau. Les insectes complètent le menu, car le nectar n'apporte presque pas de protéines.\n\nLa nuit, impossible de manger. Quand il fait froid, beaucoup de colibris entrent alors en torpeur, une sorte d'hibernation de quelques heures. Le corps passe d'environ 40 °C à 18 °C, parfois bien moins, et le cœur ralentit à une cinquantaine de battements par minute. Un colibri en torpeur semble mort. Il lui faut un moment pour se réchauffer avant de pouvoir s'envoler."
       },
       {
-        "titre": "Un spécialiste des Andes sèches",
-        "contenu": "Contrairement à la plupart des colibris qui préfèrent les forêts humides et les jardins fleuris, le colibri géant est un oiseau des milieux semi-arides d'altitude — entre 2 000 et 4 600 m sur les versants andins. Il fréquente les broussailles à cactus et agaves, les zones à Puya (ces broméliaces géantes en forme de chandelier), les bois clairsemés de Polylepis (arbres nains qui poussent au-dessus de la limite forestière dans les Andes) et les jardins andins.\n\nSa présence suit de près les périodes de floraison de ses plantes favorites. Au Pérou méridional, il apparaît en début de saison des pluies quand les Puyas fleurissent. En Bolivie autour de La Paz, les Nicotiana glauca fleurissent presque toute l'année, ce qui lui assure une présence quasi permanente. Il migre localement en altitude selon les saisons — montant l'été jusqu'à 4 600 m, redescendant l'hiver vers les zones plus basses."
+        "titre": "Des couleurs qui s'allument et s'éteignent",
+        "contenu": "Un colibri paraît noir, il tourne la tête, et sa gorge devient rose, violette ou orange en une fraction de seconde. Ce n'est pas un pigment : c'est la structure de la plume. Elle contient de minuscules plaquettes empilées qui renvoient une couleur précise, mais seulement sous un certain angle.\n\nLe mâle en joue. Face à une femelle ou à un rival, il s'oriente pour que l'éclat parte dans la bonne direction. C'est aussi pour ça qu'il est si difficile à photographier : un même oiseau peut être terne sur une photo et incandescent sur la suivante."
       },
       {
-        "titre": "Physiologie extrême — le paradoxe du colibri",
-        "contenu": "Tous les colibris partagent une contrainte physiologique exceptionnelle : leur métabolisme est si rapide qu'ils frôlent en permanence l'hypoglycémie. Le cœur d'un petit colibri bat jusqu'à 1 200 fois par minute en vol actif. Ils consomment leur poids en nectar chaque jour et doivent se nourrir toutes les dix à quinze minutes pendant les heures actives. La nuit, pour survivre sans manger, ils entrent en torpeur — leur température corporelle chute de 40°C à 18°C et leur rythme cardiaque ralentit jusqu'à 50 battements par minute, soit 24 fois moins qu'en vol.\n\nLe colibri géant vit la même contrainte en version amplifiée. Sa masse plus importante lui donne un léger avantage — une plus grande inertie thermique — mais ses besoins caloriques totaux restent considérables. C'est pour cette raison qu'il est très sensible aux voleurs de nectar : d'autres oiseaux, insectes ou même chauves-souris qui pillent les fleurs avant lui le contraignent à étendre son territoire de chasse, parfois au-delà de ses capacités métaboliques."
+        "titre": "Le géant et l'épée",
+        "contenu": "Le colibri géant mesure 23 cm et pèse environ huit fois plus qu'un petit colibri. En 2024, des chercheurs ont découvert qu'il s'agissait en fait de deux espèces presque identiques. Celle du nord reste toute l'année dans les hautes Andes. Celle du sud quitte la côte du Chili pour les Andes du Pérou, puis revient : une boucle d'environ 8 300 km. Elle gagne plus de 4 000 m d'altitude en trois semaines, avec des pauses pour s'acclimater, comme un alpiniste.\n\nLe colibri porte-épée est le seul oiseau connu dont le bec dépasse la longueur du corps, sans compter la queue. Ce bec lui ouvre des fleurs en tube très profondes, comme certaines passiflores, que les autres ne peuvent pas atteindre. En échange, il ne peut plus se lisser les plumes avec : il se gratte et se toilette avec les pattes. Et quand il se pose, il pointe le bec vers le haut pour garder l'équilibre."
       },
       {
-        "titre": "Reproduction — une affaire de femelle",
-        "contenu": "Le mâle ne cherche pas la femelle — il se met en scène et attend. Il défend un territoire autour des meilleures fleurs, depuis lequel il chante et effectue des vols de démonstration : plongées répétées, vol stationnaire face à la femelle, battements d'ailes accélérés, tout en émettant des cris brefs et secs. La femelle observe, évalue, choisit. Une fois l'accouplement accompli, le mâle repart défendre son territoire et ne verra jamais sa progéniture — il peut s'accoupler avec plusieurs femelles dans la même saison. Toute la suite est une affaire exclusivement féminine.\n\nLa femelle construit seule un nid en coupe sur une branche ou dans un buisson. Les matériaux de base sont de la mousse, des lichens et des fibres végétales — mais le vrai liant, l'ingrédient secret, est la soie d'araignée. Pour la collecter, elle frôle les toiles en vol en collant les fils sur son bec et sa poitrine, puis les ramène au nid où elle les presse et étire sur les autres matériaux. La soie remplit trois fonctions : elle colle les matériaux entre eux, ancre le nid à la branche, et — surtout — permet au nid de s'agrandir élastiquement à mesure que les poussins grossissent. Un nid sans soie d'araignée s'effondrerait. La collecte comporte un risque réel : chaque année, des colibris se font capturer dans les toiles pendant l'opération et finissent mangés par l'araignée.\n\nElle pond deux œufs, les couve seule pendant 15 à 19 jours, puis nourrit les poussins par régurgitation — nectar et insectes mélangés — pendant 3 à 4 semaines. Les jeunes quittent le nid capables de voler, mais la mère continue de les alimenter quelques jours encore. Un seul cycle de reproduction par saison est habituel pour le colibri géant, compte tenu de l'investissement maternel."
+        "titre": "Un nid en soie d'araignée",
+        "contenu": "Le mâle parade, défend ses fleurs, s'accouple en quelques secondes, puis disparaît. La femelle fait tout le reste seule.\n\nElle construit une coupe de quelques centimètres avec de la mousse, du lichen et des fibres végétales, le tout lié par de la soie d'araignée. Cette soie colle les matériaux, attache le nid à la branche et surtout s'étire : le nid s'agrandit à mesure que les petits grossissent.\n\nElle y pond deux œufs blancs, gros comme des petits pois ou des grains de café selon l'espèce. Elle les couve de deux à trois semaines environ, puis nourrit seule les poussins. Le danger vient parfois de là où on ne l'attend pas : parmi les prédateurs des colibris, on trouve des grenouilles, des mantes religieuses… et des araignées."
       },
       {
         "titre": "Le saviez-vous ?",
-        "contenu": "• Le colibri géant est le seul oiseau du monde capable de voler en marche arrière de façon soutenue — une capacité partagée avec tous les colibris mais portée ici à une échelle visible à l'œil nu grâce à sa taille.\n• Son croupion blanc est souvent le premier signe qui permet de l'identifier en vol, même de loin — une tache claire très visible sur fond brun.\n• En Équateur et au nord du Pérou, il se nourrit principalement des fleurs d'agaves géants. Dans les Andes méridionales, il est inféodé aux Puyas — ces broméliaces en chandelier qui ne fleurissent qu'une seule fois dans leur vie après des décennies de croissance, puis meurent. La floraison d'une Puya attire immanquablement plusieurs colibris géants.\n• Son nom scientifique, *Patagona gigas*, associe 'Patagonie' (où les premiers spécimens ont été collectés) et 'géant' — une étymologie qui résume parfaitement l'oiseau."
+        "contenu": "• Les colibris ne vivent que sur le continent américain. L'Équateur, à lui seul, en compte environ 130 espèces.\n• Leurs plus proches cousins sont les martinets.\n• Un colibri ne sait pas marcher : ses pattes lui servent à se percher et à se décaler de côté.\n• Un colibri est dessiné dans le désert de Nazca, parmi les géoglyphes les plus célèbres.\n• Pour la nouvelle espèce de colibri géant, les chercheurs avaient proposé le nom de chaski, « messager » en quechua.\n• Au lodge Alambi, près de Mindo, les mangeoires se vident de 4 à 8 litres d'eau sucrée par jour. Des visiteurs y ont compté 16 espèces."
       }
     ]
   },
@@ -1723,6 +1724,43 @@
       {
         "titre": "Le saviez-vous ?",
         "contenu": "• Chaque ours à lunettes porte un motif facial unique, comme une empreinte digitale — les chercheurs utilisent ces marques pour identifier et suivre individuellement les animaux sur le terrain sans avoir besoin de les capturer.\n• Malgré son régime presque exclusivement végétarien, l'ours à lunettes est régulièrement accusé d'attaquer le bétail dans les zones rurales andines — un soupçon rarement confirmé par des preuves, mais qui alimente un conflit homme-animal responsable d'une grande partie du braconnage actuel.\n• Sa population mondiale est estimée entre 10 000 et 20 000 individus, mais avec une fragmentation extrême de l'habitat — il ne resterait aujourd'hui qu'environ 5 % de la forêt nuageuse andine d'origine encore intacte.\n• Il joue un rôle écologique de premier plan comme disperseur de graines, en transportant et en excrétant les graines des fruits qu'il consomme sur de longues distances à travers son vaste domaine vital — contribuant directement à la régénération de la forêt de nuages andine."
+      }
+    ]
+  },
+  {
+    "numero": 49,
+    "nom": "Tangaras",
+    "emoji": "🐦",
+    "photo": "tangara.png",
+    "rarete": 1,
+    "ouLeTrouver": [
+      "Mindo (Équateur)",
+      "Podocarpus (Équateur)",
+      "Aguas Calientes et Machu Picchu (Pérou)",
+      "Parc Madidi (Bolivie)"
+    ],
+    "reconnaitre": "Petits oiseaux vifs de 13 à 18 cm, au bec court et aux couleurs invraisemblables. Il en existe des centaines d'espèces : en voir un compte, quel qu'il soit. Les plus probables sur la route :\n\nTangara doré — jaune d'or éclatant, dos rayé de noir et tache noire sur la joue. Mindo.\n\nTangara à face de flamme — visage rouge feu qui vire au jaune, dos noir, ventre aux reflets argentés. Mindo.\n\nTangara montagnard à ailes bleues — le plus grand du lot, ventre et calotte jaune vif, masque noir, ailes bleues. Mindo.\n\nTangara à cou bleu — tête et cou bleu néon sur un corps noir. Mindo et Aguas Calientes.\n\nTangara évêque — entièrement gris-bleu pâle, dans les jardins et les villages. Le plus facile à voir.\n\nTangara du paradis — tête vert pomme, gorge violette, ventre turquoise, dos noir, croupion rouge. Haut dans la canopée, en Amazonie.",
+    "anecdoteCourte": "Les pinsons de Darwin ne sont pas des pinsons : ce sont des tangaras. Les petits oiseaux ternes des Galápagos et les bijoux multicolores de Mindo appartiennent à la même famille.",
+    "sections": [
+      {
+        "titre": "Une famille immense",
+        "contenu": "Les tangaras forment la deuxième plus grande famille d'oiseaux du monde : 393 espèces recensées en 2025, soit environ 4 % de tous les oiseaux de la planète et 12 % de ceux d'Amérique tropicale. Environ 60 % vivent en Amérique du Sud, et près d'un tiers de celles-ci dans les Andes.\n\nLa famille va du minuscule — 9 cm et 6 g, le poids d'une pièce de 20 centimes — au costaud de 114 g. On y trouve des mangeurs de fruits, de graines, de nectar et d'insectes, avec des becs très différents. C'est d'ailleurs ce qui a trompé les naturalistes : pendant longtemps, beaucoup de ces oiseaux ont été rangés ailleurs, à cause de leur bec. L'ADN a remis de l'ordre. Les pinsons de Darwin sont entrés dans la famille, et plusieurs « tangaras » d'Amérique du Nord en sont sortis."
+      },
+      {
+        "titre": "D'où viennent ces couleurs",
+        "contenu": "Deux mécanismes se combinent. Les jaunes, les oranges et les rouges viennent de pigments, les caroténoïdes, que l'oiseau ne fabrique pas : il les tire de sa nourriture. Les bleus, eux, ne contiennent aucun pigment bleu. C'est la structure microscopique de la plume qui renvoie la lumière bleue, un peu comme le ciel. Le vert naît souvent de la superposition des deux.\n\nUne étude publiée en 2021 sur les tangaras du genre Ramphocelus a révélé une astuce de plus. Les mâles paraissent bien plus éclatants que les femelles, alors que leurs plumes contiennent les mêmes pigments, en quantités équivalentes. La différence tient à la forme des plumes : celles du mâle sont élargies pour intensifier la couleur, et d'autres, dressées en V, piègent la lumière et donnent un noir si profond que les chercheurs le qualifient de « super noir ». À côté de ce noir, le rouge semble s'allumer."
+      },
+      {
+        "titre": "Les rondes — voyager à plusieurs espèces",
+        "contenu": "Les tangaras vivent en couple ou en petits groupes de trois à cinq, souvent les parents et leurs jeunes. Mais on les croise surtout dans des rondes : des bandes de plusieurs espèces qui parcourent la forêt ensemble. Plus d'yeux pour surveiller les prédateurs, plus d'insectes dérangés au passage.\n\nPour l'observateur, l'effet est très particulier : la forêt est vide et silencieuse, puis dix espèces apparaissent en même temps dans le même arbre, et tout a disparu deux minutes plus tard.\n\nComment font-ils pour ne pas se disputer la nourriture ? Chacun a son poste. Le tangara doré inspecte les branches moussues : dans une étude, 94 % de ses recherches d'insectes se faisaient dans la mousse ou sur des branches qui en étaient au moins en partie couvertes. D'autres espèces préfèrent les feuilles, le dessous des branches ou les insectes en vol."
+      },
+      {
+        "titre": "Nid & reproduction",
+        "contenu": "Le nid est une petite coupe de mousse et de fibres végétales, cachée dans un arbre, parfois au creux d'une broméliacée. Chez la plupart des espèces, c'est la femelle qui le construit et qui couve seule, pendant environ deux semaines. Le mâle peut la nourrir pendant ce temps, puis les deux parents s'occupent des petits. La ponte va de deux à cinq œufs selon les espèces.\n\nChez quelques tangaras, les parents ont de l'aide : des jeunes, probablement nés l'année précédente, restent pour nourrir leurs petits frères et sœurs.\n\nChez beaucoup d'espèces colorées, mâle et femelle se ressemblent, comme chez le tangara du paradis. Chez d'autres, la femelle est nettement plus terne."
+      },
+      {
+        "titre": "Le saviez-vous ?",
+        "contenu": "• Le mot tangara vient du tupi, une langue du Brésil, et signifie « danseur ».\n• Le tangara du paradis s'appelle Tangara chilensis, « du Chili »… où il n'a jamais vécu. L'erreur date de 1832 et le nom est resté.\n• En portugais, on le surnomme sete-cores, « sept couleurs ». En français, les ornithologues l'appellent calliste septicolore.\n• Les tangaras adorent la banane. Les lodges de Mindo et d'Aguas Calientes en déposent sur des mangeoires : c'est de loin la façon la plus simple de les voir de près.\n• En avalant des fruits et en rejetant les graines plus loin, ils participent à la régénération de la forêt."
       }
     ]
   }

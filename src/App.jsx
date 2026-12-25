@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import BarreOnglets from './composants/BarreOnglets.jsx';
+import { memoriserDefilement, useDefilementPages } from './utils/defilement';
 
 // Planification
 // import Activites from './modules/Activites.jsx';
@@ -67,19 +68,15 @@ import DetailVisiteGuidee from './modules/DetailVisiteGuidee.jsx';
 import Jeux from './modules/Jeux.jsx';
 
 function App() {
-  // <main> est le seul conteneur qui scrolle (voir plus bas). Comme il
-  // ne se démonte jamais entre deux routes, son scrollTop n'est jamais
-  // remis à 0 tout seul — d'où le bug : après avoir scrollé sur une
-  // page puis navigué (y compris en revenant en arrière, ex. le geste
-  // "retour" au doigt sur iOS), la page suivante apparaît au même
-  // niveau de scroll que celui où on était, au lieu de son début.
-  // On force donc un retour en haut à chaque changement de route.
+  // <main> est le seul conteneur qui scrolle, et il ne se démonte jamais
+  // entre deux routes : sa position est gérée à chaque changement de page
+  // par utils/defilement.js (haut de page à l'ouverture, position
+  // retrouvée au retour).
   const mainRef = useRef(null);
   const location = useLocation();
+  useDefilementPages(mainRef);
 
   useEffect(() => {
-    mainRef.current?.scrollTo(0, 0);
-
     // Ferme le clavier / retire le focus d'un champ resté actif.
     document.activeElement?.blur?.();
 
@@ -100,7 +97,7 @@ function App() {
   return (
     <div className="h-dvh flex justify-center overflow-hidden bg-terra-muted/10">
       <div className="w-full max-w-[450px] h-dvh flex flex-col bg-terra-50 shadow-xl">
-        <main ref={mainRef} className="flex-1 overflow-y-auto">
+        <main ref={mainRef} onScroll={memoriserDefilement} className="flex-1 overflow-y-auto">
           <Routes>
             <Route path="/" element={<Navigate to="/planification" replace />} />
 

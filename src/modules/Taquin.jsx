@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { ArrowLeft, Images, RefreshCw, Play, Eye, EyeOff } from 'lucide-react';
 import { db } from '../db';
+import { useDefilementDetail } from '../utils/defilement';
 import IMAGES from '../donnees/Taquin.json';
 import { cheminImage } from '../utils/cheminImage';
 
@@ -102,6 +103,7 @@ export default function Taquin() {
   const [gagne, setGagne] = useState(false);
   const [apercu, setApercu] = useState(false);
   const [revueDetail, setRevueDetail] = useState(null);
+  useDefilementDetail(revueDetail);
 
   const faitesDB = useLiveQuery(() => db.taquinFait.toArray(), []) ?? [];
   const faitesIds = useMemo(() => new Set(faitesDB.map((f) => f.id)), [faitesDB]);

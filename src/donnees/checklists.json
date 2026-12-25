@@ -64,6 +64,10 @@
             "id": "soleil",
             "texte": "Crème solaire, lunettes, baume à lèvres"
           },
+          {
+            "id": "bruit",
+            "texte": "Boules Quies"
+          },
           { "id": "batterie", "texte": "Batterie externe chargée et câbles" },
           { "id": "batons", "texte": "Bâtons de marche" },
           {

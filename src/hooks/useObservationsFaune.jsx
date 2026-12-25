@@ -1,5 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '../db';
+import { clePhotoFaune } from '../utils/photosNotes';
 
 /**
  * Tout ce dont on a besoin pour les observations de faune.
@@ -32,8 +33,15 @@ export function useObservationsFaune() {
       note,
     });
 
-  const supprimerObservation = (id) =>
-    db.observationsFaune.delete(id);
+  // Supprimer l'observation supprime aussi sa photo (s'il n'en reste
+  // pas d'autre pour le même animal).
+  const supprimerObservation = async (id) => {
+    const o = await db.observationsFaune.get(id);
+    await db.observationsFaune.delete(id);
+    if (o && !(await db.observationsFaune.filter((x) => x.animalNom === o.animalNom).count())) {
+      await db.photosNotes.delete(clePhotoFaune(o.animalNom));
+    }
+  };
 
   return { observations, vuSet, observationDe, marquerVu, supprimerObservation };
 }

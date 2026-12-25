@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '../db';
 import { preparerPhoto } from '../utils/compresserImage';
+import { clesNotesDeLaPeriode } from '../utils/photosNotes';
 
 // ─── Helpers récapitulatif automatique ─────────────────────────────────────
 // Convertit un objet Date en 'YYYY-MM-DD' local, même convention que
@@ -119,6 +120,7 @@ export function useJournal() {
       modifieLe: new Date(),
     });
     if (fichiers.length) await ajouterPhotos(id, fichiers, onProgres, onEchec);
+    await ajouterPhotosDesNotes(id, champs.dateDebut, champs.dateFin);
     return id;
   };
 
@@ -188,6 +190,33 @@ export function useJournal() {
     // Date de modification de l'étape : sert à la fusion des sauvegardes
     // (« le plus récent gagne », photos comprises).
     if (fichiers.length) await db.journalEntrees.update(entreeId, { modifieLe: new Date() });
+  };
+
+  /**
+   * Copie dans l'étape les photos jointes aux animaux vus et aux plats
+   * goûtés pendant sa période (après les photos choisies à la main).
+   * Appelé seulement à la CRÉATION de l'étape : une photo retirée ensuite
+   * de l'étape ne revient pas à la modification.
+   */
+  const ajouterPhotosDesNotes = async (entreeId, dateDebut, dateFin) => {
+    const cles = await clesNotesDeLaPeriode(dateDebut, dateFin);
+    if (!cles.length) return;
+    let ordre = (await db.journalPhotos.where('entreeId').equals(entreeId).primaryKeys()).length;
+    for (const cle of cles) {
+      const p = await db.photosNotes.get(cle);
+      if (!p?.miniature) continue;
+      await db.transaction('rw', db.journalPhotos, db.journalPhotosPleines, async () => {
+        const photoId = await db.journalPhotos.add({
+          entreeId,
+          miniature: p.miniature,
+          largeur: p.largeur,
+          hauteur: p.hauteur,
+          ordre: ordre++,
+          origine: cle, // d'où vient la photo (animal ou plat)
+        });
+        if (p.plein) await db.journalPhotosPleines.add({ photoId, plein: p.plein });
+      });
+    }
   };
 
   const supprimerPhoto = async (photoId) => {

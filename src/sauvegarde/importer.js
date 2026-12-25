@@ -98,10 +98,22 @@ async function fusionnerTable(nom, enregsSource, supprSource, supprLocales, rapp
     const { [keyPath]: _, ...reste } = r;
     return reste;
   };
+  // Photos jointes aux observations / avis : rangées en données brutes
+  const preparer = async (r) => (nom === 'photosNotes'
+    ? { ...r, miniature: await versDonnees(r.miniature), plein: await versDonnees(r.plein) }
+    : r);
 
   // État local, regroupé par clé naturelle
+  // Pour les photos, on ne lit que clé + date (pas les images elles-mêmes)
+  let locaux;
+  if (nom === 'photosNotes') {
+    locaux = [];
+    await table.orderBy('date').eachKey((date, curseur) => locaux.push({ cle: curseur.primaryKey, date }));
+  } else {
+    locaux = await table.toArray();
+  }
   const parCle = new Map();
-  for (const r of await table.toArray()) {
+  for (const r of locaux) {
     const c = cleNaturelle(nom, r, r[keyPath]);
     if (!parCle.has(c)) parCle.set(c, []);
     parCle.get(c).push(r);
@@ -136,7 +148,7 @@ async function fusionnerTable(nom, enregsSource, supprSource, supprLocales, rapp
 
     const loc = plusRecentLocal(c);
     if (!loc) {
-      await table.add(sansCle(r));
+      await table.add(sansCle(await preparer(r)));
       rapport.elementsAjoutes++;
       if (tomb) {
         await db.suppressions.delete(tomb.cle);
@@ -145,9 +157,9 @@ async function fusionnerTable(nom, enregsSource, supprSource, supprLocales, rapp
     } else if (importeGagne(r, loc)) {
       if (auto) {
         await table.bulkDelete(parCle.get(c).map((x) => x[keyPath]));
-        await table.add(sansCle(r));
+        await table.add(sansCle(await preparer(r)));
       } else {
-        await table.put(r);
+        await table.put(await preparer(r));
       }
       rapport.elementsMisAJour++;
     }

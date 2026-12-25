@@ -260,7 +260,7 @@
     "pays": "Chili",
     "importance": null,
     "duree": null,
-    "description": "Capitale du Chili installée au pied de la Cordillère des Andes, Santiago offre une grande diversité d'expériences urbaines entre histoire coloniale, culture, vie nocturne et panoramas exceptionnels sur les sommets environnants.\n\nIncontournables :\n\n- Cerro San Cristóbal (Parque Metropolitano) : Grand poumon vert. Montée en funiculaire ou téléphérique pour profiter d'une des plus belles vues panoramiques à 360° sur Santiago et les Andes.\n\n- Cerro Santa Lucía : Colline aménagée en parc romantique au cœur du centre-ville, avec terrasses, fontaines et le Castillo Hidalgo.\n\n- Centre Historique : La Plaza de Armas, la Cathédrale Métropolitaine, le Palacio de La Moneda (siège de la présidence) et le très renommé Musée d'Art Précolombien (Museo de Arte Precolombino). Museo historico nacional qui retrace toute l'histoire du Chili.\n\n- Templo Bahá'í de Sudamérica : Édifice à l'architecture contemporaine spectaculaire, perché sur les contreforts des Andes (parking sur place).\n\nInfos pratiques :\n\n- Circulation : Santiago dispose d'un réseau d'autoroutes urbaines payantes. En cas de passage à un péage, régler sur le site Pasaste sin tag le montant du péage (à vérifier pour une plaque étrangère). Il est vivement recommandé d'éviter de conduire un van imposant dans le centre historique aux heures de pointe.\n\n- Stationnement & Nuit : Préférer les parkings gardés ou surveillés 24h/24 en périphérie / zones résidentielles sûres.",
+    "description": "Capitale du Chili installée au pied de la Cordillère des Andes, Santiago offre une grande diversité d'expériences urbaines entre histoire coloniale, culture, vie nocturne et panoramas exceptionnels sur les sommets environnants.\n\nIncontournables :\n\n- Cerro San Cristóbal (Parque Metropolitano) : Grand poumon vert. Montée en funiculaire ou téléphérique pour profiter d'une des plus belles vues panoramiques à 360° sur Santiago et les Andes.\n\n- Cerro Santa Lucía : Colline aménagée en parc romantique au cœur du centre-ville, avec terrasses, fontaines et le Castillo Hidalgo.\n\n- Centre Historique : La Plaza de Armas, la Cathédrale Métropolitaine, le Palacio de La Moneda (siège de la présidence) et le très renommé Musée d'Art Précolombien (Museo de Arte Precolombino). Museo historico nacional qui retrace toute l'histoire du Chili.\n\n- Templo Bahá'í de Sudamérica : Édifice à l'architecture contemporaine spectaculaire, perché sur les contreforts des Andes (parking sur place).\n\nLieux à tester : restaurant Cinema Experience ; bar à açai Aloha Açai.\n\nInfos pratiques :\n\n- Circulation : Santiago dispose d'un réseau d'autoroutes urbaines payantes. En cas de passage à un péage, régler sur le site Pasaste sin tag le montant du péage (à vérifier pour une plaque étrangère). Il est vivement recommandé d'éviter de conduire un van imposant dans le centre historique aux heures de pointe.\n\n- Stationnement & Nuit : Préférer les parkings gardés ou surveillés 24h/24 en périphérie / zones résidentielles sûres.",
     "visiteGuidee": true
   },
   {
@@ -701,6 +701,30 @@
   },
   {
     "type": "Culture",
+    "nom": "Mirador Las Huacas et pétroglyphes de Yonán",
+    "lieu": "Côte Pacifique Nord",
+    "lieuId": "cote-pacifique-nord",
+    "sousZone": "Entre Trujillo et Chiclayo",
+    "pays": "Pérou",
+    "importance": null,
+    "duree": null,
+    "description": "Détour dans l'arrière-pays, sur la route Ciudad de Dios - Cajamarca, autour de la retenue de Gallito Ciego, près de Tembladera. Deux arrêts possibles au même endroit : un mirador de loisirs et un site de pétroglyphes.\n\nMirador Turístico Las Huacas : belvédère aménagé au bord du lac, avec coins photo, restaurants et balades en bateau.\n\nPétroglyphes de Yonán : environ 5 km en amont de Tembladera, sur le versant du cerro Santa Clara, dans la vallée du Jequetepeque. Environ 200 pierres gravées et plus de 1 000 pétroglyphes : personnages de face avec sceptres et coiffes, serpents, oiseaux, félins, spirales et cercles concentriques. \n\nDétour : environ 1h de détour. A faire uniquement si nous avons le temps et pour faire une après-midi chill.",
+    "visiteGuidee": true
+  },
+  {
+    "type": "Divers",
+    "nom": "Zaña",
+    "lieu": "Côte Pacifique Nord",
+    "lieuId": "cote-pacifique-nord",
+    "sousZone": "Chiclayo",
+    "pays": "Pérou",
+    "importance": null,
+    "duree": null,
+    "description": "Situé un peu au Sud de Chiclayo, Zaña est une ville coloniale fantôme. On peut se balader dans les ruines de la ville.",
+    "visiteGuidee": true
+  },
+  {
+    "type": "Culture",
     "nom": "Musée des Tombes Royales de Sipán",
     "lieu": "Côte Pacifique Nord",
     "lieuId": "cote-pacifique-nord",
@@ -721,18 +745,6 @@
     "importance": null,
     "duree": null,
     "description": "Première aire de conservation privée du Pérou, gérée par la communauté de Santa Catalina de Chongoyape. Environ 34 000 ha de forêt sèche, qui abritent la plus grande population d'ours à lunettes de la côte péruvienne (plus de 60 individus identifiés en 2025). Une partie des ours est en semi-captivité (rescapés de cirques), les autres sont sauvages. On y observe aussi la pava aliblanca (oiseau menacé), des condors, des rapaces, des renards de Sechura et un serpentarium. Septembre est le meilleur mois pour les ours (fruits mûrs). Visiter finance la communauté et la protection de la réserve, menacée par des accapareurs de terres.\n\nAccès : la réserve est à environ 75 km de Chiclayo (environ 2 h). \n\nOption 1 : en van : accès par la piste. La visite se fait avec les guides de la communauté.\n\nOption 2 : excursion organisée depuis Chiclayo : visite avec transport depuis l'hôtel, centre d'interprétation, trois circuits au choix (ours à lunettes, Huachuma/San Pedro, pava aliblanca), centre de sauvetage des ours et serpentarium, puis retour à Chiclayo.\n\nOption 3 : transport local : bus de Chiclayo (terminal de microbuses Epsel) jusqu'à Chongoyape, environ 5 soles et 1 h. Puis transport privé jusqu'à la réserve organisé sur place : environ 120 soles l'aller-retour.\n\nDans tous les cas, contacter en amont la réserve pour avoir un guide et connaitre l'état de la route (faisable ou non en van selon conditions météo). Il est possible de dormir dans la réserve pour 100 euros la nuit, guide et repas compris.",
-    "visiteGuidee": true
-  },
-  {
-    "type": "Divers",
-    "nom": "Zaña",
-    "lieu": "Côte Pacifique Nord",
-    "lieuId": "cote-pacifique-nord",
-    "sousZone": "Chiclayo",
-    "pays": "Pérou",
-    "importance": null,
-    "duree": null,
-    "description": "Situé un peu au Sud de Chiclayo, Zaña est une ville coloniale fantôme. On peut se balader dans les ruines de la ville.",
     "visiteGuidee": true
   },
   {
@@ -1691,7 +1703,7 @@
     "pays": "Pérou",
     "importance": null,
     "duree": null,
-    "description": "Les différents points d'intérêt dans la ville de Lima sont les suivants :\n\n - **Plaza de Armas** : Palais du Gouvernement (relève de la garde à midi), cathédrale de Lima, iglesia de Santo Domingo.\n\n - **Couvent San Francisco** : monastère baroque et catacombes souterraines où reposent plus de 25000 ossements.\n\n - **Casa de Aliaga** : plus ancienne demeure coloniale des Amériques, habitée par la même famille depuis 1535.\n\n - **Huaca Pullana** (Miraflores) : vestiges d'une pyramide construite par la civilisation Wari.\n\n - **Parque de Amor** (Miraflores) : parc au bord du Pacifique.\n\n - **ChocoMuseo** (Miraflores) pour créer ses propres tablettes de chocolat.\n\n - **Circuito Mágico del Agua** au Parque de la Reserva, plus grand complexe de fontaines publiques au monde, spectacles tous les soirs à 19h15, 20h15 et 21h. 5 soles l'entrée.\n\n - **Musée Larco** : meilleur musée du Pérou. Collections d'objets précolombiens et explications accessibles.\n\n - **Mercado central**. Ouvert du lundi au samedi de 8h à 18h. Enormément de jus frais et de fruits venant de l'Amazonie.\n\nLes meilleurs quartiers le soir sont Miraflores et Barranco. Ne pas se balader la nuit en dehors de ces quartiers (notamment centre historique et Callao). Prendre un Uber (ou Cabify, très populaire au Pérou) pour rentrer.\n\nPour boire un coup à Lima, *Lady Bee* fait partie des meilleurs bars au monde (13ème) dans le quartier de Barranco (tester le cocktail Copoazu), *Sastreria Martinez* (33ème) juste au Nord de Miraflores. Pour tester les différents pisco, aller au Museo del Pisco.\n\nPour manger à Lima :\n\n - tester la cuisine sino-péruvienne ou Chifa (plats principaux : Arroz Chaufa (plat emblématique), Lomo Saltado, Tallarin Saltado ou Kam Lu Wantán)\n\n - Plusieurs restaurants sont classés parmi les meilleurs du monde : Kjolle (9ème), Merito (26ème) lieu chaleureux cuisine Vénézuela/Pérou - 180 euros, Mayta (39ème) - 250 euros. Kjolle ou Merito à choisir.\n\nFaire une soirée dans une peña. Diner-spectacle et danses péruviennes. Les peñas se situent dans le quartier de Barranco. Les meilleurs : Peña La Candelaria ou Del Carajo!. Prix entre 25 et 50 euros la soirée tout compris.\n\nPrévoir entre 2 et 3 jours à Lima pour faire le tour.",
+    "description": "Les différents points d'intérêt dans la ville de Lima sont les suivants :\n\n - **Plaza de Armas** : Palais du Gouvernement (relève de la garde à midi), cathédrale de Lima, iglesia de Santo Domingo.\n\n - **Couvent San Francisco** : monastère baroque et catacombes souterraines où reposent plus de 25000 ossements.\n\n - **Casa de Aliaga** : plus ancienne demeure coloniale des Amériques, habitée par la même famille depuis 1535.\n\n - **Huaca Pullana** (Miraflores) : vestiges d'une pyramide construite par la civilisation Wari.\n\n - **Parque de Amor** (Miraflores) : parc au bord du Pacifique.\n\n - **ChocoMuseo** (Miraflores) pour créer ses propres tablettes de chocolat.\n\n - **Circuito Mágico del Agua** au Parque de la Reserva, plus grand complexe de fontaines publiques au monde, spectacles tous les soirs à 19h15, 20h15 et 21h. 5 soles l'entrée.\n\n - **Musée Larco** : meilleur musée du Pérou. Collections d'objets précolombiens et explications accessibles.\n\n - **Mercado central**. Ouvert du lundi au samedi de 8h à 18h. Enormément de jus frais et de fruits venant de l'Amazonie.\n\n - Parque Kennedy, Miraflores : parc à Miraflores où il y a de nombreux chats en liberté.\n\nLes meilleurs quartiers le soir sont Miraflores et Barranco. Ne pas se balader la nuit en dehors de ces quartiers (notamment centre historique et Callao). Prendre un Uber (ou Cabify, très populaire au Pérou) pour rentrer.\n\nPour boire un coup à Lima, *Lady Bee* fait partie des meilleurs bars au monde (13ème) dans le quartier de Barranco (tester le cocktail Copoazu), *Sastreria Martinez* (33ème) juste au Nord de Miraflores. Pour tester les différents pisco, aller au Museo del Pisco.\n\nPour manger à Lima :\n\n - tester la cuisine sino-péruvienne ou Chifa (plats principaux : Arroz Chaufa (plat emblématique), Lomo Saltado, Tallarin Saltado ou Kam Lu Wantán).\n\nFaire une soirée dans une peña. Diner-spectacle et danses péruviennes. Les peñas se situent dans le quartier de Barranco. Les meilleurs : Peña La Candelaria ou Del Carajo!. Prix entre 25 et 50 euros la soirée tout compris.\n\nPrévoir entre 2 et 3 jours à Lima pour faire le tour.",
     "visiteGuidee": true
   },
   {

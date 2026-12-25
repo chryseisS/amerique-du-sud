@@ -1,14 +1,14 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Search, X } from 'lucide-react';
 import faune from '../donnees/faune.json';
 import CarteFaune from '../composants/carteFaune';
 import { useObservationsFaune } from '../hooks/useObservationsFaune';
+import { useEtatRetour } from '../utils/defilement';
 
 function Faune() {
   // ─── ÉTATS ──────────────────────────────────────────
-  const [statutActif, setStatutActif] = useState('Tous');
-  const [recherche, setRecherche] = useState('');
+  const [statutActif, setStatutActif] = useEtatRetour('statut', 'Tous');
+  const [recherche, setRecherche] = useEtatRetour('recherche', '');
 
   // Live depuis IndexedDB — se met à jour automatiquement
   const { vuSet } = useObservationsFaune();
